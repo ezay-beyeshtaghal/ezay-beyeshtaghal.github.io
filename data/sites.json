@@ -1,10 +1,11 @@
 {
-  "updated": "2026-11-28T05:50:00+02:00",
+  "updated": "2026-11-28T05:45:00+02:00",
   "sites": [
     {
       "name": "Audio8-TTS",
       "url": "https://huggingface.co/Edge0/Audio8-TTS-Realistic-Air",
       "tag": "صوت وتعليق",
+      "status": "used",
       "note": "تحويل نص لكلام بالعربي، مفتوح المصدر برخصة Apache 2.0 والاستخدام التجاري مسموح. بنستخدمه في التعليق الصوتي.",
       "free": "مجاني · Apache 2.0"
     },
@@ -12,6 +13,7 @@
       "name": "Botkeep.cloud",
       "url": "https://botkeep.cloud",
       "tag": "استضافة",
+      "status": "used",
       "note": "سيرفر مجاني شغال 24 ساعة، من غير كارت. مناسب لتشغيل الأتمتة والخدمات الصغيرة.",
       "free": "خطة مجانية · بدون كارت"
     },
@@ -19,6 +21,7 @@
       "name": "Motion Canvas",
       "url": "https://motioncanvas.io",
       "tag": "موشن جرافيك",
+      "status": "used",
       "note": "أنيميشن بالكود مع معاينة مباشرة، مناسب لشرح الأفكار جوه الفيديوهات.",
       "free": "مفتوح المصدر"
     },
@@ -26,6 +29,7 @@
       "name": "Remotion",
       "url": "https://www.remotion.dev",
       "tag": "موشن جرافيك",
+      "status": "used",
       "note": "فيديوهات وموشن جرافيك بالكود، بيشتغل بأدوات الويب العادية.",
       "free": "مفتوح المصدر"
     },
@@ -33,8 +37,81 @@
       "name": "Google Colab",
       "url": "https://colab.research.google.com",
       "tag": "تشغيل موديلات",
+      "status": "used",
       "note": "بيئة مجانية فيها كارت شاشة، بنشغّل عليها موديلات الصوت من غير جهاز قوي.",
       "free": "نسخة مجانية"
+    },
+    {
+      "name": "Kdenlive",
+      "url": "https://kdenlive.org",
+      "tag": "مونتاج",
+      "status": "candidate",
+      "note": "برنامج مونتاج متعدد المسارات ببروكسي وكيفريمز.",
+      "free": "مجاني ومفتوح المصدر"
+    },
+    {
+      "name": "Shotcut",
+      "url": "https://www.shotcut.org",
+      "tag": "مونتاج",
+      "status": "candidate",
+      "note": "مونتاج خفيف بيشتغل على فيديوهات 4K.",
+      "free": "مجاني"
+    },
+    {
+      "name": "OpenShot",
+      "url": "https://www.openshot.org",
+      "tag": "مونتاج",
+      "status": "candidate",
+      "note": "مونتاج بسيط بعناوين وانتقالات.",
+      "free": "مجاني ومفتوح المصدر"
+    },
+    {
+      "name": "OpenCut",
+      "url": "https://opencut.app",
+      "tag": "مونتاج",
+      "status": "candidate",
+      "note": "بديل مفتوح المصدر على الويب والديسكتوب.",
+      "free": "مجاني ومفتوح المصدر"
+    },
+    {
+      "name": "Auto-Editor",
+      "url": "https://auto-editor.com",
+      "tag": "مونتاج",
+      "status": "candidate",
+      "note": "بيقص الصمت من التسجيلات الطويلة بأمر واحد.",
+      "free": "مجاني"
+    },
+    {
+      "name": "FFmpeg",
+      "url": "https://ffmpeg.org",
+      "tag": "معالجة فيديو وصوت",
+      "status": "candidate",
+      "note": "أداة سطر الأوامر لتحويل ودمج وقص الفيديو والصوت.",
+      "free": "مفتوح المصدر"
+    },
+    {
+      "name": "whisper.cpp",
+      "url": "https://github.com/ggml-org/whisper.cpp",
+      "tag": "ترجمة وتفريغ",
+      "status": "candidate",
+      "note": "بتفرّغ الصوت لنص وسبتايتل محلي من غير كارت شاشة.",
+      "free": "مجاني · MIT"
+    },
+    {
+      "name": "GIMP",
+      "url": "https://www.gimp.org",
+      "tag": "صور وثمبنيل",
+      "status": "candidate",
+      "note": "محرر صور بيشتغل أوفلاين.",
+      "free": "مجاني ومفتوح المصدر"
+    },
+    {
+      "name": "Natron",
+      "url": "https://natron.fr",
+      "tag": "مؤثرات",
+      "status": "candidate",
+      "note": "كومبوزتنج بالنودز للمؤثرات البصرية.",
+      "free": "مفتوح المصدر"
     }
   ]
 }
