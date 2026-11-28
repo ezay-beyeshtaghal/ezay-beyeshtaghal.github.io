@@ -45,11 +45,12 @@
     var items = [
       { label: "فيديو طويل", value: pick(s, "content.long") || 0, color: "#468CFF" },
       { label: "شورتس", value: pick(s, "content.shorts") || 0, color: "#F8B000" },
+      { label: "مجدولة", value: pick(s, "content.scheduled") || 0, color: "#9B7BFF" },
       { label: "إنجازات", value: pick(s, "content.milestones") || 0, color: "#46C88C" }
     ];
     var W = 760, H = 320, baseY = H - 56, top = 56;
     var maxV = Math.max.apply(null, items.map(function (i) { return i.value; })) || 1;
-    var bw = 118, d = 20, gap = (W - 3 * bw) / 4;
+    var bw = 100, d = 20, gap = (W - items.length * bw) / (items.length + 1);
     var out = '<svg viewBox="0 0 ' + W + ' ' + H + '" class="chart-svg" role="img" aria-label="المحتوى المنشور">';
     items.forEach(function (it, i) {
       var h = Math.max(10, (baseY - top) * (it.value / maxV));
