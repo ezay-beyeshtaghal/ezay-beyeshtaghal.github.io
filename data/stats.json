@@ -1,15 +1,16 @@
 {
-  "updated": "2026-11-28T15:30:00+02:00",
-  "source": "x-research-session-8",
+  "updated": "2026-11-28T23:30:00+02:00",
+  "source": "youtube-studio-2026-11-28-2325",
   "channel": {
     "subs": null,
     "views": null,
     "hours": null
   },
   "content": {
-    "long": 1,
-    "shorts": 6,
-    "milestones": 5
+    "long": 3,
+    "shorts": 16,
+    "milestones": 5,
+    "scheduled": 13
   },
   "research": {
     "searches": 42,
