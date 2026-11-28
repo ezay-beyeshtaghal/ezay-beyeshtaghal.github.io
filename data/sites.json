@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T09:25:00+02:00",
+  "updated": "2026-11-28T13:30:00+02:00",
   "sites": [
     {
       "name": "Audio8-TTS",
@@ -48,6 +48,22 @@
       "status": "used",
       "note": "خط عربي نضيف بنستخدمه في كل قوالب القناة وفي الموقع نفسه. ينفع للعناوين والترجمة.",
       "free": "مجاني · SIL OFL 1.1 · استخدام تجاري مسموح"
+    },
+    {
+      "name": "Whisper",
+      "url": "https://github.com/openai/whisper",
+      "tag": "تفريغ صوت لنص",
+      "status": "used",
+      "note": "بيفرّغ الكلام المصري لنص للترجمة المكتوبة. شغال على الجهاز.",
+      "free": "MIT · الكود والأوزان · تجاري مسموح"
+    },
+    {
+      "name": "faster-whisper",
+      "url": "https://github.com/SYSTRAN/faster-whisper",
+      "tag": "تفريغ أسرع",
+      "status": "used",
+      "note": "نفس Whisper بس أسرع وأخف على اللابتوب العادي. بنستخدم نسخة small لتوقيت الفيديو التاني.",
+      "free": "MIT · تجاري مسموح"
     },
     {
       "name": "Kdenlive",
@@ -184,6 +200,22 @@
       "status": "candidate",
       "note": "محرك بحث في محتوى برخص مفتوحة: Creative Commons والملك العام. كل ملف له رخصته، فلازم تتراجع قبل الاستخدام.",
       "free": "مجاني · حسب رخصة كل ملف"
+    },
+    {
+      "name": "Tajawal",
+      "url": "https://github.com/googlefonts/tajawal",
+      "tag": "خطوط عربي",
+      "status": "candidate",
+      "note": "خط عناوين نضيف بأوزان كتير. الريبو متأرشف بس الترخيص ثابت.",
+      "free": "OFL-1.1 · تجاري مسموح"
+    },
+    {
+      "name": "Amiri",
+      "url": "https://github.com/aliftype/amiri",
+      "tag": "خطوط عربي",
+      "status": "candidate",
+      "note": "خط نسخ مريح للنصوص الطويلة على الشاشة.",
+      "free": "OFL-1.1 · تجاري مسموح"
     }
   ]
 }
