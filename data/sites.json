@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T05:45:00+02:00",
+  "updated": "2026-11-28T05:56:00+02:00",
   "sites": [
     {
       "name": "Audio8-TTS",
@@ -112,6 +112,46 @@
       "status": "candidate",
       "note": "كومبوزتنج بالنودز للمؤثرات البصرية.",
       "free": "مفتوح المصدر"
+    },
+    {
+      "name": "Concat",
+      "url": "https://concat.standalones.org",
+      "tag": "مونتاج فيديو",
+      "status": "candidate",
+      "note": "مونتاج فيديو بترجمة تلقائية وأصوات وتصدير 4K، من غير علامة مائية ولا حساب. مفتوح المصدر برخصة AGPL-3.0.",
+      "free": "مجاني · AGPL-3.0"
+    },
+    {
+      "name": "AutoSubs",
+      "url": "https://tmoroney.github.io/auto-subs/",
+      "tag": "ترجمة",
+      "status": "candidate",
+      "note": "ترجمة محلية على الجهاز بأكتر من 100 لغة، مفتوح المصدر برخصة MIT.",
+      "free": "مجاني · MIT"
+    },
+    {
+      "name": "Recordly",
+      "url": "https://recordly.dev",
+      "tag": "تسجيل شاشة",
+      "status": "candidate",
+      "note": "تسجيل شاشة مع زووم تلقائي، مناسب لشروحات البرامج. مفتوح المصدر برخصة AGPL-3.0.",
+      "free": "مجاني · AGPL-3.0"
+    },
+    {
+      "name": "ClearerVoice-Studio",
+      "url": "https://github.com/modelscope/ClearerVoice-Studio",
+      "tag": "تنقية صوت",
+      "status": "candidate",
+      "note": "إزالة الضوضاء من الصوت، مفتوح المصدر برخصة Apache-2.0. المشروع هادي من أغسطس 2025.",
+      "free": "مجاني · Apache-2.0"
+    },
+    {
+      "name": "Graphite",
+      "url": "https://graphite.art",
+      "tag": "رسوميات وثامبنيل",
+      "status": "candidate",
+      "note": "محرر رسوميات vector وراستر شغال من المتصفح، مناسب للثامبنيل. مفتوح المصدر برخصة Apache-2.0 (لسه في مرحلة ألفا).",
+      "free": "مجاني · Apache-2.0"
     }
   ]
 }
