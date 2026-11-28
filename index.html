@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>إزاي بيشتغل؟ — رحلة القناة</title>
+<meta name="description" content="موقع بيوثّق رحلة قناة «إزاي بيشتغل؟»: كل فيديو، كل إنجاز، وكل رقم.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="nav">
+    <div class="brand">إزاي بيشتغل؟ <span>| رحلة القناة</span></div>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">الرئيسية</a></li>
+        <li><a href="videos.html">الفيديوهات</a></li>
+        <li><a href="milestones.html">الإنجازات</a></li>
+        <li><a href="stats.html">الإحصائيات</a></li>
+        <li><a href="about.html">عن القناة</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <h1>إزاي بيشتغل؟</h1>
+    <p>قناة بتشرح بالمصري إزاي التكنولوجيا والحاجات اللي بنستخدمها كل يوم بتشتغل. والموقع ده بيوثّق الرحلة كلها: كل فيديو، كل إنجاز، وكل رقم.</p>
+    <a class="cta" href="https://www.youtube.com/@ezay-beyeshtaghal" target="_blank" rel="noopener">القناة على يوتيوب</a>
+    <a class="cta ghost" href="https://www.facebook.com/profile.php?id=61596713322354" target="_blank" rel="noopener">صفحة فيسبوك</a>
+  </div>
+
+  <section>
+    <h2>الرحلة في أرقام</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="num" id="days-count">—</div>
+        <div class="label">يوم منذ انطلاق القناة</div>
+      </div>
+      <div class="card">
+        <div class="num">1</div>
+        <div class="label">فيديو طويل منشور</div>
+      </div>
+      <div class="card">
+        <div class="num">6</div>
+        <div class="label">شورتس منشورة</div>
+      </div>
+      <div class="card">
+        <div class="num">5</div>
+        <div class="label">إنجازات متحققة لحد دلوقتي</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>أحدث فيديو</h2>
+    <div class="video-item">
+      <div class="info">
+        <h3>إزاي ChatGPT بيرد عليك؟ بيخمّن الكلمة اللي جاية<span class="tag long">فيديو طويل</span></h3>
+        <div class="meta">نزل يوم 27 نوفمبر 2026 — أول فيديو على القناة</div>
+      </div>
+      <a class="watch" href="https://www.youtube.com/watch?v=vKJZqLcLfPE" target="_blank" rel="noopener">اتفرج عليه</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>آخر الإنجازات</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>القناة اتعملت</h3>
+        <p>26 نوفمبر 2026 — انطلاق «إزاي بيشتغل؟» على يوتيوب بالهوية الكاملة.</p>
+      </div>
+      <div class="card">
+        <h3>توثيق بالموبايل</h3>
+        <p>27 نوفمبر 2026 — اتفتحت الثمبنيلز المخصصة والفيديوهات الطويلة.</p>
+      </div>
+      <div class="card">
+        <h3>أول فيديو نزل</h3>
+        <p>27 نوفمبر 2026 — بداية النشر الفعلي على يوتيوب.</p>
+      </div>
+      <div class="card">
+        <h3>صفحة فيسبوك اشتغلت</h3>
+        <p>27 نوفمبر 2026 — أول بوست ترحيبي على الصفحة.</p>
+      </div>
+    </div>
+    <p style="margin-top:16px;"><a href="milestones.html">شوف الرحلة كاملة ←</a></p>
+  </section>
+</main>
+
+<footer>
+  <div class="links">
+    <a href="https://www.youtube.com/@ezay-beyeshtaghal" target="_blank" rel="noopener">يوتيوب</a>
+    <a href="https://www.facebook.com/profile.php?id=61596713322354" target="_blank" rel="noopener">فيسبوك</a>
+  </div>
+  <div>«إزاي بيشتغل؟» — بنشرح الحاجات اللي بنستخدمها كل يوم، بالمصري وبشكل بسيط.</div>
+</footer>
+
+<script>
+  // عداد الأيام منذ الانطلاق (26 نوفمبر 2026)
+  var launch = new Date(2026, 10, 26);
+  var now = new Date();
+  var days = Math.max(0, Math.floor((now - launch) / 86400000));
+  document.getElementById('days-count').textContent = days;
+</script>
+</body>
+</html>
