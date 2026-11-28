@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28T05:45:00+02:00",
-  "source": "x-research-session-1",
+  "updated": "2026-11-28T05:56:00+02:00",
+  "source": "x-research-session-2",
   "channel": {
     "subs": null,
     "views": null,
@@ -12,11 +12,22 @@
     "milestones": 5
   },
   "research": {
-    "searches": 12,
-    "posts_scanned": 135,
-    "posts_read": 15,
+    "searches": 17,
+    "posts_scanned": 165,
+    "posts_read": 18,
     "accounts_followed": 4,
     "signups": 1
   },
-  "history": []
+  "history": [
+    {
+      "at": "2026-11-28T05:56:00+02:00",
+      "research": {
+        "searches": 17,
+        "posts_scanned": 165,
+        "posts_read": 18,
+        "accounts_followed": 4,
+        "signups": 1
+      }
+    }
+  ]
 }
