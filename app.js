@@ -134,27 +134,30 @@
   }
 
   /* ---------- المواقع المفيدة ---------- */
+  function siteCard(s) {
+    var host = "";
+    try { host = new URL(s.url).hostname.replace(/^www\./, ""); } catch (e) { host = ""; }
+    return '<div class="site-card">' +
+      '<div class="site-head"><h3>' + s.name + '</h3>' + (s.tag ? '<span class="tag short">' + s.tag + '</span>' : '') + '</div>' +
+      '<p>' + (s.note || "") + '</p>' +
+      '<div class="site-foot">' +
+      (s.free ? '<span class="site-free">' + s.free + '</span>' : '') +
+      '<a href="' + s.url + '" target="_blank" rel="noopener">' + (host || s.name) + ' \u2197</a>' +
+      '</div></div>';
+  }
+
   function renderSites(d) {
-    var box = document.getElementById("sites-list");
-    if (!box) return;
+    var boxUsed = document.getElementById("sites-used");
+    var boxCand = document.getElementById("sites-candidates");
+    if (!boxUsed && !boxCand) return;
     var list = (d && d.sites) || [];
-    document.querySelectorAll("[data-sites-count]").forEach(function (el) { el.textContent = fmt(list.length); });
-    document.querySelectorAll("[data-updated]").forEach(function (el) { el.textContent = fmtDate(d.updated); });
-    if (!list.length) {
-      box.innerHTML = '<div class="chart-empty"><b>القائمة لسه بتتبني</b><span>أول ما تبقى فيه مواقع جديدة، هتظهر هنا.</span></div>';
-      return;
-    }
-    box.innerHTML = list.map(function (s) {
-      var host = "";
-      try { host = new URL(s.url).hostname.replace(/^www\./, ""); } catch (e) { host = ""; }
-      return '<div class="site-card">' +
-        '<div class="site-head"><h3>' + s.name + '</h3>' + (s.tag ? '<span class="tag short">' + s.tag + '</span>' : '') + '</div>' +
-        '<p>' + (s.note || "") + '</p>' +
-        '<div class="site-foot">' +
-        (s.free ? '<span class="site-free">' + s.free + '</span>' : '') +
-        '<a href="' + s.url + '" target="_blank" rel="noopener">' + (host || s.name) + ' ↗</a>' +
-        '</div></div>';
-    }).join("");
+    var used = [], cand = [];
+    list.forEach(function (s) { (s.status === "candidate" ? cand : used).push(s); });
+    if (boxUsed) boxUsed.innerHTML = used.length ? used.map(siteCard).join("") : '<div class="chart-empty"><b>لسه مفيش حاجة هنا</b><span>أول ما نستخدم أداة جديدة، هتظهر هنا.</span></div>';
+    if (boxCand) boxCand.innerHTML = cand.length ? cand.map(siteCard).join("") : '<div class="chart-empty"><b>مفيش مرشحين دلوقتي</b><span>القايمة بتتحدث مع كل جلسة بحث.</span></div>';
+    document.querySelectorAll("[data-count-used]").forEach(function (el) { el.textContent = fmt(used.length); });
+    document.querySelectorAll("[data-count-candidates]").forEach(function (el) { el.textContent = fmt(cand.length); });
+    if (d) document.querySelectorAll("[data-updated]").forEach(function (el) { el.textContent = fmtDate(d.updated); });
   }
 
   /* ---------- حركة الظهور ---------- */
@@ -185,10 +188,10 @@
   document.addEventListener("DOMContentLoaded", function () {
     reveal();
     headerShadow();
-    if (document.querySelector("[data-stat]") || document.getElementById("history-chart") || document.getElementById("sites-list")) {
+    if (document.querySelector("[data-stat]") || document.getElementById("history-chart")) {
       getJSON("data/stats.json").then(applyStats).catch(function () { renderHistory([]); });
     }
-    if (document.getElementById("sites-list")) {
+    if (document.getElementById("sites-used") || document.getElementById("sites-list")) {
       getJSON("data/sites.json").then(renderSites).catch(function () { renderSites(null); });
     }
   });
