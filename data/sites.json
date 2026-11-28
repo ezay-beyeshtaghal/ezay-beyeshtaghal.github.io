@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T05:56:00+02:00",
+  "updated": "2026-11-28T07:40:00+02:00",
   "sites": [
     {
       "name": "Audio8-TTS",
@@ -40,6 +40,14 @@
       "status": "used",
       "note": "بيئة مجانية فيها كارت شاشة، بنشغّل عليها موديلات الصوت من غير جهاز قوي.",
       "free": "نسخة مجانية"
+    },
+    {
+      "name": "Noto Sans Arabic",
+      "url": "https://fonts.google.com/noto/specimen/Noto+Sans+Arabic",
+      "tag": "خطوط",
+      "status": "used",
+      "note": "خط عربي نضيف بنستخدمه في كل قوالب القناة وفي الموقع نفسه. ينفع للعناوين والترجمة.",
+      "free": "مجاني · SIL OFL 1.1 · استخدام تجاري مسموح"
     },
     {
       "name": "Kdenlive",
