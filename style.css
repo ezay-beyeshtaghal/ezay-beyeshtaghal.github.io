@@ -394,3 +394,13 @@ header.scrolled { box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35); }
   .chart-svg .line-draw { animation: none; stroke-dashoffset: 0; }
   .reveal { opacity: 1; transform: none; transition: none; }
 }
+
+/* عناوين مجموعات صفحة المواقع */
+.group-title {
+  font-size: 1.15rem; color: var(--text); margin: 26px 0 12px;
+  display: flex; align-items: center; gap: 10px;
+}
+.group-title::before {
+  content: ""; width: 6px; height: 20px; border-radius: 3px; background: var(--gold);
+}
+.group-title.cand::before { background: var(--blue); }
