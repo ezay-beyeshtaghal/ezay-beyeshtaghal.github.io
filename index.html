@@ -21,6 +21,7 @@
         <li><a href="milestones.html">الإنجازات</a></li>
         <li><a href="stats.html">الإحصائيات</a></li>
         <li><a href="research.html">بحث X</a></li>
+        <li><a href="sites.html">مواقع مفيدة</a></li>
         <li><a href="about.html">عن القناة</a></li>
       </ul>
     </nav>
@@ -43,15 +44,15 @@
         <div class="label">يوم منذ انطلاق القناة</div>
       </div>
       <div class="card">
-        <div class="num">1</div>
+        <div class="num" data-stat="content.long">1</div>
         <div class="label">فيديو طويل منشور</div>
       </div>
       <div class="card">
-        <div class="num">6</div>
+        <div class="num" data-stat="content.shorts">6</div>
         <div class="label">شورتس منشورة</div>
       </div>
       <div class="card">
-        <div class="num">5</div>
+        <div class="num" data-stat="content.milestones">5</div>
         <div class="label">إنجازات متحققة لحد دلوقتي</div>
       </div>
     </div>
@@ -90,6 +91,26 @@
     </div>
     <p style="margin-top:16px;"><a href="milestones.html">شوف الرحلة كاملة ←</a></p>
   </section>
+  <section>
+    <h2>الموقع فيه إيه؟</h2>
+    <div class="shortcuts">
+      <a class="shortcut" href="stats.html">
+        <h3>الإحصائيات</h3>
+        <p>أرقام القناة والرسوم البيانية: المشتركين، المشاهدات، والمحتوى المنشور.</p>
+        <span class="go">شوف الأرقام ←</span>
+      </a>
+      <a class="shortcut" href="research.html">
+        <h3>بحث X</h3>
+        <p>كل اللي دورنا عليه: الأدوات اللي قبلناها، واللي رفضناها وليه.</p>
+        <span class="go">شوف البحث ←</span>
+      </a>
+      <a class="shortcut" href="sites.html">
+        <h3>مواقع مفيدة</h3>
+        <p>قائمة الأدوات المجانية اللي بنستخدمها فعلاً في شغل القناة.</p>
+        <span class="go">شوف القايمة ←</span>
+      </a>
+    </div>
+  </section>
 </main>
 
 <footer>
@@ -107,5 +128,6 @@
   var days = Math.max(0, Math.floor((now - launch) / 86400000));
   document.getElementById('days-count').textContent = days;
 </script>
+<script src="app.js"></script>
 </body>
 </html>
