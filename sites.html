@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>مواقع مفيدة — إزاي بيشتغل؟</title>
-<meta name="description" content="قائمة المواقع والأدوات المجانية اللي بنستخدمها في قناة «إزاي بيشتغل؟»، مع سبب اختيار كل واحدة.">
+<meta name="description" content="أدوات ومواقع مجانية لقناة «إزاي بيشتغل؟»: اللي بنستخدمه فعلاً، واللي لسه قيد الدراسة.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;700;800;900&display=swap" rel="stylesheet">
@@ -31,14 +31,21 @@
 <main>
   <section>
     <h2>مواقع وأدوات بنستخدمها</h2>
-    <div class="card" style="margin-bottom:18px;">
-      <p>دي القائمة اللي بتكبر مع الوقت: كل أداة أو موقع مجاني استخدمناها فعلاً في شغل القناة، وليه اخترناها. كل حاجة هنا اتجربت قبل ما تتكتب، ومحدش فيهم بيدفع.</p>
+    <div class="card" style="margin-bottom:8px;">
+      <p>القايمة مقسومة على جزئين: أدوات جربناها فعلاً وبنستخدمها في شغل القناة، وأدوات مرشحة لسه قيد الدراسة. كل حاجة هنا مجانية أو مفتوحة المصدر، وبنفتح موقعها ونتأكد من الرخصة قبل ما تتكتب.</p>
       <p style="margin-top:10px; color:var(--muted); font-size:.9rem;">
-        عدد المواقع: <b style="color:var(--gold);" data-sites-count>5</b>
+        بنستخدمها فعلاً: <b style="color:var(--gold);" data-count-used>5</b>
+        · قيد الدراسة: <b style="color:var(--blue);" data-count-candidates>9</b>
         · آخر تحديث: <b style="color:var(--text);" data-updated>—</b>
       </p>
     </div>
-    <div class="sites-grid" id="sites-list"></div>
+
+    <h3 class="group-title">بنستخدمها فعلاً</h3>
+    <div class="sites-grid" id="sites-used"></div>
+
+    <h3 class="group-title cand">قيد الدراسة</h3>
+    <div class="sites-grid" id="sites-candidates"></div>
+    <p style="margin-top:14px; color:var(--muted); font-size:.9rem;">اللي تحت «قيد الدراسة» اتقرأ عنه واتأكدنا إنه مجاني، لكن لسه ما دخلش الشغل الفعلي. أول ما يتجرب في فيديو، هينتقل للقايمة الأولى.</p>
   </section>
 
   <section>
