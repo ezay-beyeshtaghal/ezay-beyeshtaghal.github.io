@@ -185,9 +185,44 @@
     onScroll();
   }
 
+  /* علامة الهيدر: فيديو متحرك، وصورة ثابتة لسفاري وتقليل الحركة */
+  function brandMark() {
+    var b = document.querySelector(".brand");
+    if (!b || b.querySelector(".brand-mark")) return;
+    var safari = /^((?!chrome|android).)*safari/i.test(navigator.userAgent);
+    if (reduce || safari || (navigator.connection && navigator.connection.saveData)) {
+      var img = document.createElement("img");
+      img.className = "brand-mark"; img.src = "assets/mark-still.png";
+      img.alt = ""; img.width = 32; img.height = 32;
+      b.insertBefore(img, b.firstChild);
+      return;
+    }
+    var v = document.createElement("video");
+    v.className = "brand-mark";
+    v.muted = true; v.loop = true; v.autoplay = true;
+    v.setAttribute("playsinline", ""); v.setAttribute("aria-hidden", "true");
+    v.poster = "assets/mark-still.png";
+    var s = document.createElement("source");
+    s.src = "assets/mark.webm"; s.type = "video/webm";
+    v.appendChild(s);
+    b.insertBefore(v, b.firstChild);
+  }
+
+  /* فيديو الهيرو: وقف تلقائي مع تقليل الحركة أو توفير البيانات */
+  function heroVideo() {
+    var v = document.querySelector(".hero-video");
+    if (!v) return;
+    if (reduce || (navigator.connection && navigator.connection.saveData)) {
+      v.removeAttribute("autoplay");
+      v.pause();
+    }
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
     reveal();
     headerShadow();
+    brandMark();
+    heroVideo();
     if (document.querySelector("[data-stat]") || document.getElementById("history-chart")) {
       getJSON("data/stats.json").then(applyStats).catch(function () { renderHistory([]); });
     }
