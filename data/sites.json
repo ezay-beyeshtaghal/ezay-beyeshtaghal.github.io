@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T13:30:00+02:00",
+  "updated": "2026-11-28T15:30:00+02:00",
   "sites": [
     {
       "name": "Audio8-TTS",
@@ -216,6 +216,30 @@
       "status": "candidate",
       "note": "خط نسخ مريح للنصوص الطويلة على الشاشة.",
       "free": "OFL-1.1 · تجاري مسموح"
+    },
+    {
+      "name": "libraqm",
+      "url": "https://github.com/HOST-Oman/libraqm",
+      "tag": "تشكيل نص عربي",
+      "status": "candidate",
+      "note": "مكتبة بتوصل الحروف العربي صح في أي أداة بتبنيها بنفسك.",
+      "free": "MIT · تجاري مسموح"
+    },
+    {
+      "name": "HarfBuzz",
+      "url": "https://github.com/harfbuzz/harfbuzz",
+      "tag": "تشكيل نص عربي",
+      "status": "candidate",
+      "note": "المحرك اللي بيشكل الحروف في المتصفحات والأدوات. موجود جاهز جوه Remotion وChrome.",
+      "free": "Old MIT · تجاري مسموح"
+    },
+    {
+      "name": "OpenVoice V2",
+      "url": "https://github.com/myshell-ai/OpenVoice",
+      "tag": "تحويل صوت",
+      "status": "candidate",
+      "note": "بياخد كلام مصري من أي مصدر ويلبسه نبرة صوتك. جودته بالعربي لسه ما اتجربتش.",
+      "free": "MIT · تجاري مسموح"
     }
   ]
 }
