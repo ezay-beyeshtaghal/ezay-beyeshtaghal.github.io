@@ -1,0 +1,1995 @@
+{
+  "generated_at": "2026-12-23T15:22:39+02:00",
+  "data_as_of": "2026-12-23T15:20:00+02:00",
+  "source": "channel_read_live",
+  "pipeline": [
+    {
+      "stage": "سكريبت",
+      "count": null
+    },
+    {
+      "stage": "فيلم",
+      "count": null
+    },
+    {
+      "stage": "حزمة",
+      "count": null
+    }
+  ],
+  "today": {
+    "published": [],
+    "scheduled": []
+  },
+  "blockers": [
+    {
+      "what": "سلوت ١٥ ديسمبر ٠٩:٣٠Z محجوز وحزمته ناقصة",
+      "why": "السلوت محجوز، ومفيش c19 ولا فيلم في إيدي — والفيلم الطويل القديم اتلغى بقرار اللجنة",
+      "needs": "c19 من فريق السكريبتات",
+      "since": "2026-12-14 01:30"
+    },
+    {
+      "what": "فيلم موقوف: موضوعه مكرر",
+      "why": "العنوان مطابق لفيلم مجدول — الحزمة جاهزة والفيلم ما اترفعش",
+      "needs": "قرار: إلغاء أو إعادة تأطير",
+      "since": "2026-12-13 21:00"
+    },
+    {
+      "what": "طابور الأفلام الجديدة",
+      "why": "صفر فيلم جديد مبني — ٩ من ١٠ موضوعات مالهاش حزمة على الديسك، والسكربتات مش عندي",
+      "needs": "c19_<slug>.txt و align_c19.txt من فريق السكريبتات",
+      "since": "2026-12-14 01:13"
+    }
+  ],
+  "films_public_count": 324,
+  "films_total_channel": 378,
+  "films": [
+    {
+      "video_id": "LIE9XhvDf6E",
+      "stage": "published",
+      "published_at": "2026-12-22T18:28:42Z",
+      "url": "https://youtu.be/LIE9XhvDf6E"
+    },
+    {
+      "video_id": "Epi5rM19zoE",
+      "stage": "published",
+      "published_at": "2026-12-22T16:52:46Z",
+      "url": "https://youtu.be/Epi5rM19zoE"
+    },
+    {
+      "video_id": "4-DGo80CqR0",
+      "stage": "published",
+      "published_at": "2026-12-22T14:54:43Z",
+      "url": "https://youtu.be/4-DGo80CqR0"
+    },
+    {
+      "video_id": "IdYIPAr0XWc",
+      "stage": "published",
+      "published_at": "2026-12-21T15:08:15Z",
+      "url": "https://youtu.be/IdYIPAr0XWc"
+    },
+    {
+      "video_id": "RQhgpj-8eBc",
+      "stage": "published",
+      "published_at": "2026-12-20T08:35:55Z",
+      "url": "https://youtu.be/RQhgpj-8eBc"
+    },
+    {
+      "video_id": "RkATDaQZNps",
+      "stage": "published",
+      "published_at": "2026-12-18T09:13:19Z",
+      "url": "https://youtu.be/RkATDaQZNps"
+    },
+    {
+      "video_id": "R7hwAOokSv0",
+      "stage": "published",
+      "published_at": "2026-12-16T18:21:48Z",
+      "url": "https://youtu.be/R7hwAOokSv0"
+    },
+    {
+      "video_id": "ANbj1-ZQxWE",
+      "stage": "published",
+      "published_at": "2026-12-16T17:51:47Z",
+      "url": "https://youtu.be/ANbj1-ZQxWE"
+    },
+    {
+      "video_id": "4LQ-0089JS4",
+      "stage": "published",
+      "published_at": "2026-12-16T17:21:38Z",
+      "url": "https://youtu.be/4LQ-0089JS4"
+    },
+    {
+      "video_id": "a9_ALT_xbdY",
+      "stage": "published",
+      "published_at": "2026-12-16T16:52:18Z",
+      "url": "https://youtu.be/a9_ALT_xbdY"
+    },
+    {
+      "video_id": "EKhankT3mdA",
+      "stage": "published",
+      "published_at": "2026-12-16T16:21:50Z",
+      "url": "https://youtu.be/EKhankT3mdA"
+    },
+    {
+      "video_id": "X4YvNYSSnKE",
+      "stage": "published",
+      "published_at": "2026-12-16T15:51:54Z",
+      "url": "https://youtu.be/X4YvNYSSnKE"
+    },
+    {
+      "video_id": "VVTnBhstNoo",
+      "stage": "published",
+      "published_at": "2026-12-16T15:22:01Z",
+      "url": "https://youtu.be/VVTnBhstNoo"
+    },
+    {
+      "video_id": "0FxxdADq1K4",
+      "stage": "published",
+      "published_at": "2026-12-16T14:52:10Z",
+      "url": "https://youtu.be/0FxxdADq1K4"
+    },
+    {
+      "video_id": "rW2vBxzzBF4",
+      "stage": "published",
+      "published_at": "2026-12-16T14:22:02Z",
+      "url": "https://youtu.be/rW2vBxzzBF4"
+    },
+    {
+      "video_id": "6qabZaLhMOg",
+      "stage": "published",
+      "published_at": "2026-12-16T13:51:43Z",
+      "url": "https://youtu.be/6qabZaLhMOg"
+    },
+    {
+      "video_id": "fb3G8Hag1bk",
+      "stage": "published",
+      "published_at": "2026-12-16T13:22:12Z",
+      "url": "https://youtu.be/fb3G8Hag1bk"
+    },
+    {
+      "video_id": "D1fi5Iqc78U",
+      "stage": "published",
+      "published_at": "2026-12-16T12:52:11Z",
+      "url": "https://youtu.be/D1fi5Iqc78U"
+    },
+    {
+      "video_id": "YbA0BGFYs0s",
+      "stage": "published",
+      "published_at": "2026-12-16T12:22:12Z",
+      "url": "https://youtu.be/YbA0BGFYs0s"
+    },
+    {
+      "video_id": "hlKkPp2C6PM",
+      "stage": "published",
+      "published_at": "2026-12-16T11:52:17Z",
+      "url": "https://youtu.be/hlKkPp2C6PM"
+    },
+    {
+      "video_id": "bjHWL6KTZRE",
+      "stage": "published",
+      "published_at": "2026-12-16T11:21:43Z",
+      "url": "https://youtu.be/bjHWL6KTZRE"
+    },
+    {
+      "video_id": "Ut9vtYjooxU",
+      "stage": "published",
+      "published_at": "2026-12-16T10:51:44Z",
+      "url": "https://youtu.be/Ut9vtYjooxU"
+    },
+    {
+      "video_id": "plr6Qe6bubQ",
+      "stage": "published",
+      "published_at": "2026-12-16T10:21:39Z",
+      "url": "https://youtu.be/plr6Qe6bubQ"
+    },
+    {
+      "video_id": "FYr2NNl6M40",
+      "stage": "published",
+      "published_at": "2026-12-16T09:52:02Z",
+      "url": "https://youtu.be/FYr2NNl6M40"
+    },
+    {
+      "video_id": "iBxzfpafxNs",
+      "stage": "published",
+      "published_at": "2026-12-16T09:21:49Z",
+      "url": "https://youtu.be/iBxzfpafxNs"
+    },
+    {
+      "video_id": "0xHdtP0_OAI",
+      "stage": "published",
+      "published_at": "2026-12-16T08:52:12Z",
+      "url": "https://youtu.be/0xHdtP0_OAI"
+    },
+    {
+      "video_id": "n5dHxn2X7oo",
+      "stage": "published",
+      "published_at": "2026-12-16T08:21:44Z",
+      "url": "https://youtu.be/n5dHxn2X7oo"
+    },
+    {
+      "video_id": "LwX5q8D9tgM",
+      "stage": "published",
+      "published_at": "2026-12-16T07:52:08Z",
+      "url": "https://youtu.be/LwX5q8D9tgM"
+    },
+    {
+      "video_id": "3I43g_wzTls",
+      "stage": "published",
+      "published_at": "2026-12-16T07:21:59Z",
+      "url": "https://youtu.be/3I43g_wzTls"
+    },
+    {
+      "video_id": "JUAG42PWUWw",
+      "stage": "published",
+      "published_at": "2026-12-16T06:52:13Z",
+      "url": "https://youtu.be/JUAG42PWUWw"
+    },
+    {
+      "video_id": "xowSYbqSCfs",
+      "stage": "published",
+      "published_at": "2026-12-16T06:22:11Z",
+      "url": "https://youtu.be/xowSYbqSCfs"
+    },
+    {
+      "video_id": "5hHRSkw6vsE",
+      "stage": "published",
+      "published_at": "2026-12-16T05:51:42Z",
+      "url": "https://youtu.be/5hHRSkw6vsE"
+    },
+    {
+      "video_id": "5Wj5bIHKO7g",
+      "stage": "published",
+      "published_at": "2026-12-16T05:22:17Z",
+      "url": "https://youtu.be/5Wj5bIHKO7g"
+    },
+    {
+      "video_id": "lh7fSs5dlpQ",
+      "stage": "published",
+      "published_at": "2026-12-16T04:51:58Z",
+      "url": "https://youtu.be/lh7fSs5dlpQ"
+    },
+    {
+      "video_id": "VnBzBWKhCx8",
+      "stage": "published",
+      "published_at": "2026-12-16T04:21:40Z",
+      "url": "https://youtu.be/VnBzBWKhCx8"
+    },
+    {
+      "video_id": "biYqtHigNLg",
+      "stage": "published",
+      "published_at": "2026-12-16T03:51:44Z",
+      "url": "https://youtu.be/biYqtHigNLg"
+    },
+    {
+      "video_id": "YLkVXz1ZjsM",
+      "stage": "published",
+      "published_at": "2026-12-16T03:21:38Z",
+      "url": "https://youtu.be/YLkVXz1ZjsM"
+    },
+    {
+      "video_id": "7anov82vBK4",
+      "stage": "published",
+      "published_at": "2026-12-16T02:51:43Z",
+      "url": "https://youtu.be/7anov82vBK4"
+    },
+    {
+      "video_id": "wEknbHXx5QI",
+      "stage": "published",
+      "published_at": "2026-12-16T02:22:05Z",
+      "url": "https://youtu.be/wEknbHXx5QI"
+    },
+    {
+      "video_id": "m3g2oVL70dI",
+      "stage": "published",
+      "published_at": "2026-12-16T01:51:50Z",
+      "url": "https://youtu.be/m3g2oVL70dI"
+    },
+    {
+      "video_id": "4YP8A3AaxyQ",
+      "stage": "published",
+      "published_at": "2026-12-16T01:22:08Z",
+      "url": "https://youtu.be/4YP8A3AaxyQ"
+    },
+    {
+      "video_id": "D1oHcEpI1JQ",
+      "stage": "published",
+      "published_at": "2026-12-16T00:52:04Z",
+      "url": "https://youtu.be/D1oHcEpI1JQ"
+    },
+    {
+      "video_id": "qiZnK4EYuNU",
+      "stage": "published",
+      "published_at": "2026-12-16T00:21:49Z",
+      "url": "https://youtu.be/qiZnK4EYuNU"
+    },
+    {
+      "video_id": "M6VQmM4oUi4",
+      "stage": "published",
+      "published_at": "2026-12-15T23:51:55Z",
+      "url": "https://youtu.be/M6VQmM4oUi4"
+    },
+    {
+      "video_id": "3qgzUEMAjCM",
+      "stage": "published",
+      "published_at": "2026-12-15T23:22:01Z",
+      "url": "https://youtu.be/3qgzUEMAjCM"
+    },
+    {
+      "video_id": "FMYAJNmcbDw",
+      "stage": "published",
+      "published_at": "2026-12-15T22:52:06Z",
+      "url": "https://youtu.be/FMYAJNmcbDw"
+    },
+    {
+      "video_id": "S6xpnLZlfU4",
+      "stage": "published",
+      "published_at": "2026-12-15T22:21:41Z",
+      "url": "https://youtu.be/S6xpnLZlfU4"
+    },
+    {
+      "video_id": "VnMSCBur83c",
+      "stage": "published",
+      "published_at": "2026-12-15T21:48:22Z",
+      "url": "https://youtu.be/VnMSCBur83c"
+    },
+    {
+      "video_id": "G2GoIJ6dLn4",
+      "stage": "published",
+      "published_at": "2026-12-15T15:30:32Z",
+      "url": "https://youtu.be/G2GoIJ6dLn4"
+    },
+    {
+      "video_id": "kSaVs60hYp4",
+      "stage": "published",
+      "published_at": "2026-12-15T06:00:30Z",
+      "url": "https://youtu.be/kSaVs60hYp4"
+    },
+    {
+      "video_id": "Q9UIP5iYdoY",
+      "stage": "published",
+      "published_at": "2026-12-14T17:30:34Z",
+      "url": "https://youtu.be/Q9UIP5iYdoY"
+    },
+    {
+      "video_id": "NCtFaEDz-G0",
+      "stage": "published",
+      "published_at": "2026-12-14T15:30:07Z",
+      "url": "https://youtu.be/NCtFaEDz-G0"
+    },
+    {
+      "video_id": "7Cbd13qx62A",
+      "stage": "published",
+      "published_at": "2026-12-14T14:00:27Z",
+      "url": "https://youtu.be/7Cbd13qx62A"
+    },
+    {
+      "video_id": "8QBZ-u0TGPg",
+      "stage": "published",
+      "published_at": "2026-12-14T12:30:16Z",
+      "url": "https://youtu.be/8QBZ-u0TGPg"
+    },
+    {
+      "video_id": "Q5UP3HXJzfc",
+      "stage": "published",
+      "published_at": "2026-12-14T11:00:03Z",
+      "url": "https://youtu.be/Q5UP3HXJzfc"
+    },
+    {
+      "video_id": "O9uiV-ltwCs",
+      "stage": "published",
+      "published_at": "2026-12-14T09:30:25Z",
+      "url": "https://youtu.be/O9uiV-ltwCs"
+    },
+    {
+      "video_id": "anWU1-IxP8A",
+      "stage": "published",
+      "published_at": "2026-12-14T08:00:01Z",
+      "url": "https://youtu.be/anWU1-IxP8A"
+    },
+    {
+      "video_id": "3iuF9Ib-M5E",
+      "stage": "published",
+      "published_at": "2026-12-14T06:00:31Z",
+      "url": "https://youtu.be/3iuF9Ib-M5E"
+    },
+    {
+      "video_id": "3uGEwy3nCK8",
+      "stage": "published",
+      "published_at": "2026-12-13T17:30:09Z",
+      "url": "https://youtu.be/3uGEwy3nCK8"
+    },
+    {
+      "video_id": "MFXRXhAdrwc",
+      "stage": "published",
+      "published_at": "2026-12-13T15:30:09Z",
+      "url": "https://youtu.be/MFXRXhAdrwc"
+    },
+    {
+      "video_id": "hCmDztHTYDU",
+      "stage": "published",
+      "published_at": "2026-12-13T14:00:04Z",
+      "url": "https://youtu.be/hCmDztHTYDU"
+    },
+    {
+      "video_id": "A08l-cSquAE",
+      "stage": "published",
+      "published_at": "2026-12-13T12:30:38Z",
+      "url": "https://youtu.be/A08l-cSquAE"
+    },
+    {
+      "video_id": "p456j_JI4uI",
+      "stage": "published",
+      "published_at": "2026-12-13T11:00:07Z",
+      "url": "https://youtu.be/p456j_JI4uI"
+    },
+    {
+      "video_id": "Yz92aiuC-G0",
+      "stage": "published",
+      "published_at": "2026-12-13T08:00:35Z",
+      "url": "https://youtu.be/Yz92aiuC-G0"
+    },
+    {
+      "video_id": "UccMgacLn18",
+      "stage": "published",
+      "published_at": "2026-12-12T17:30:36Z",
+      "url": "https://youtu.be/UccMgacLn18"
+    },
+    {
+      "video_id": "9RGwDOI2WbE",
+      "stage": "published",
+      "published_at": "2026-12-12T14:00:25Z",
+      "url": "https://youtu.be/9RGwDOI2WbE"
+    },
+    {
+      "video_id": "qEm2xuHKYkA",
+      "stage": "published",
+      "published_at": "2026-12-12T12:30:04Z",
+      "url": "https://youtu.be/qEm2xuHKYkA"
+    },
+    {
+      "video_id": "LnT3HZSoysw",
+      "stage": "published",
+      "published_at": "2026-12-12T11:00:17Z",
+      "url": "https://youtu.be/LnT3HZSoysw"
+    },
+    {
+      "video_id": "kMf9DO8qOpE",
+      "stage": "published",
+      "published_at": "2026-12-12T09:30:16Z",
+      "url": "https://youtu.be/kMf9DO8qOpE"
+    },
+    {
+      "video_id": "y77Tlbkw68w",
+      "stage": "published",
+      "published_at": "2026-12-12T08:00:18Z",
+      "url": "https://youtu.be/y77Tlbkw68w"
+    },
+    {
+      "video_id": "RwbHoyoRGbc",
+      "stage": "published",
+      "published_at": "2026-12-12T06:00:35Z",
+      "url": "https://youtu.be/RwbHoyoRGbc"
+    },
+    {
+      "video_id": "9TPQTWJ0yCo",
+      "stage": "published",
+      "published_at": "2026-12-11T15:30:10Z",
+      "url": "https://youtu.be/9TPQTWJ0yCo"
+    },
+    {
+      "video_id": "pSJkoQFd4PY",
+      "stage": "published",
+      "published_at": "2026-12-11T14:00:04Z",
+      "url": "https://youtu.be/pSJkoQFd4PY"
+    },
+    {
+      "video_id": "J4pAwRrQcLU",
+      "stage": "published",
+      "published_at": "2026-12-11T12:30:06Z",
+      "url": "https://youtu.be/J4pAwRrQcLU"
+    },
+    {
+      "video_id": "TNFsqvTJ2RU",
+      "stage": "published",
+      "published_at": "2026-12-11T11:00:17Z",
+      "url": "https://youtu.be/TNFsqvTJ2RU"
+    },
+    {
+      "video_id": "8ZyIjG5VMmM",
+      "stage": "published",
+      "published_at": "2026-12-11T06:30:30Z",
+      "url": "https://youtu.be/8ZyIjG5VMmM"
+    },
+    {
+      "video_id": "Sz-B9ybWx1g",
+      "stage": "published",
+      "published_at": "2026-12-11T05:00:36Z",
+      "url": "https://youtu.be/Sz-B9ybWx1g"
+    },
+    {
+      "video_id": "MCVY0LRcjfY",
+      "stage": "published",
+      "published_at": "2026-12-10T18:00:36Z",
+      "url": "https://youtu.be/MCVY0LRcjfY"
+    },
+    {
+      "video_id": "_I7A28jOFQM",
+      "stage": "published",
+      "published_at": "2026-12-10T14:00:23Z",
+      "url": "https://youtu.be/_I7A28jOFQM"
+    },
+    {
+      "video_id": "AvbBfHR1NTE",
+      "stage": "published",
+      "published_at": "2026-12-10T12:30:21Z",
+      "url": "https://youtu.be/AvbBfHR1NTE"
+    },
+    {
+      "video_id": "IiLDNiD-UE8",
+      "stage": "published",
+      "published_at": "2026-12-10T11:00:12Z",
+      "url": "https://youtu.be/IiLDNiD-UE8"
+    },
+    {
+      "video_id": "gpQCN--tFIM",
+      "stage": "published",
+      "published_at": "2026-12-10T09:30:22Z",
+      "url": "https://youtu.be/gpQCN--tFIM"
+    },
+    {
+      "video_id": "38cGC9vB428",
+      "stage": "published",
+      "published_at": "2026-12-10T08:00:31Z",
+      "url": "https://youtu.be/38cGC9vB428"
+    },
+    {
+      "video_id": "cNNxfA5yy3c",
+      "stage": "published",
+      "published_at": "2026-12-10T06:30:11Z",
+      "url": "https://youtu.be/cNNxfA5yy3c"
+    },
+    {
+      "video_id": "2WxU2d3mh_w",
+      "stage": "published",
+      "published_at": "2026-12-09T20:30:04Z",
+      "url": "https://youtu.be/2WxU2d3mh_w"
+    },
+    {
+      "video_id": "G6ii1iADMBU",
+      "stage": "published",
+      "published_at": "2026-12-09T18:30:00Z",
+      "url": "https://youtu.be/G6ii1iADMBU"
+    },
+    {
+      "video_id": "eM54spCV1hA",
+      "stage": "published",
+      "published_at": "2026-12-09T17:00:17Z",
+      "url": "https://youtu.be/eM54spCV1hA"
+    },
+    {
+      "video_id": "9OyxcO7FnF0",
+      "stage": "published",
+      "published_at": "2026-12-09T15:30:27Z",
+      "url": "https://youtu.be/9OyxcO7FnF0"
+    },
+    {
+      "video_id": "ULkYAXJ3RAw",
+      "stage": "published",
+      "published_at": "2026-12-09T14:00:21Z",
+      "url": "https://youtu.be/ULkYAXJ3RAw"
+    },
+    {
+      "video_id": "qSrXIm76kbk",
+      "stage": "published",
+      "published_at": "2026-12-09T12:30:29Z",
+      "url": "https://youtu.be/qSrXIm76kbk"
+    },
+    {
+      "video_id": "-1KAxhbhQN0",
+      "stage": "published",
+      "published_at": "2026-12-09T11:00:32Z",
+      "url": "https://youtu.be/-1KAxhbhQN0"
+    },
+    {
+      "video_id": "hKpT0cxOncA",
+      "stage": "published",
+      "published_at": "2026-12-09T09:30:16Z",
+      "url": "https://youtu.be/hKpT0cxOncA"
+    },
+    {
+      "video_id": "EGkk9yYwnrg",
+      "stage": "published",
+      "published_at": "2026-12-09T08:00:24Z",
+      "url": "https://youtu.be/EGkk9yYwnrg"
+    },
+    {
+      "video_id": "EdMfvqqXygI",
+      "stage": "published",
+      "published_at": "2026-12-09T06:30:15Z",
+      "url": "https://youtu.be/EdMfvqqXygI"
+    },
+    {
+      "video_id": "72BFpiw1h-c",
+      "stage": "published",
+      "published_at": "2026-12-09T05:00:11Z",
+      "url": "https://youtu.be/72BFpiw1h-c"
+    },
+    {
+      "video_id": "AlIVIk_gW20",
+      "stage": "published",
+      "published_at": "2026-12-08T14:15:32Z",
+      "url": "https://youtu.be/AlIVIk_gW20"
+    },
+    {
+      "video_id": "uUe3tTB9Mk8",
+      "stage": "published",
+      "published_at": "2026-12-08T13:30:06Z",
+      "url": "https://youtu.be/uUe3tTB9Mk8"
+    },
+    {
+      "video_id": "GICZ0LutaS4",
+      "stage": "published",
+      "published_at": "2026-12-08T12:00:06Z",
+      "url": "https://youtu.be/GICZ0LutaS4"
+    },
+    {
+      "video_id": "BO6hK4ummKs",
+      "stage": "published",
+      "published_at": "2026-12-08T11:15:01Z",
+      "url": "https://youtu.be/BO6hK4ummKs"
+    },
+    {
+      "video_id": "km-Ua2XFocU",
+      "stage": "published",
+      "published_at": "2026-12-08T10:30:10Z",
+      "url": "https://youtu.be/km-Ua2XFocU"
+    },
+    {
+      "video_id": "d0O1PrDD520",
+      "stage": "published",
+      "published_at": "2026-12-08T09:45:05Z",
+      "url": "https://youtu.be/d0O1PrDD520"
+    },
+    {
+      "video_id": "E2-OYuESKl4",
+      "stage": "published",
+      "published_at": "2026-12-08T09:00:11Z",
+      "url": "https://youtu.be/E2-OYuESKl4"
+    },
+    {
+      "video_id": "p0xNsrYj1No",
+      "stage": "published",
+      "published_at": "2026-12-08T07:30:30Z",
+      "url": "https://youtu.be/p0xNsrYj1No"
+    },
+    {
+      "video_id": "9nLyc1xto3g",
+      "stage": "published",
+      "published_at": "2026-12-08T06:45:36Z",
+      "url": "https://youtu.be/9nLyc1xto3g"
+    },
+    {
+      "video_id": "iDluCPDRX3c",
+      "stage": "published",
+      "published_at": "2026-12-08T06:00:06Z",
+      "url": "https://youtu.be/iDluCPDRX3c"
+    },
+    {
+      "video_id": "_o4Q_I4OBu4",
+      "stage": "published",
+      "published_at": "2026-12-07T19:30:31Z",
+      "url": "https://youtu.be/_o4Q_I4OBu4"
+    },
+    {
+      "video_id": "oc1qszEJBQo",
+      "stage": "published",
+      "published_at": "2026-12-07T18:00:31Z",
+      "url": "https://youtu.be/oc1qszEJBQo"
+    },
+    {
+      "video_id": "FxAhgBajusI",
+      "stage": "published",
+      "published_at": "2026-12-07T16:30:34Z",
+      "url": "https://youtu.be/FxAhgBajusI"
+    },
+    {
+      "video_id": "VNbuW8m232Q",
+      "stage": "published",
+      "published_at": "2026-12-07T15:30:26Z",
+      "url": "https://youtu.be/VNbuW8m232Q"
+    },
+    {
+      "video_id": "fLWgjyFefso",
+      "stage": "published",
+      "published_at": "2026-12-07T14:30:07Z",
+      "url": "https://youtu.be/fLWgjyFefso"
+    },
+    {
+      "video_id": "jHJ20H5wRtw",
+      "stage": "published",
+      "published_at": "2026-12-07T13:30:12Z",
+      "url": "https://youtu.be/jHJ20H5wRtw"
+    },
+    {
+      "video_id": "6Cj-5Ge1TyI",
+      "stage": "published",
+      "published_at": "2026-12-07T12:00:13Z",
+      "url": "https://youtu.be/6Cj-5Ge1TyI"
+    },
+    {
+      "video_id": "NeXoTBxvxJk",
+      "stage": "published",
+      "published_at": "2026-12-07T10:30:16Z",
+      "url": "https://youtu.be/NeXoTBxvxJk"
+    },
+    {
+      "video_id": "lqJeo-ajbPg",
+      "stage": "published",
+      "published_at": "2026-12-07T09:00:15Z",
+      "url": "https://youtu.be/lqJeo-ajbPg"
+    },
+    {
+      "video_id": "Ya50s-Yj664",
+      "stage": "published",
+      "published_at": "2026-12-07T07:30:02Z",
+      "url": "https://youtu.be/Ya50s-Yj664"
+    },
+    {
+      "video_id": "DKcvDvYxeQY",
+      "stage": "published",
+      "published_at": "2026-12-07T06:00:37Z",
+      "url": "https://youtu.be/DKcvDvYxeQY"
+    },
+    {
+      "video_id": "6QzyYhAN6Dk",
+      "stage": "published",
+      "published_at": "2026-12-06T18:00:36Z",
+      "url": "https://youtu.be/6QzyYhAN6Dk"
+    },
+    {
+      "video_id": "hEZjWpK1Sq4",
+      "stage": "published",
+      "published_at": "2026-12-06T17:00:13Z",
+      "url": "https://youtu.be/hEZjWpK1Sq4"
+    },
+    {
+      "video_id": "daV8CKUb__g",
+      "stage": "published",
+      "published_at": "2026-12-06T16:00:10Z",
+      "url": "https://youtu.be/daV8CKUb__g"
+    },
+    {
+      "video_id": "Ubfiu1-66hc",
+      "stage": "published",
+      "published_at": "2026-12-06T15:00:10Z",
+      "url": "https://youtu.be/Ubfiu1-66hc"
+    },
+    {
+      "video_id": "4SLjfSoFm28",
+      "stage": "published",
+      "published_at": "2026-12-06T14:00:15Z",
+      "url": "https://youtu.be/4SLjfSoFm28"
+    },
+    {
+      "video_id": "MNBGl3SwkfM",
+      "stage": "published",
+      "published_at": "2026-12-06T13:00:38Z",
+      "url": "https://youtu.be/MNBGl3SwkfM"
+    },
+    {
+      "video_id": "idDGicoLTIQ",
+      "stage": "published",
+      "published_at": "2026-12-06T12:00:24Z",
+      "url": "https://youtu.be/idDGicoLTIQ"
+    },
+    {
+      "video_id": "VlVqmT5XMU8",
+      "stage": "published",
+      "published_at": "2026-12-06T11:30:18Z",
+      "url": "https://youtu.be/VlVqmT5XMU8"
+    },
+    {
+      "video_id": "U5ba7vGAcm4",
+      "stage": "published",
+      "published_at": "2026-12-06T10:00:09Z",
+      "url": "https://youtu.be/U5ba7vGAcm4"
+    },
+    {
+      "video_id": "Ql2ZuFtsSes",
+      "stage": "published",
+      "published_at": "2026-12-06T09:10:34Z",
+      "url": "https://youtu.be/Ql2ZuFtsSes"
+    },
+    {
+      "video_id": "FagqYBwelp0",
+      "stage": "published",
+      "published_at": "2026-12-06T08:30:17Z",
+      "url": "https://youtu.be/FagqYBwelp0"
+    },
+    {
+      "video_id": "X2ZlHyK4giQ",
+      "stage": "published",
+      "published_at": "2026-12-06T07:00:01Z",
+      "url": "https://youtu.be/X2ZlHyK4giQ"
+    },
+    {
+      "video_id": "oGlU3y4kjAo",
+      "stage": "published",
+      "published_at": "2026-12-06T06:40:16Z",
+      "url": "https://youtu.be/oGlU3y4kjAo"
+    },
+    {
+      "video_id": "2GMpuDdPYI4",
+      "stage": "published",
+      "published_at": "2026-12-06T06:00:29Z",
+      "url": "https://youtu.be/2GMpuDdPYI4"
+    },
+    {
+      "video_id": "52G0S1xW2gs",
+      "stage": "published",
+      "published_at": "2026-12-05T21:00:33Z",
+      "url": "https://youtu.be/52G0S1xW2gs"
+    },
+    {
+      "video_id": "DmphZun1jO4",
+      "stage": "published",
+      "published_at": "2026-12-05T19:30:11Z",
+      "url": "https://youtu.be/DmphZun1jO4"
+    },
+    {
+      "video_id": "vmzJo69m-PA",
+      "stage": "published",
+      "published_at": "2026-12-05T18:00:09Z",
+      "url": "https://youtu.be/vmzJo69m-PA"
+    },
+    {
+      "video_id": "vbd0lPEyOUU",
+      "stage": "published",
+      "published_at": "2026-12-05T16:30:09Z",
+      "url": "https://youtu.be/vbd0lPEyOUU"
+    },
+    {
+      "video_id": "MqCXPQjg9u0",
+      "stage": "published",
+      "published_at": "2026-12-05T15:00:39Z",
+      "url": "https://youtu.be/MqCXPQjg9u0"
+    },
+    {
+      "video_id": "q-rdUQFfx0Y",
+      "stage": "published",
+      "published_at": "2026-12-05T13:30:23Z",
+      "url": "https://youtu.be/q-rdUQFfx0Y"
+    },
+    {
+      "video_id": "jCmuleBNoAg",
+      "stage": "published",
+      "published_at": "2026-12-05T12:00:33Z",
+      "url": "https://youtu.be/jCmuleBNoAg"
+    },
+    {
+      "video_id": "pn1wzFg1HN0",
+      "stage": "published",
+      "published_at": "2026-12-05T10:30:39Z",
+      "url": "https://youtu.be/pn1wzFg1HN0"
+    },
+    {
+      "video_id": "IoV3Hy2HJo8",
+      "stage": "published",
+      "published_at": "2026-12-05T09:00:07Z",
+      "url": "https://youtu.be/IoV3Hy2HJo8"
+    },
+    {
+      "video_id": "Ij7uRuOUim4",
+      "stage": "published",
+      "published_at": "2026-12-05T08:00:04Z",
+      "url": "https://youtu.be/Ij7uRuOUim4"
+    },
+    {
+      "video_id": "U6zuxBVtXnM",
+      "stage": "published",
+      "published_at": "2026-12-05T07:00:21Z",
+      "url": "https://youtu.be/U6zuxBVtXnM"
+    },
+    {
+      "video_id": "0fndnSc2Do8",
+      "stage": "published",
+      "published_at": "2026-12-05T05:31:10Z",
+      "url": "https://youtu.be/0fndnSc2Do8"
+    },
+    {
+      "video_id": "cXgk-hwIAJM",
+      "stage": "published",
+      "published_at": "2026-12-05T04:01:04Z",
+      "url": "https://youtu.be/cXgk-hwIAJM"
+    },
+    {
+      "video_id": "z-VDUPWb-CU",
+      "stage": "published",
+      "published_at": "2026-12-05T02:31:33Z",
+      "url": "https://youtu.be/z-VDUPWb-CU"
+    },
+    {
+      "video_id": "25-9c-QVfZk",
+      "stage": "published",
+      "published_at": "2026-12-05T01:01:16Z",
+      "url": "https://youtu.be/25-9c-QVfZk"
+    },
+    {
+      "video_id": "kH9FiYDUgEc",
+      "stage": "published",
+      "published_at": "2026-12-04T23:31:11Z",
+      "url": "https://youtu.be/kH9FiYDUgEc"
+    },
+    {
+      "video_id": "tsOgTwGRewk",
+      "stage": "published",
+      "published_at": "2026-12-04T21:00:12Z",
+      "url": "https://youtu.be/tsOgTwGRewk"
+    },
+    {
+      "video_id": "cuKIU_9pIfA",
+      "stage": "published",
+      "published_at": "2026-12-04T20:00:12Z",
+      "url": "https://youtu.be/cuKIU_9pIfA"
+    },
+    {
+      "video_id": "tPx7Fj_UPYc",
+      "stage": "published",
+      "published_at": "2026-12-04T19:00:10Z",
+      "url": "https://youtu.be/tPx7Fj_UPYc"
+    },
+    {
+      "video_id": "m_e3v80BdPQ",
+      "stage": "published",
+      "published_at": "2026-12-04T17:00:04Z",
+      "url": "https://youtu.be/m_e3v80BdPQ"
+    },
+    {
+      "video_id": "RKB_WfDXkW4",
+      "stage": "published",
+      "published_at": "2026-12-04T16:31:12Z",
+      "url": "https://youtu.be/RKB_WfDXkW4"
+    },
+    {
+      "video_id": "Yiymvc_Xplw",
+      "stage": "published",
+      "published_at": "2026-12-04T15:01:28Z",
+      "url": "https://youtu.be/Yiymvc_Xplw"
+    },
+    {
+      "video_id": "IdqROIvYfcI",
+      "stage": "published",
+      "published_at": "2026-12-04T13:31:28Z",
+      "url": "https://youtu.be/IdqROIvYfcI"
+    },
+    {
+      "video_id": "KWO8117s8AQ",
+      "stage": "published",
+      "published_at": "2026-12-04T12:01:04Z",
+      "url": "https://youtu.be/KWO8117s8AQ"
+    },
+    {
+      "video_id": "jHGSAjvmdec",
+      "stage": "published",
+      "published_at": "2026-12-04T11:00:29Z",
+      "url": "https://youtu.be/jHGSAjvmdec"
+    },
+    {
+      "video_id": "l8Duf88_8eE",
+      "stage": "published",
+      "published_at": "2026-12-04T10:31:01Z",
+      "url": "https://youtu.be/l8Duf88_8eE"
+    },
+    {
+      "video_id": "27KILSAnOc0",
+      "stage": "published",
+      "published_at": "2026-12-04T09:51:25Z",
+      "url": "https://youtu.be/27KILSAnOc0"
+    },
+    {
+      "video_id": "1IrZwQt-zMg",
+      "stage": "published",
+      "published_at": "2026-12-04T09:10:31Z",
+      "url": "https://youtu.be/1IrZwQt-zMg"
+    },
+    {
+      "video_id": "jJm_4bqfbKQ",
+      "stage": "published",
+      "published_at": "2026-12-04T08:41:23Z",
+      "url": "https://youtu.be/jJm_4bqfbKQ"
+    },
+    {
+      "video_id": "YBsdQIEKgeg",
+      "stage": "published",
+      "published_at": "2026-12-04T08:29:09Z",
+      "url": "https://youtu.be/YBsdQIEKgeg"
+    },
+    {
+      "video_id": "jLLmOuZNLLc",
+      "stage": "published",
+      "published_at": "2026-12-04T07:48:23Z",
+      "url": "https://youtu.be/jLLmOuZNLLc"
+    },
+    {
+      "video_id": "R8Od4k97fvg",
+      "stage": "published",
+      "published_at": "2026-12-04T07:11:29Z",
+      "url": "https://youtu.be/R8Od4k97fvg"
+    },
+    {
+      "video_id": "XZPhjA3S-0o",
+      "stage": "published",
+      "published_at": "2026-12-04T07:07:31Z",
+      "url": "https://youtu.be/XZPhjA3S-0o"
+    },
+    {
+      "video_id": "M1sKrbEk_7E",
+      "stage": "published",
+      "published_at": "2026-12-04T06:26:09Z",
+      "url": "https://youtu.be/M1sKrbEk_7E"
+    },
+    {
+      "video_id": "PwCZLy0k1NY",
+      "stage": "published",
+      "published_at": "2026-12-04T06:02:07Z",
+      "url": "https://youtu.be/PwCZLy0k1NY"
+    },
+    {
+      "video_id": "aj0fvJpM6mw",
+      "stage": "published",
+      "published_at": "2026-12-04T05:41:27Z",
+      "url": "https://youtu.be/aj0fvJpM6mw"
+    },
+    {
+      "video_id": "_H8CM-5AZLw",
+      "stage": "published",
+      "published_at": "2026-12-04T04:11:03Z",
+      "url": "https://youtu.be/_H8CM-5AZLw"
+    },
+    {
+      "video_id": "PTa3rKD-aFs",
+      "stage": "published",
+      "published_at": "2026-12-04T02:41:27Z",
+      "url": "https://youtu.be/PTa3rKD-aFs"
+    },
+    {
+      "video_id": "ZSKKJ6WTWZM",
+      "stage": "published",
+      "published_at": "2026-12-04T01:01:32Z",
+      "url": "https://youtu.be/ZSKKJ6WTWZM"
+    },
+    {
+      "video_id": "fyBKg7YYrX8",
+      "stage": "published",
+      "published_at": "2026-12-03T23:31:31Z",
+      "url": "https://youtu.be/fyBKg7YYrX8"
+    },
+    {
+      "video_id": "a7e-8n8Q1ws",
+      "stage": "published",
+      "published_at": "2026-12-03T22:30:16Z",
+      "url": "https://youtu.be/a7e-8n8Q1ws"
+    },
+    {
+      "video_id": "Ko65DRo3bZ8",
+      "stage": "published",
+      "published_at": "2026-12-03T22:01:08Z",
+      "url": "https://youtu.be/Ko65DRo3bZ8"
+    },
+    {
+      "video_id": "fvOXNfqQi4Q",
+      "stage": "published",
+      "published_at": "2026-12-03T20:31:20Z",
+      "url": "https://youtu.be/fvOXNfqQi4Q"
+    },
+    {
+      "video_id": "FgJ5Jhb3-ms",
+      "stage": "published",
+      "published_at": "2026-12-03T19:01:28Z",
+      "url": "https://youtu.be/FgJ5Jhb3-ms"
+    },
+    {
+      "video_id": "F3ai9sHkKE8",
+      "stage": "published",
+      "published_at": "2026-12-03T17:31:01Z",
+      "url": "https://youtu.be/F3ai9sHkKE8"
+    },
+    {
+      "video_id": "kMaNkqtNfUo",
+      "stage": "published",
+      "published_at": "2026-12-03T16:01:34Z",
+      "url": "https://youtu.be/kMaNkqtNfUo"
+    },
+    {
+      "video_id": "6CHdiOkJQyY",
+      "stage": "published",
+      "published_at": "2026-12-03T14:31:14Z",
+      "url": "https://youtu.be/6CHdiOkJQyY"
+    },
+    {
+      "video_id": "y-0It2VXgG4",
+      "stage": "published",
+      "published_at": "2026-12-03T13:01:11Z",
+      "url": "https://youtu.be/y-0It2VXgG4"
+    },
+    {
+      "video_id": "tXYr6bLT2jI",
+      "stage": "published",
+      "published_at": "2026-12-03T11:31:12Z",
+      "url": "https://youtu.be/tXYr6bLT2jI"
+    },
+    {
+      "video_id": "jNkVcuuitAQ",
+      "stage": "published",
+      "published_at": "2026-12-03T10:06:29Z",
+      "url": "https://youtu.be/jNkVcuuitAQ"
+    },
+    {
+      "video_id": "85H1fX8629c",
+      "stage": "published",
+      "published_at": "2026-12-03T10:01:09Z",
+      "url": "https://youtu.be/85H1fX8629c"
+    },
+    {
+      "video_id": "ocA-1otO-4I",
+      "stage": "published",
+      "published_at": "2026-12-03T08:31:24Z",
+      "url": "https://youtu.be/ocA-1otO-4I"
+    },
+    {
+      "video_id": "U2jXvQPm46s",
+      "stage": "published",
+      "published_at": "2026-12-03T07:01:05Z",
+      "url": "https://youtu.be/U2jXvQPm46s"
+    },
+    {
+      "video_id": "8EO2gfizsw8",
+      "stage": "published",
+      "published_at": "2026-12-03T05:31:07Z",
+      "url": "https://youtu.be/8EO2gfizsw8"
+    },
+    {
+      "video_id": "D6GRFCPtDog",
+      "stage": "published",
+      "published_at": "2026-12-03T04:01:37Z",
+      "url": "https://youtu.be/D6GRFCPtDog"
+    },
+    {
+      "video_id": "uYEztuMHWSI",
+      "stage": "published",
+      "published_at": "2026-12-03T02:31:37Z",
+      "url": "https://youtu.be/uYEztuMHWSI"
+    },
+    {
+      "video_id": "ROcvRo9jA9o",
+      "stage": "published",
+      "published_at": "2026-12-03T01:01:16Z",
+      "url": "https://youtu.be/ROcvRo9jA9o"
+    },
+    {
+      "video_id": "6wa1nY-dxs4",
+      "stage": "published",
+      "published_at": "2026-12-03T00:55:39Z",
+      "url": "https://youtu.be/6wa1nY-dxs4"
+    },
+    {
+      "video_id": "389BUNVG0rA",
+      "stage": "published",
+      "published_at": "2026-12-03T00:53:26Z",
+      "url": "https://youtu.be/389BUNVG0rA"
+    },
+    {
+      "video_id": "mvRLrnQ6JMA",
+      "stage": "published",
+      "published_at": "2026-12-03T00:49:57Z",
+      "url": "https://youtu.be/mvRLrnQ6JMA"
+    },
+    {
+      "video_id": "hNRbISpOLts",
+      "stage": "published",
+      "published_at": "2026-12-03T00:46:25Z",
+      "url": "https://youtu.be/hNRbISpOLts"
+    },
+    {
+      "video_id": "I2KYUyHf--8",
+      "stage": "published",
+      "published_at": "2026-12-03T00:44:10Z",
+      "url": "https://youtu.be/I2KYUyHf--8"
+    },
+    {
+      "video_id": "yr5DarDSMlg",
+      "stage": "published",
+      "published_at": "2026-12-03T00:40:33Z",
+      "url": "https://youtu.be/yr5DarDSMlg"
+    },
+    {
+      "video_id": "UI8kaI05KB0",
+      "stage": "published",
+      "published_at": "2026-12-03T00:38:21Z",
+      "url": "https://youtu.be/UI8kaI05KB0"
+    },
+    {
+      "video_id": "CQt5K1991Bs",
+      "stage": "published",
+      "published_at": "2026-12-03T00:33:34Z",
+      "url": "https://youtu.be/CQt5K1991Bs"
+    },
+    {
+      "video_id": "ygHWT0eTV9Q",
+      "stage": "published",
+      "published_at": "2026-12-03T00:30:29Z",
+      "url": "https://youtu.be/ygHWT0eTV9Q"
+    },
+    {
+      "video_id": "K76Gylf-reY",
+      "stage": "published",
+      "published_at": "2026-12-03T00:21:20Z",
+      "url": "https://youtu.be/K76Gylf-reY"
+    },
+    {
+      "video_id": "8f9s2JeG3S0",
+      "stage": "published",
+      "published_at": "2026-12-03T00:15:05Z",
+      "url": "https://youtu.be/8f9s2JeG3S0"
+    },
+    {
+      "video_id": "dJ2Y8Pd-WDw",
+      "stage": "published",
+      "published_at": "2026-12-03T00:13:11Z",
+      "url": "https://youtu.be/dJ2Y8Pd-WDw"
+    },
+    {
+      "video_id": "76RdvpHL4QI",
+      "stage": "published",
+      "published_at": "2026-12-03T00:06:01Z",
+      "url": "https://youtu.be/76RdvpHL4QI"
+    },
+    {
+      "video_id": "6qDKD8XYeE8",
+      "stage": "published",
+      "published_at": "2026-12-02T23:58:58Z",
+      "url": "https://youtu.be/6qDKD8XYeE8"
+    },
+    {
+      "video_id": "Mx4RooeaNSo",
+      "stage": "published",
+      "published_at": "2026-12-02T23:57:20Z",
+      "url": "https://youtu.be/Mx4RooeaNSo"
+    },
+    {
+      "video_id": "WugvSDp6NQs",
+      "stage": "published",
+      "published_at": "2026-12-02T23:44:02Z",
+      "url": "https://youtu.be/WugvSDp6NQs"
+    },
+    {
+      "video_id": "qP5WFu-V3-k",
+      "stage": "published",
+      "published_at": "2026-12-02T23:39:47Z",
+      "url": "https://youtu.be/qP5WFu-V3-k"
+    },
+    {
+      "video_id": "6m9twBz1_0U",
+      "stage": "published",
+      "published_at": "2026-12-02T23:36:02Z",
+      "url": "https://youtu.be/6m9twBz1_0U"
+    },
+    {
+      "video_id": "tD_eDis9hKg",
+      "stage": "published",
+      "published_at": "2026-12-02T23:32:33Z",
+      "url": "https://youtu.be/tD_eDis9hKg"
+    },
+    {
+      "video_id": "MBc2pmU91gw",
+      "stage": "published",
+      "published_at": "2026-12-02T23:28:27Z",
+      "url": "https://youtu.be/MBc2pmU91gw"
+    },
+    {
+      "video_id": "p_JrvAUZO2w",
+      "stage": "published",
+      "published_at": "2026-12-02T23:26:21Z",
+      "url": "https://youtu.be/p_JrvAUZO2w"
+    },
+    {
+      "video_id": "N0RPy_-15Q4",
+      "stage": "published",
+      "published_at": "2026-12-02T23:24:11Z",
+      "url": "https://youtu.be/N0RPy_-15Q4"
+    },
+    {
+      "video_id": "RbZSeYITMcU",
+      "stage": "published",
+      "published_at": "2026-12-02T23:22:34Z",
+      "url": "https://youtu.be/RbZSeYITMcU"
+    },
+    {
+      "video_id": "tAmnMfL7wuc",
+      "stage": "published",
+      "published_at": "2026-12-02T23:19:48Z",
+      "url": "https://youtu.be/tAmnMfL7wuc"
+    },
+    {
+      "video_id": "jI21e2DGvUM",
+      "stage": "published",
+      "published_at": "2026-12-02T23:15:58Z",
+      "url": "https://youtu.be/jI21e2DGvUM"
+    },
+    {
+      "video_id": "EZazkGSFVMA",
+      "stage": "published",
+      "published_at": "2026-12-02T23:05:00Z",
+      "url": "https://youtu.be/EZazkGSFVMA"
+    },
+    {
+      "video_id": "pkpPV96nCEE",
+      "stage": "published",
+      "published_at": "2026-12-02T23:02:03Z",
+      "url": "https://youtu.be/pkpPV96nCEE"
+    },
+    {
+      "video_id": "TkOaX6BArkw",
+      "stage": "published",
+      "published_at": "2026-12-02T22:59:27Z",
+      "url": "https://youtu.be/TkOaX6BArkw"
+    },
+    {
+      "video_id": "ayIjPiOtWj4",
+      "stage": "published",
+      "published_at": "2026-12-02T22:55:05Z",
+      "url": "https://youtu.be/ayIjPiOtWj4"
+    },
+    {
+      "video_id": "RUXkIGyilbA",
+      "stage": "published",
+      "published_at": "2026-12-02T22:46:08Z",
+      "url": "https://youtu.be/RUXkIGyilbA"
+    },
+    {
+      "video_id": "-Sg2y1BOenE",
+      "stage": "published",
+      "published_at": "2026-12-02T22:42:40Z",
+      "url": "https://youtu.be/-Sg2y1BOenE"
+    },
+    {
+      "video_id": "gNKvxDI5ifM",
+      "stage": "published",
+      "published_at": "2026-12-02T22:39:40Z",
+      "url": "https://youtu.be/gNKvxDI5ifM"
+    },
+    {
+      "video_id": "7uGLO70hd-k",
+      "stage": "published",
+      "published_at": "2026-12-02T22:38:19Z",
+      "url": "https://youtu.be/7uGLO70hd-k"
+    },
+    {
+      "video_id": "SG5PU3bR86Q",
+      "stage": "published",
+      "published_at": "2026-12-02T22:34:26Z",
+      "url": "https://youtu.be/SG5PU3bR86Q"
+    },
+    {
+      "video_id": "XZsUtaSJvgQ",
+      "stage": "published",
+      "published_at": "2026-12-02T22:33:09Z",
+      "url": "https://youtu.be/XZsUtaSJvgQ"
+    },
+    {
+      "video_id": "Kb9PKhCNKP0",
+      "stage": "published",
+      "published_at": "2026-12-02T22:31:41Z",
+      "url": "https://youtu.be/Kb9PKhCNKP0"
+    },
+    {
+      "video_id": "4g_9uFUqX3w",
+      "stage": "published",
+      "published_at": "2026-12-02T22:30:05Z",
+      "url": "https://youtu.be/4g_9uFUqX3w"
+    },
+    {
+      "video_id": "ws4YEt5Qnqo",
+      "stage": "published",
+      "published_at": "2026-12-02T22:27:21Z",
+      "url": "https://youtu.be/ws4YEt5Qnqo"
+    },
+    {
+      "video_id": "6XTEooGua1M",
+      "stage": "published",
+      "published_at": "2026-12-02T21:16:28Z",
+      "url": "https://youtu.be/6XTEooGua1M"
+    },
+    {
+      "video_id": "aekBkipHqmM",
+      "stage": "published",
+      "published_at": "2026-12-02T21:10:54Z",
+      "url": "https://youtu.be/aekBkipHqmM"
+    },
+    {
+      "video_id": "1rXKnmL04FM",
+      "stage": "published",
+      "published_at": "2026-12-02T19:33:33Z",
+      "url": "https://youtu.be/1rXKnmL04FM"
+    },
+    {
+      "video_id": "SuPSUjFKFqU",
+      "stage": "published",
+      "published_at": "2026-12-02T19:21:13Z",
+      "url": "https://youtu.be/SuPSUjFKFqU"
+    },
+    {
+      "video_id": "nJA2l4dbAHQ",
+      "stage": "published",
+      "published_at": "2026-12-02T19:17:45Z",
+      "url": "https://youtu.be/nJA2l4dbAHQ"
+    },
+    {
+      "video_id": "BYt6lD7k_xM",
+      "stage": "published",
+      "published_at": "2026-12-02T19:14:55Z",
+      "url": "https://youtu.be/BYt6lD7k_xM"
+    },
+    {
+      "video_id": "Mz7iELnsWQ8",
+      "stage": "published",
+      "published_at": "2026-12-02T19:11:48Z",
+      "url": "https://youtu.be/Mz7iELnsWQ8"
+    },
+    {
+      "video_id": "i_pOSzAlnsU",
+      "stage": "published",
+      "published_at": "2026-12-02T19:08:07Z",
+      "url": "https://youtu.be/i_pOSzAlnsU"
+    },
+    {
+      "video_id": "OsFG5Ea0KiU",
+      "stage": "published",
+      "published_at": "2026-12-02T19:02:06Z",
+      "url": "https://youtu.be/OsFG5Ea0KiU"
+    },
+    {
+      "video_id": "fg8xvoIb46Y",
+      "stage": "published",
+      "published_at": "2026-12-02T18:58:54Z",
+      "url": "https://youtu.be/fg8xvoIb46Y"
+    },
+    {
+      "video_id": "TtREyHWr3EI",
+      "stage": "published",
+      "published_at": "2026-12-02T18:42:36Z",
+      "url": "https://youtu.be/TtREyHWr3EI"
+    },
+    {
+      "video_id": "jfOwv-ZVJqo",
+      "stage": "published",
+      "published_at": "2026-12-02T18:39:34Z",
+      "url": "https://youtu.be/jfOwv-ZVJqo"
+    },
+    {
+      "video_id": "SrMmJurHa6w",
+      "stage": "published",
+      "published_at": "2026-12-02T18:36:20Z",
+      "url": "https://youtu.be/SrMmJurHa6w"
+    },
+    {
+      "video_id": "D5ngAoLx8ac",
+      "stage": "published",
+      "published_at": "2026-12-02T18:33:48Z",
+      "url": "https://youtu.be/D5ngAoLx8ac"
+    },
+    {
+      "video_id": "H_xWUtYEMCI",
+      "stage": "published",
+      "published_at": "2026-12-02T18:17:29Z",
+      "url": "https://youtu.be/H_xWUtYEMCI"
+    },
+    {
+      "video_id": "B8TC--nOqGQ",
+      "stage": "published",
+      "published_at": "2026-12-02T18:14:45Z",
+      "url": "https://youtu.be/B8TC--nOqGQ"
+    },
+    {
+      "video_id": "5pI-KQDFIWM",
+      "stage": "published",
+      "published_at": "2026-12-02T18:12:05Z",
+      "url": "https://youtu.be/5pI-KQDFIWM"
+    },
+    {
+      "video_id": "i8HVAHUtOZo",
+      "stage": "published",
+      "published_at": "2026-12-02T18:06:55Z",
+      "url": "https://youtu.be/i8HVAHUtOZo"
+    },
+    {
+      "video_id": "Vh5NMOmJ2dc",
+      "stage": "published",
+      "published_at": "2026-12-02T18:03:12Z",
+      "url": "https://youtu.be/Vh5NMOmJ2dc"
+    },
+    {
+      "video_id": "pJu9u83QiyE",
+      "stage": "published",
+      "published_at": "2026-12-02T18:00:14Z",
+      "url": "https://youtu.be/pJu9u83QiyE"
+    },
+    {
+      "video_id": "mVCkBtWscKs",
+      "stage": "published",
+      "published_at": "2026-12-02T17:57:35Z",
+      "url": "https://youtu.be/mVCkBtWscKs"
+    },
+    {
+      "video_id": "iqBeqBAUW8Q",
+      "stage": "published",
+      "published_at": "2026-12-02T17:53:46Z",
+      "url": "https://youtu.be/iqBeqBAUW8Q"
+    },
+    {
+      "video_id": "5OKO7NssRq0",
+      "stage": "published",
+      "published_at": "2026-12-02T14:29:53Z",
+      "url": "https://youtu.be/5OKO7NssRq0"
+    },
+    {
+      "video_id": "beNQUF981XE",
+      "stage": "published",
+      "published_at": "2026-12-02T11:27:56Z",
+      "url": "https://youtu.be/beNQUF981XE"
+    },
+    {
+      "video_id": "rLhZnXAiJaQ",
+      "stage": "published",
+      "published_at": "2026-12-02T08:21:19Z",
+      "url": "https://youtu.be/rLhZnXAiJaQ"
+    },
+    {
+      "video_id": "JppKrpudb8w",
+      "stage": "published",
+      "published_at": "2026-12-02T05:14:23Z",
+      "url": "https://youtu.be/JppKrpudb8w"
+    },
+    {
+      "video_id": "q4Nyp3GdgPQ",
+      "stage": "published",
+      "published_at": "2026-12-02T02:09:06Z",
+      "url": "https://youtu.be/q4Nyp3GdgPQ"
+    },
+    {
+      "video_id": "q99NqQBfaq0",
+      "stage": "published",
+      "published_at": "2026-12-01T23:03:24Z",
+      "url": "https://youtu.be/q99NqQBfaq0"
+    },
+    {
+      "video_id": "yK1VfU3VQ7g",
+      "stage": "published",
+      "published_at": "2026-12-01T21:31:09Z",
+      "url": "https://youtu.be/yK1VfU3VQ7g"
+    },
+    {
+      "video_id": "QugPsedyZEg",
+      "stage": "published",
+      "published_at": "2026-12-01T19:57:31Z",
+      "url": "https://youtu.be/QugPsedyZEg"
+    },
+    {
+      "video_id": "IUn3JtJJVXo",
+      "stage": "published",
+      "published_at": "2026-12-01T16:45:19Z",
+      "url": "https://youtu.be/IUn3JtJJVXo"
+    },
+    {
+      "video_id": "r7t-2k3DivQ",
+      "stage": "published",
+      "published_at": "2026-12-01T13:38:50Z",
+      "url": "https://youtu.be/r7t-2k3DivQ"
+    },
+    {
+      "video_id": "FyzN-xsS_vI",
+      "stage": "published",
+      "published_at": "2026-12-01T08:40:27Z",
+      "url": "https://youtu.be/FyzN-xsS_vI"
+    },
+    {
+      "video_id": "awxedA7I8BE",
+      "stage": "published",
+      "published_at": "2026-12-01T02:28:10Z",
+      "url": "https://youtu.be/awxedA7I8BE"
+    },
+    {
+      "video_id": "PwC46BWOE3M",
+      "stage": "published",
+      "published_at": "2026-12-01T01:25:41Z",
+      "url": "https://youtu.be/PwC46BWOE3M"
+    },
+    {
+      "video_id": "b-70sTQpJjs",
+      "stage": "published",
+      "published_at": "2026-11-30T23:12:46Z",
+      "url": "https://youtu.be/b-70sTQpJjs"
+    },
+    {
+      "video_id": "QTQblKbhR14",
+      "stage": "published",
+      "published_at": "2026-11-30T21:12:08Z",
+      "url": "https://youtu.be/QTQblKbhR14"
+    },
+    {
+      "video_id": "2m60BQ31brw",
+      "stage": "published",
+      "published_at": "2026-11-30T20:30:38Z",
+      "url": "https://youtu.be/2m60BQ31brw"
+    },
+    {
+      "video_id": "3d9zEfxPo38",
+      "stage": "published",
+      "published_at": "2026-11-30T17:37:03Z",
+      "url": "https://youtu.be/3d9zEfxPo38"
+    },
+    {
+      "video_id": "UwnQppjsvyY",
+      "stage": "published",
+      "published_at": "2026-11-30T15:49:55Z",
+      "url": "https://youtu.be/UwnQppjsvyY"
+    },
+    {
+      "video_id": "W4UvaKzNMGc",
+      "stage": "published",
+      "published_at": "2026-11-30T09:41:23Z",
+      "url": "https://youtu.be/W4UvaKzNMGc"
+    },
+    {
+      "video_id": "KX5bbzCYbnQ",
+      "stage": "published",
+      "published_at": "2026-11-30T04:05:12Z",
+      "url": "https://youtu.be/KX5bbzCYbnQ"
+    },
+    {
+      "video_id": "_piKyagTcvM",
+      "stage": "published",
+      "published_at": "2026-11-30T03:26:02Z",
+      "url": "https://youtu.be/_piKyagTcvM"
+    },
+    {
+      "video_id": "M5Sbv6-L2AA",
+      "stage": "published",
+      "published_at": "2026-11-30T03:05:46Z",
+      "url": "https://youtu.be/M5Sbv6-L2AA"
+    },
+    {
+      "video_id": "JJ3Ejn6PHVA",
+      "stage": "published",
+      "published_at": "2026-11-30T02:44:34Z",
+      "url": "https://youtu.be/JJ3Ejn6PHVA"
+    },
+    {
+      "video_id": "6ze7Nmt_2GY",
+      "stage": "published",
+      "published_at": "2026-11-30T02:29:27Z",
+      "url": "https://youtu.be/6ze7Nmt_2GY"
+    },
+    {
+      "video_id": "1ARlvSz2tT8",
+      "stage": "published",
+      "published_at": "2026-11-30T01:42:14Z",
+      "url": "https://youtu.be/1ARlvSz2tT8"
+    },
+    {
+      "video_id": "t0BrCdsIAGY",
+      "stage": "published",
+      "published_at": "2026-11-30T00:03:04Z",
+      "url": "https://youtu.be/t0BrCdsIAGY"
+    },
+    {
+      "video_id": "yN0XP59a068",
+      "stage": "published",
+      "published_at": "2026-11-29T23:56:34Z",
+      "url": "https://youtu.be/yN0XP59a068"
+    },
+    {
+      "video_id": "fWQBbyhbU4s",
+      "stage": "published",
+      "published_at": "2026-11-29T23:22:24Z",
+      "url": "https://youtu.be/fWQBbyhbU4s"
+    },
+    {
+      "video_id": "Z2jTxcEimZU",
+      "stage": "published",
+      "published_at": "2026-11-29T12:40:37Z",
+      "url": "https://youtu.be/Z2jTxcEimZU"
+    },
+    {
+      "video_id": "bM8IAp5XJ_U",
+      "stage": "published",
+      "published_at": "2026-11-29T12:36:00Z",
+      "url": "https://youtu.be/bM8IAp5XJ_U"
+    },
+    {
+      "video_id": "FNOvYYP4lsU",
+      "stage": "published",
+      "published_at": "2026-11-29T01:49:15Z",
+      "url": "https://youtu.be/FNOvYYP4lsU"
+    },
+    {
+      "video_id": "42iDmVFRTBQ",
+      "stage": "published",
+      "published_at": "2026-11-29T00:59:23Z",
+      "url": "https://youtu.be/42iDmVFRTBQ"
+    },
+    {
+      "video_id": "jPLgEdvUJBA",
+      "stage": "published",
+      "published_at": "2026-11-29T00:47:58Z",
+      "url": "https://youtu.be/jPLgEdvUJBA"
+    },
+    {
+      "video_id": "-6_jP1UhUeE",
+      "stage": "published",
+      "published_at": "2026-11-29T00:38:21Z",
+      "url": "https://youtu.be/-6_jP1UhUeE"
+    },
+    {
+      "video_id": "ifDcGZb7rds",
+      "stage": "published",
+      "published_at": "2026-11-29T00:22:00Z",
+      "url": "https://youtu.be/ifDcGZb7rds"
+    },
+    {
+      "video_id": "XSHQiYjxe_U",
+      "stage": "published",
+      "published_at": "2026-11-29T00:09:56Z",
+      "url": "https://youtu.be/XSHQiYjxe_U"
+    },
+    {
+      "video_id": "jgsIpKaUoB8",
+      "stage": "published",
+      "published_at": "2026-11-28T23:54:28Z",
+      "url": "https://youtu.be/jgsIpKaUoB8"
+    },
+    {
+      "video_id": "axr8jhBILys",
+      "stage": "published",
+      "published_at": "2026-11-28T23:26:51Z",
+      "url": "https://youtu.be/axr8jhBILys"
+    },
+    {
+      "video_id": "dhlVPPS7nUM",
+      "stage": "published",
+      "published_at": "2026-11-28T23:17:37Z",
+      "url": "https://youtu.be/dhlVPPS7nUM"
+    },
+    {
+      "video_id": "GWqMxQeHhUE",
+      "stage": "published",
+      "published_at": "2026-11-28T23:17:16Z",
+      "url": "https://youtu.be/GWqMxQeHhUE"
+    },
+    {
+      "video_id": "TT2vpnD9v_Y",
+      "stage": "published",
+      "published_at": "2026-11-28T23:16:37Z",
+      "url": "https://youtu.be/TT2vpnD9v_Y"
+    },
+    {
+      "video_id": "ihF424CsM7M",
+      "stage": "published",
+      "published_at": "2026-11-28T23:16:16Z",
+      "url": "https://youtu.be/ihF424CsM7M"
+    },
+    {
+      "video_id": "XgLsieWfY-M",
+      "stage": "published",
+      "published_at": "2026-11-28T23:14:20Z",
+      "url": "https://youtu.be/XgLsieWfY-M"
+    },
+    {
+      "video_id": "c_dnSiIW5uQ",
+      "stage": "published",
+      "published_at": "2026-11-28T23:14:00Z",
+      "url": "https://youtu.be/c_dnSiIW5uQ"
+    },
+    {
+      "video_id": "jOGxCU6it3c",
+      "stage": "published",
+      "published_at": "2026-11-28T23:13:40Z",
+      "url": "https://youtu.be/jOGxCU6it3c"
+    },
+    {
+      "video_id": "sqqYWxlmFIA",
+      "stage": "published",
+      "published_at": "2026-11-28T23:13:21Z",
+      "url": "https://youtu.be/sqqYWxlmFIA"
+    },
+    {
+      "video_id": "McjW2kRJTJM",
+      "stage": "published",
+      "published_at": "2026-11-28T23:12:56Z",
+      "url": "https://youtu.be/McjW2kRJTJM"
+    },
+    {
+      "video_id": "Cy3yrsINhGI",
+      "stage": "published",
+      "published_at": "2026-11-28T22:22:38Z",
+      "url": "https://youtu.be/Cy3yrsINhGI"
+    },
+    {
+      "video_id": "OT8-m19AnWc",
+      "stage": "published",
+      "published_at": "2026-11-28T22:17:27Z",
+      "url": "https://youtu.be/OT8-m19AnWc"
+    },
+    {
+      "video_id": "_9pp0r0yiWI",
+      "stage": "published",
+      "published_at": "2026-11-28T22:11:53Z",
+      "url": "https://youtu.be/_9pp0r0yiWI"
+    },
+    {
+      "video_id": "6gL39-PHci8",
+      "stage": "published",
+      "published_at": "2026-11-28T22:09:33Z",
+      "url": "https://youtu.be/6gL39-PHci8"
+    },
+    {
+      "video_id": "AY3sDJVgT2o",
+      "stage": "published",
+      "published_at": "2026-11-28T22:06:33Z",
+      "url": "https://youtu.be/AY3sDJVgT2o"
+    },
+    {
+      "video_id": "cFKZr0FwiBQ",
+      "stage": "published",
+      "published_at": "2026-11-28T22:02:43Z",
+      "url": "https://youtu.be/cFKZr0FwiBQ"
+    },
+    {
+      "video_id": "_fUuQZ8ucFA",
+      "stage": "published",
+      "published_at": "2026-11-28T21:59:04Z",
+      "url": "https://youtu.be/_fUuQZ8ucFA"
+    },
+    {
+      "video_id": "seoadg5cLmo",
+      "stage": "published",
+      "published_at": "2026-11-28T21:56:51Z",
+      "url": "https://youtu.be/seoadg5cLmo"
+    },
+    {
+      "video_id": "NvjtQr-tXmQ",
+      "stage": "published",
+      "published_at": "2026-11-28T21:49:10Z",
+      "url": "https://youtu.be/NvjtQr-tXmQ"
+    },
+    {
+      "video_id": "xzF5GOdE3Hg",
+      "stage": "published",
+      "published_at": "2026-11-28T21:43:11Z",
+      "url": "https://youtu.be/xzF5GOdE3Hg"
+    },
+    {
+      "video_id": "QyQ8bA_R5AM",
+      "stage": "published",
+      "published_at": "2026-11-28T21:34:49Z",
+      "url": "https://youtu.be/QyQ8bA_R5AM"
+    },
+    {
+      "video_id": "syL5NR1clRg",
+      "stage": "published",
+      "published_at": "2026-11-28T21:09:43Z",
+      "url": "https://youtu.be/syL5NR1clRg"
+    },
+    {
+      "video_id": "UbyVzcR2tNA",
+      "stage": "published",
+      "published_at": "2026-11-28T21:02:12Z",
+      "url": "https://youtu.be/UbyVzcR2tNA"
+    },
+    {
+      "video_id": "1i7akXDjPOI",
+      "stage": "published",
+      "published_at": "2026-11-28T20:58:40Z",
+      "url": "https://youtu.be/1i7akXDjPOI"
+    },
+    {
+      "video_id": "6cnEoev7UuQ",
+      "stage": "published",
+      "published_at": "2026-11-28T18:18:16Z",
+      "url": "https://youtu.be/6cnEoev7UuQ"
+    },
+    {
+      "video_id": "6dFyzTjGEJg",
+      "stage": "published",
+      "published_at": "2026-11-28T16:20:09Z",
+      "url": "https://youtu.be/6dFyzTjGEJg"
+    },
+    {
+      "video_id": "wRsSNpduqhw",
+      "stage": "published",
+      "published_at": "2026-11-28T15:50:29Z",
+      "url": "https://youtu.be/wRsSNpduqhw"
+    },
+    {
+      "video_id": "y6yWuhou22M",
+      "stage": "published",
+      "published_at": "2026-11-28T15:41:09Z",
+      "url": "https://youtu.be/y6yWuhou22M"
+    },
+    {
+      "video_id": "J0Cm85Qf6T4",
+      "stage": "published",
+      "published_at": "2026-11-28T15:40:44Z",
+      "url": "https://youtu.be/J0Cm85Qf6T4"
+    },
+    {
+      "video_id": "wcFZ0UVJWyY",
+      "stage": "published",
+      "published_at": "2026-11-28T14:05:38Z",
+      "url": "https://youtu.be/wcFZ0UVJWyY"
+    },
+    {
+      "video_id": "UxRfAiAYttg",
+      "stage": "published",
+      "published_at": "2026-11-28T14:05:18Z",
+      "url": "https://youtu.be/UxRfAiAYttg"
+    },
+    {
+      "video_id": "Zb-LreZPjys",
+      "stage": "published",
+      "published_at": "2026-11-28T14:04:51Z",
+      "url": "https://youtu.be/Zb-LreZPjys"
+    },
+    {
+      "video_id": "u6uCIhQDuJA",
+      "stage": "published",
+      "published_at": "2026-11-27T15:05:15Z",
+      "url": "https://youtu.be/u6uCIhQDuJA"
+    },
+    {
+      "video_id": "X044VBgawf8",
+      "stage": "published",
+      "published_at": "2026-11-27T15:03:50Z",
+      "url": "https://youtu.be/X044VBgawf8"
+    },
+    {
+      "video_id": "LnQH9Eidt2M",
+      "stage": "published",
+      "published_at": "2026-11-27T15:03:21Z",
+      "url": "https://youtu.be/LnQH9Eidt2M"
+    },
+    {
+      "video_id": "-L7R7lIbbrs",
+      "stage": "published",
+      "published_at": "2026-11-27T15:00:48Z",
+      "url": "https://youtu.be/-L7R7lIbbrs"
+    },
+    {
+      "video_id": "BbMd12hZBXM",
+      "stage": "published",
+      "published_at": "2026-11-27T12:03:58Z",
+      "url": "https://youtu.be/BbMd12hZBXM"
+    },
+    {
+      "video_id": "KxOfZutGrgM",
+      "stage": "published",
+      "published_at": "2026-11-27T12:02:35Z",
+      "url": "https://youtu.be/KxOfZutGrgM"
+    },
+    {
+      "video_id": "U7dB4ng-WgQ",
+      "stage": "published",
+      "published_at": "2026-11-27T12:01:21Z",
+      "url": "https://youtu.be/U7dB4ng-WgQ"
+    },
+    {
+      "video_id": "vKJZqLcLfPE",
+      "stage": "published",
+      "published_at": "2026-11-27T02:45:21Z",
+      "url": "https://youtu.be/vKJZqLcLfPE"
+    }
+  ],
+  "read_at": "2026-12-23T15:20:00+02:00",
+  "written_at": "2026-12-23T15:22:39+02:00",
+  "read_to_write_minutes": 2,
+  "synced_at": "2026-12-23T13:34:02.032Z"
+}
