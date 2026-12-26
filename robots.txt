@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://ezay-beyeshtaghal.github.io/sitemap.xml

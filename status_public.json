@@ -1,0 +1,3162 @@
+{
+ "generated_at": "2026-12-26T18:02:11+02:00",
+ "data_as_of": "2026-12-26T18:02:11+02:00",
+ "read_started_at": "2026-12-26T18:02:11+02:00",
+ "read_duration_s": 0,
+ "lag_reason": null,
+ "source": "channel_read_live",
+ "counts": {
+  "published": {
+   "count": 328,
+   "surface": "videos.list على قراءة القناة الحية (scope: playlist+registry)",
+   "basis": "privacyStatus=public",
+   "label": "328 فيلم منشور — من قراءة القناة الحية (videos.list)"
+  },
+  "drafts": {
+   "count": 55,
+   "surface": "videos.list على قراءة القناة الحية (scope: playlist+registry)",
+   "basis": "privacyStatus=private",
+   "label": "55 مسودة — مش داخلة في رقم المنشور"
+  }
+ },
+ "read_at": "2026-12-26T18:02:11+02:00",
+ "written_at": "2026-12-26T18:02:11+02:00",
+ "read_to_write_minutes": 0,
+ "pipeline": [
+  {
+   "stage": "سكريبت",
+   "count": null
+  },
+  {
+   "stage": "فيلم",
+   "count": null
+  },
+  {
+   "stage": "حزمة",
+   "count": null
+  }
+ ],
+ "pipeline_note": {
+  "what": "أعداد مراحل السكريبت/الفيلم/الحزمة",
+  "why": "الأعداد دي مش بتنتجها السكربت ده — اللي عندي هو قراءة القناة بس",
+  "needs": "الأعداد من اللي بيملك الـpipeline",
+  "state": "not_mine"
+ },
+ "today": {
+  "published": [
+   {
+    "video_id": "jSddAFv1rdw",
+    "slug": null,
+    "at": "2026-12-26T08:40:02Z",
+    "at_basis": "publishedAt_lower_bound",
+    "url": "https://youtu.be/jSddAFv1rdw"
+   },
+   {
+    "video_id": "OG81r2s1M7o",
+    "slug": null,
+    "at": "2026-12-26T14:27:24Z",
+    "at_basis": "publishedAt_lower_bound",
+    "url": "https://youtu.be/OG81r2s1M7o"
+   }
+  ],
+  "scheduled": []
+ },
+ "blockers": [
+  {
+   "id": "film-queue",
+   "state": "open",
+   "what": "طابور الأفلام الجديدة",
+   "why": "صفر حزمة جاهزة للنشر في PACKAGES_INBOX — الحزمة الوحيدة الموجودة منشورة أصلًا",
+   "needs": "حزم جديدة من فريق المونتاج (٢–٤ في اليوم، والحد ٢ في اليوم بعد الباك لوج)",
+   "since": "2026-12-14 01:13",
+   "last_checked": "2026-12-26 12:00"
+  }
+ ],
+ "closed": [
+  {
+   "id": "slot-20261215",
+   "state": "lapsed",
+   "what": "سلوت ١٥ ديسمبر ٠٩:٣٠Z — حزمته ناقصة",
+   "why": "السلوت كان محجوز وحزمته مكانتش جاهزة، واليوم عدّى من غير نشر فيه",
+   "since": "2026-12-14 01:30",
+   "resolved_at": "2026-12-16 00:00",
+   "resolution": "فات بالتاريخ (lapsed) — مش اتحل"
+  },
+  {
+   "id": "film-stopped-duplicate",
+   "state": "unverified",
+   "what": "فيلم موقوف: موضوعه مكرر",
+   "why": "العنوان كان مطابق لفيلم مجدول، والحزمة جاهزة والفيلم ما اترفعش",
+   "since": "2026-12-13 21:00",
+   "resolved_at": "2026-12-26 13:24",
+   "resolution": "مش بيمنع نشر النهاردة. الخيط الوحيد: تصادم عنوان مع phone_frozen_reboot (بقى EKhankT3mdA). التصنيف unverified — محتاج سجل فريق المحتوى المتكرر"
+  }
+ ],
+ "films": [
+  {
+   "video_id": "OG81r2s1M7o",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-26T14:27:24Z",
+   "privacy": "public",
+   "url": "https://youtu.be/OG81r2s1M7o"
+  },
+  {
+   "video_id": "jSddAFv1rdw",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-26T08:40:02Z",
+   "privacy": "public",
+   "url": "https://youtu.be/jSddAFv1rdw"
+  },
+  {
+   "video_id": "9km2OTU0McU",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-25T15:14:15Z",
+   "privacy": "public",
+   "url": "https://youtu.be/9km2OTU0McU"
+  },
+  {
+   "video_id": "q2HWNHdvxRU",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-25T12:31:04Z",
+   "privacy": "private",
+   "url": "https://youtu.be/q2HWNHdvxRU"
+  },
+  {
+   "video_id": "ougK5e1Kn30",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-23T14:00:40Z",
+   "privacy": "public",
+   "url": "https://youtu.be/ougK5e1Kn30"
+  },
+  {
+   "video_id": "x7urKC1ayrc",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-22T19:02:23Z",
+   "privacy": "private",
+   "url": "https://youtu.be/x7urKC1ayrc"
+  },
+  {
+   "video_id": "LIE9XhvDf6E",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-22T18:28:42Z",
+   "privacy": "public",
+   "url": "https://youtu.be/LIE9XhvDf6E"
+  },
+  {
+   "video_id": "Epi5rM19zoE",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-22T16:52:46Z",
+   "privacy": "public",
+   "url": "https://youtu.be/Epi5rM19zoE"
+  },
+  {
+   "video_id": "4-DGo80CqR0",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-22T14:54:43Z",
+   "privacy": "public",
+   "url": "https://youtu.be/4-DGo80CqR0"
+  },
+  {
+   "video_id": "LiRDsdH8ofM",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-22T05:36:10Z",
+   "privacy": "private",
+   "url": "https://youtu.be/LiRDsdH8ofM"
+  },
+  {
+   "video_id": "IdYIPAr0XWc",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-21T15:08:15Z",
+   "privacy": "public",
+   "url": "https://youtu.be/IdYIPAr0XWc"
+  },
+  {
+   "video_id": "RQhgpj-8eBc",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-20T08:35:55Z",
+   "privacy": "public",
+   "url": "https://youtu.be/RQhgpj-8eBc"
+  },
+  {
+   "video_id": "RkATDaQZNps",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-18T09:13:19Z",
+   "privacy": "public",
+   "url": "https://youtu.be/RkATDaQZNps"
+  },
+  {
+   "video_id": "DcN4Nm9igx8",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-17T13:00:02Z",
+   "privacy": "private",
+   "url": "https://youtu.be/DcN4Nm9igx8"
+  },
+  {
+   "video_id": "hjpFI3Bb94w",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-16T20:08:18Z",
+   "privacy": "private",
+   "url": "https://youtu.be/hjpFI3Bb94w"
+  },
+  {
+   "video_id": "R7hwAOokSv0",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-16T18:21:48Z",
+   "privacy": "public",
+   "url": "https://youtu.be/R7hwAOokSv0"
+  },
+  {
+   "video_id": "ANbj1-ZQxWE",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-16T17:51:47Z",
+   "privacy": "public",
+   "url": "https://youtu.be/ANbj1-ZQxWE"
+  },
+  {
+   "video_id": "4LQ-0089JS4",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-16T17:21:38Z",
+   "privacy": "public",
+   "url": "https://youtu.be/4LQ-0089JS4"
+  },
+  {
+   "video_id": "a9_ALT_xbdY",
+   "slug": "drive_shared_with_me",
+   "stage": "published",
+   "published_at": "2026-12-16T16:52:18Z",
+   "privacy": "public",
+   "url": "https://youtu.be/a9_ALT_xbdY"
+  },
+  {
+   "video_id": "EKhankT3mdA",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-16T16:21:50Z",
+   "privacy": "public",
+   "url": "https://youtu.be/EKhankT3mdA"
+  },
+  {
+   "video_id": "X4YvNYSSnKE",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-16T15:51:54Z",
+   "privacy": "public",
+   "url": "https://youtu.be/X4YvNYSSnKE"
+  },
+  {
+   "video_id": "VVTnBhstNoo",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-16T15:22:01Z",
+   "privacy": "public",
+   "url": "https://youtu.be/VVTnBhstNoo"
+  },
+  {
+   "video_id": "0FxxdADq1K4",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-16T14:52:10Z",
+   "privacy": "public",
+   "url": "https://youtu.be/0FxxdADq1K4"
+  },
+  {
+   "video_id": "rW2vBxzzBF4",
+   "slug": "iphone_lock_notes",
+   "stage": "published",
+   "published_at": "2026-12-16T14:22:02Z",
+   "privacy": "public",
+   "url": "https://youtu.be/rW2vBxzzBF4"
+  },
+  {
+   "video_id": "6qabZaLhMOg",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-16T13:51:43Z",
+   "privacy": "public",
+   "url": "https://youtu.be/6qabZaLhMOg"
+  },
+  {
+   "video_id": "fb3G8Hag1bk",
+   "slug": "TV_NO_SOUND_EXTERNAL_SPEAKER_20261214",
+   "stage": "published",
+   "published_at": "2026-12-16T13:22:12Z",
+   "privacy": "public",
+   "url": "https://youtu.be/fb3G8Hag1bk"
+  },
+  {
+   "video_id": "D1fi5Iqc78U",
+   "slug": "ROUTER_LED_OFF_20261213",
+   "stage": "published",
+   "published_at": "2026-12-16T12:52:11Z",
+   "privacy": "public",
+   "url": "https://youtu.be/D1fi5Iqc78U"
+  },
+  {
+   "video_id": "YbA0BGFYs0s",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-16T12:22:12Z",
+   "privacy": "public",
+   "url": "https://youtu.be/YbA0BGFYs0s"
+  },
+  {
+   "video_id": "hlKkPp2C6PM",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-16T11:52:17Z",
+   "privacy": "public",
+   "url": "https://youtu.be/hlKkPp2C6PM"
+  },
+  {
+   "video_id": "bjHWL6KTZRE",
+   "slug": "KEYBOARD_NOT_TYPING_20261213",
+   "stage": "published",
+   "published_at": "2026-12-16T11:21:43Z",
+   "privacy": "public",
+   "url": "https://youtu.be/bjHWL6KTZRE"
+  },
+  {
+   "video_id": "Ut9vtYjooxU",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-16T10:51:44Z",
+   "privacy": "public",
+   "url": "https://youtu.be/Ut9vtYjooxU"
+  },
+  {
+   "video_id": "plr6Qe6bubQ",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-16T10:21:39Z",
+   "privacy": "public",
+   "url": "https://youtu.be/plr6Qe6bubQ"
+  },
+  {
+   "video_id": "FYr2NNl6M40",
+   "slug": "myth_chatgpt_temporary_chat_uses_memory",
+   "stage": "published",
+   "published_at": "2026-12-16T09:52:02Z",
+   "privacy": "public",
+   "url": "https://youtu.be/FYr2NNl6M40"
+  },
+  {
+   "video_id": "iBxzfpafxNs",
+   "slug": "WPP_GROUP_DISAPPEAR_20261213",
+   "stage": "published",
+   "published_at": "2026-12-16T09:21:49Z",
+   "privacy": "public",
+   "url": "https://youtu.be/iBxzfpafxNs"
+  },
+  {
+   "video_id": "0xHdtP0_OAI",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-16T08:52:12Z",
+   "privacy": "public",
+   "url": "https://youtu.be/0xHdtP0_OAI"
+  },
+  {
+   "video_id": "n5dHxn2X7oo",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-16T08:21:44Z",
+   "privacy": "public",
+   "url": "https://youtu.be/n5dHxn2X7oo"
+  },
+  {
+   "video_id": "LwX5q8D9tgM",
+   "slug": "ONE_15GB_SHARED_20261213",
+   "stage": "published",
+   "published_at": "2026-12-16T07:52:08Z",
+   "privacy": "public",
+   "url": "https://youtu.be/LwX5q8D9tgM"
+  },
+  {
+   "video_id": "3I43g_wzTls",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-16T07:21:59Z",
+   "privacy": "public",
+   "url": "https://youtu.be/3I43g_wzTls"
+  },
+  {
+   "video_id": "JUAG42PWUWw",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-16T06:52:13Z",
+   "privacy": "public",
+   "url": "https://youtu.be/JUAG42PWUWw"
+  },
+  {
+   "video_id": "xowSYbqSCfs",
+   "slug": "XIAOMI_WIFI_DROPS_20261213",
+   "stage": "published",
+   "published_at": "2026-12-16T06:22:11Z",
+   "privacy": "public",
+   "url": "https://youtu.be/xowSYbqSCfs"
+  },
+  {
+   "video_id": "5hHRSkw6vsE",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-16T05:51:42Z",
+   "privacy": "public",
+   "url": "https://youtu.be/5hHRSkw6vsE"
+  },
+  {
+   "video_id": "5Wj5bIHKO7g",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-16T05:22:17Z",
+   "privacy": "public",
+   "url": "https://youtu.be/5Wj5bIHKO7g"
+  },
+  {
+   "video_id": "lh7fSs5dlpQ",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-16T04:51:58Z",
+   "privacy": "public",
+   "url": "https://youtu.be/lh7fSs5dlpQ"
+  },
+  {
+   "video_id": "VnBzBWKhCx8",
+   "slug": "myth_chrome_remote_desktop_full_access",
+   "stage": "published",
+   "published_at": "2026-12-16T04:21:40Z",
+   "privacy": "public",
+   "url": "https://youtu.be/VnBzBWKhCx8"
+  },
+  {
+   "video_id": "biYqtHigNLg",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-16T03:51:44Z",
+   "privacy": "public",
+   "url": "https://youtu.be/biYqtHigNLg"
+  },
+  {
+   "video_id": "YLkVXz1ZjsM",
+   "slug": "XIAOMI_SECOND_SPACE_STORAGE_20261213",
+   "stage": "published",
+   "published_at": "2026-12-16T03:21:38Z",
+   "privacy": "public",
+   "url": "https://youtu.be/YLkVXz1ZjsM"
+  },
+  {
+   "video_id": "7anov82vBK4",
+   "slug": "xbox_home_console",
+   "stage": "published",
+   "published_at": "2026-12-16T02:51:43Z",
+   "privacy": "public",
+   "url": "https://youtu.be/7anov82vBK4"
+  },
+  {
+   "video_id": "wEknbHXx5QI",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-16T02:22:05Z",
+   "privacy": "public",
+   "url": "https://youtu.be/wEknbHXx5QI"
+  },
+  {
+   "video_id": "m3g2oVL70dI",
+   "slug": "BITLOCKER_RECOVERY_KEY_20261213",
+   "stage": "published",
+   "published_at": "2026-12-16T01:51:50Z",
+   "privacy": "public",
+   "url": "https://youtu.be/m3g2oVL70dI"
+  },
+  {
+   "video_id": "4YP8A3AaxyQ",
+   "slug": "family_link_basics",
+   "stage": "published",
+   "published_at": "2026-12-16T01:22:08Z",
+   "privacy": "public",
+   "url": "https://youtu.be/4YP8A3AaxyQ"
+  },
+  {
+   "video_id": "D1oHcEpI1JQ",
+   "slug": "myth_netflix_delete_app_cancel",
+   "stage": "published",
+   "published_at": "2026-12-16T00:52:04Z",
+   "privacy": "public",
+   "url": "https://youtu.be/D1oHcEpI1JQ"
+  },
+  {
+   "video_id": "qiZnK4EYuNU",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-16T00:21:49Z",
+   "privacy": "public",
+   "url": "https://youtu.be/qiZnK4EYuNU"
+  },
+  {
+   "video_id": "M6VQmM4oUi4",
+   "slug": "iphone_erase_10_attempts",
+   "stage": "published",
+   "published_at": "2026-12-15T23:51:55Z",
+   "privacy": "public",
+   "url": "https://youtu.be/M6VQmM4oUi4"
+  },
+  {
+   "video_id": "3qgzUEMAjCM",
+   "slug": "assistant_routines",
+   "stage": "published",
+   "published_at": "2026-12-15T23:22:01Z",
+   "privacy": "public",
+   "url": "https://youtu.be/3qgzUEMAjCM"
+  },
+  {
+   "video_id": "FMYAJNmcbDw",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-15T22:52:06Z",
+   "privacy": "public",
+   "url": "https://youtu.be/FMYAJNmcbDw"
+  },
+  {
+   "video_id": "S6xpnLZlfU4",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-15T22:21:41Z",
+   "privacy": "public",
+   "url": "https://youtu.be/S6xpnLZlfU4"
+  },
+  {
+   "video_id": "VnMSCBur83c",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-15T21:48:22Z",
+   "privacy": "public",
+   "url": "https://youtu.be/VnMSCBur83c"
+  },
+  {
+   "video_id": "G2GoIJ6dLn4",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-15T15:30:32Z",
+   "privacy": "public",
+   "url": "https://youtu.be/G2GoIJ6dLn4"
+  },
+  {
+   "video_id": "kSaVs60hYp4",
+   "slug": "snapchat_change_username",
+   "stage": "published",
+   "published_at": "2026-12-15T06:00:30Z",
+   "privacy": "public",
+   "url": "https://youtu.be/kSaVs60hYp4"
+  },
+  {
+   "video_id": "1o99lrza2E8",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-15T03:02:28Z",
+   "privacy": "private",
+   "url": "https://youtu.be/1o99lrza2E8"
+  },
+  {
+   "video_id": "LV3eXIVRj-k",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-15T02:35:41Z",
+   "privacy": "private",
+   "url": "https://youtu.be/LV3eXIVRj-k"
+  },
+  {
+   "video_id": "-dxu9wkOZa0",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-15T02:27:48Z",
+   "privacy": "private",
+   "url": "https://youtu.be/-dxu9wkOZa0"
+  },
+  {
+   "video_id": "Q9UIP5iYdoY",
+   "slug": "myth_libreoffice_docx_formatting",
+   "stage": "published",
+   "published_at": "2026-12-14T17:30:34Z",
+   "privacy": "public",
+   "url": "https://youtu.be/Q9UIP5iYdoY"
+  },
+  {
+   "video_id": "NCtFaEDz-G0",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-14T15:30:07Z",
+   "privacy": "public",
+   "url": "https://youtu.be/NCtFaEDz-G0"
+  },
+  {
+   "video_id": "ycH64y7-dYY",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-14T14:36:43Z",
+   "privacy": "private",
+   "url": "https://youtu.be/ycH64y7-dYY"
+  },
+  {
+   "video_id": "7Cbd13qx62A",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-14T14:00:27Z",
+   "privacy": "public",
+   "url": "https://youtu.be/7Cbd13qx62A"
+  },
+  {
+   "video_id": "8QBZ-u0TGPg",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-14T12:30:16Z",
+   "privacy": "public",
+   "url": "https://youtu.be/8QBZ-u0TGPg"
+  },
+  {
+   "video_id": "Q5UP3HXJzfc",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-14T11:00:03Z",
+   "privacy": "public",
+   "url": "https://youtu.be/Q5UP3HXJzfc"
+  },
+  {
+   "video_id": "ZaFwF1iRS28",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-14T10:22:05Z",
+   "privacy": "private",
+   "url": "https://youtu.be/ZaFwF1iRS28"
+  },
+  {
+   "video_id": "O9uiV-ltwCs",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-14T09:30:25Z",
+   "privacy": "public",
+   "url": "https://youtu.be/O9uiV-ltwCs"
+  },
+  {
+   "video_id": "anWU1-IxP8A",
+   "slug": "telegram_stolen_phone",
+   "stage": "published",
+   "published_at": "2026-12-14T08:00:01Z",
+   "privacy": "public",
+   "url": "https://youtu.be/anWU1-IxP8A"
+  },
+  {
+   "video_id": "3iuF9Ib-M5E",
+   "slug": "snapchat_restore_streak",
+   "stage": "published",
+   "published_at": "2026-12-14T06:00:31Z",
+   "privacy": "public",
+   "url": "https://youtu.be/3iuF9Ib-M5E"
+  },
+  {
+   "video_id": "5Wt75QyGKa8",
+   "slug": "GPHOTOS_TRASH_30DAYS_20261214",
+   "stage": "draft",
+   "published_at": "2026-12-14T01:24:04Z",
+   "privacy": "private",
+   "url": "https://youtu.be/5Wt75QyGKa8"
+  },
+  {
+   "video_id": "3uGEwy3nCK8",
+   "slug": "windows_copilot_app",
+   "stage": "published",
+   "published_at": "2026-12-13T17:30:09Z",
+   "privacy": "public",
+   "url": "https://youtu.be/3uGEwy3nCK8"
+  },
+  {
+   "video_id": "MFXRXhAdrwc",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-13T15:30:09Z",
+   "privacy": "public",
+   "url": "https://youtu.be/MFXRXhAdrwc"
+  },
+  {
+   "video_id": "hCmDztHTYDU",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-13T14:00:04Z",
+   "privacy": "public",
+   "url": "https://youtu.be/hCmDztHTYDU"
+  },
+  {
+   "video_id": "A08l-cSquAE",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-13T12:30:38Z",
+   "privacy": "public",
+   "url": "https://youtu.be/A08l-cSquAE"
+  },
+  {
+   "video_id": "p456j_JI4uI",
+   "slug": "myth_chrome_safety_check",
+   "stage": "published",
+   "published_at": "2026-12-13T11:00:07Z",
+   "privacy": "public",
+   "url": "https://youtu.be/p456j_JI4uI"
+  },
+  {
+   "video_id": "w8JhlW7x8BQ",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-13T08:54:52Z",
+   "privacy": "private",
+   "url": "https://youtu.be/w8JhlW7x8BQ"
+  },
+  {
+   "video_id": "Yz92aiuC-G0",
+   "slug": "long_landline_v6",
+   "stage": "published",
+   "published_at": "2026-12-13T08:00:35Z",
+   "privacy": "public",
+   "url": "https://youtu.be/Yz92aiuC-G0"
+  },
+  {
+   "video_id": "UccMgacLn18",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-12T17:30:36Z",
+   "privacy": "public",
+   "url": "https://youtu.be/UccMgacLn18"
+  },
+  {
+   "video_id": "Tqcfi1cJJes",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-12T14:18:28Z",
+   "privacy": "private",
+   "url": "https://youtu.be/Tqcfi1cJJes"
+  },
+  {
+   "video_id": "9RGwDOI2WbE",
+   "slug": "docs_copy_with_comments",
+   "stage": "published",
+   "published_at": "2026-12-12T14:00:25Z",
+   "privacy": "public",
+   "url": "https://youtu.be/9RGwDOI2WbE"
+  },
+  {
+   "video_id": "qEm2xuHKYkA",
+   "slug": "myth_bitwarden_generator",
+   "stage": "published",
+   "published_at": "2026-12-12T12:30:04Z",
+   "privacy": "public",
+   "url": "https://youtu.be/qEm2xuHKYkA"
+  },
+  {
+   "video_id": "LnT3HZSoysw",
+   "slug": "dn_discord_nitro_cancel",
+   "stage": "published",
+   "published_at": "2026-12-12T11:00:17Z",
+   "privacy": "public",
+   "url": "https://youtu.be/LnT3HZSoysw"
+  },
+  {
+   "video_id": "kMf9DO8qOpE",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-12T09:30:16Z",
+   "privacy": "public",
+   "url": "https://youtu.be/kMf9DO8qOpE"
+  },
+  {
+   "video_id": "y77Tlbkw68w",
+   "slug": "gmail_inbox_types",
+   "stage": "published",
+   "published_at": "2026-12-12T08:00:18Z",
+   "privacy": "public",
+   "url": "https://youtu.be/y77Tlbkw68w"
+  },
+  {
+   "video_id": "RwbHoyoRGbc",
+   "slug": "orange_roaming_before_travel",
+   "stage": "published",
+   "published_at": "2026-12-12T06:00:35Z",
+   "privacy": "public",
+   "url": "https://youtu.be/RwbHoyoRGbc"
+  },
+  {
+   "video_id": "9TPQTWJ0yCo",
+   "slug": "myth_zoom_free_meeting_forty_minutes",
+   "stage": "published",
+   "published_at": "2026-12-11T15:30:10Z",
+   "privacy": "public",
+   "url": "https://youtu.be/9TPQTWJ0yCo"
+  },
+  {
+   "video_id": "pSJkoQFd4PY",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-11T14:00:04Z",
+   "privacy": "public",
+   "url": "https://youtu.be/pSJkoQFd4PY"
+  },
+  {
+   "video_id": "J4pAwRrQcLU",
+   "slug": "myth_meet_companion_mode",
+   "stage": "published",
+   "published_at": "2026-12-11T12:30:06Z",
+   "privacy": "public",
+   "url": "https://youtu.be/J4pAwRrQcLU"
+  },
+  {
+   "video_id": "TNFsqvTJ2RU",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-11T11:00:17Z",
+   "privacy": "public",
+   "url": "https://youtu.be/TNFsqvTJ2RU"
+  },
+  {
+   "video_id": "dX765aa88D4",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-11T07:59:07Z",
+   "privacy": "private",
+   "url": "https://youtu.be/dX765aa88D4"
+  },
+  {
+   "video_id": "8ZyIjG5VMmM",
+   "slug": "myth_zoom_breakout_isolated",
+   "stage": "published",
+   "published_at": "2026-12-11T06:30:30Z",
+   "privacy": "public",
+   "url": "https://youtu.be/8ZyIjG5VMmM"
+  },
+  {
+   "video_id": "Sz-B9ybWx1g",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-11T05:00:36Z",
+   "privacy": "public",
+   "url": "https://youtu.be/Sz-B9ybWx1g"
+  },
+  {
+   "video_id": "MCVY0LRcjfY",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-10T18:00:36Z",
+   "privacy": "public",
+   "url": "https://youtu.be/MCVY0LRcjfY"
+  },
+  {
+   "video_id": "n3NgJjC2pUM",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-10T14:30:47Z",
+   "privacy": "private",
+   "url": "https://youtu.be/n3NgJjC2pUM"
+  },
+  {
+   "video_id": "h0QylxaD3MQ",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-10T14:30:01Z",
+   "privacy": "private",
+   "url": "https://youtu.be/h0QylxaD3MQ"
+  },
+  {
+   "video_id": "_I7A28jOFQM",
+   "slug": "myth_word_read_aloud_versions",
+   "stage": "published",
+   "published_at": "2026-12-10T14:00:23Z",
+   "privacy": "public",
+   "url": "https://youtu.be/_I7A28jOFQM"
+  },
+  {
+   "video_id": "AvbBfHR1NTE",
+   "slug": "myth_youtube_premium_offline_computer",
+   "stage": "published",
+   "published_at": "2026-12-10T12:30:21Z",
+   "privacy": "public",
+   "url": "https://youtu.be/AvbBfHR1NTE"
+  },
+  {
+   "video_id": "IiLDNiD-UE8",
+   "slug": "myth_google_health_sleep_score",
+   "stage": "published",
+   "published_at": "2026-12-10T11:00:12Z",
+   "privacy": "public",
+   "url": "https://youtu.be/IiLDNiD-UE8"
+  },
+  {
+   "video_id": "gpQCN--tFIM",
+   "slug": "myth_excel_xlookup_versions",
+   "stage": "published",
+   "published_at": "2026-12-10T09:30:22Z",
+   "privacy": "public",
+   "url": "https://youtu.be/gpQCN--tFIM"
+  },
+  {
+   "video_id": "38cGC9vB428",
+   "slug": "myth_android_erase_password",
+   "stage": "published",
+   "published_at": "2026-12-10T08:00:31Z",
+   "privacy": "public",
+   "url": "https://youtu.be/38cGC9vB428"
+  },
+  {
+   "video_id": "cNNxfA5yy3c",
+   "slug": "edge_read_aloud",
+   "stage": "published",
+   "published_at": "2026-12-10T06:30:11Z",
+   "privacy": "public",
+   "url": "https://youtu.be/cNNxfA5yy3c"
+  },
+  {
+   "video_id": "2WxU2d3mh_w",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-09T20:30:04Z",
+   "privacy": "public",
+   "url": "https://youtu.be/2WxU2d3mh_w"
+  },
+  {
+   "video_id": "G6ii1iADMBU",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-09T18:30:00Z",
+   "privacy": "public",
+   "url": "https://youtu.be/G6ii1iADMBU"
+  },
+  {
+   "video_id": "eM54spCV1hA",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-09T17:00:17Z",
+   "privacy": "public",
+   "url": "https://youtu.be/eM54spCV1hA"
+  },
+  {
+   "video_id": "9OyxcO7FnF0",
+   "slug": "myth_alexa_always_recording",
+   "stage": "published",
+   "published_at": "2026-12-09T15:30:27Z",
+   "privacy": "public",
+   "url": "https://youtu.be/9OyxcO7FnF0"
+  },
+  {
+   "video_id": "ULkYAXJ3RAw",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-09T14:00:21Z",
+   "privacy": "public",
+   "url": "https://youtu.be/ULkYAXJ3RAw"
+  },
+  {
+   "video_id": "qSrXIm76kbk",
+   "slug": "myth_google_earth_measure",
+   "stage": "published",
+   "published_at": "2026-12-09T12:30:29Z",
+   "privacy": "public",
+   "url": "https://youtu.be/qSrXIm76kbk"
+  },
+  {
+   "video_id": "-1KAxhbhQN0",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-09T11:00:32Z",
+   "privacy": "public",
+   "url": "https://youtu.be/-1KAxhbhQN0"
+  },
+  {
+   "video_id": "NMuJ4qnTX3k",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-09T10:12:41Z",
+   "privacy": "private",
+   "url": "https://youtu.be/NMuJ4qnTX3k"
+  },
+  {
+   "video_id": "hKpT0cxOncA",
+   "slug": "myth_twitch_clip_that",
+   "stage": "published",
+   "published_at": "2026-12-09T09:30:16Z",
+   "privacy": "public",
+   "url": "https://youtu.be/hKpT0cxOncA"
+  },
+  {
+   "video_id": "EGkk9yYwnrg",
+   "slug": "android_tap_to_share",
+   "stage": "published",
+   "published_at": "2026-12-09T08:00:24Z",
+   "privacy": "public",
+   "url": "https://youtu.be/EGkk9yYwnrg"
+  },
+  {
+   "video_id": "EdMfvqqXygI",
+   "slug": "myth_samsung_tv_apps_store_only",
+   "stage": "published",
+   "published_at": "2026-12-09T06:30:15Z",
+   "privacy": "public",
+   "url": "https://youtu.be/EdMfvqqXygI"
+  },
+  {
+   "video_id": "72BFpiw1h-c",
+   "slug": "android_security_update_dec",
+   "stage": "published",
+   "published_at": "2026-12-09T05:00:11Z",
+   "privacy": "public",
+   "url": "https://youtu.be/72BFpiw1h-c"
+  },
+  {
+   "video_id": "AlIVIk_gW20",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-08T14:15:32Z",
+   "privacy": "public",
+   "url": "https://youtu.be/AlIVIk_gW20"
+  },
+  {
+   "video_id": "uUe3tTB9Mk8",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-08T13:30:06Z",
+   "privacy": "public",
+   "url": "https://youtu.be/uUe3tTB9Mk8"
+  },
+  {
+   "video_id": "GICZ0LutaS4",
+   "slug": "googleplay_unauthorized_charge_120days",
+   "stage": "published",
+   "published_at": "2026-12-08T12:00:06Z",
+   "privacy": "public",
+   "url": "https://youtu.be/GICZ0LutaS4"
+  },
+  {
+   "video_id": "BO6hK4ummKs",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-08T11:15:01Z",
+   "privacy": "public",
+   "url": "https://youtu.be/BO6hK4ummKs"
+  },
+  {
+   "video_id": "km-Ua2XFocU",
+   "slug": "myth_google_authenticator_sync",
+   "stage": "published",
+   "published_at": "2026-12-08T10:30:10Z",
+   "privacy": "public",
+   "url": "https://youtu.be/km-Ua2XFocU"
+  },
+  {
+   "video_id": "d0O1PrDD520",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-08T09:45:05Z",
+   "privacy": "public",
+   "url": "https://youtu.be/d0O1PrDD520"
+  },
+  {
+   "video_id": "jZbyA5w6r1g",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-08T09:21:40Z",
+   "privacy": "private",
+   "url": "https://youtu.be/jZbyA5w6r1g"
+  },
+  {
+   "video_id": "E2-OYuESKl4",
+   "slug": "myth_onenote_audio_search",
+   "stage": "published",
+   "published_at": "2026-12-08T09:00:11Z",
+   "privacy": "public",
+   "url": "https://youtu.be/E2-OYuESKl4"
+  },
+  {
+   "video_id": "p0xNsrYj1No",
+   "slug": "myth_tiktok_private_account",
+   "stage": "published",
+   "published_at": "2026-12-08T07:30:30Z",
+   "privacy": "public",
+   "url": "https://youtu.be/p0xNsrYj1No"
+  },
+  {
+   "video_id": "9nLyc1xto3g",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-08T06:45:36Z",
+   "privacy": "public",
+   "url": "https://youtu.be/9nLyc1xto3g"
+  },
+  {
+   "video_id": "4k0h07y9AvU",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-08T06:28:24Z",
+   "privacy": "private",
+   "url": "https://youtu.be/4k0h07y9AvU"
+  },
+  {
+   "video_id": "iDluCPDRX3c",
+   "slug": "myth_windows_recycle_bin_space",
+   "stage": "published",
+   "published_at": "2026-12-08T06:00:06Z",
+   "privacy": "public",
+   "url": "https://youtu.be/iDluCPDRX3c"
+  },
+  {
+   "video_id": "BArX8hpZSfU",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-07T23:33:15Z",
+   "privacy": "private",
+   "url": "https://youtu.be/BArX8hpZSfU"
+  },
+  {
+   "video_id": "s6-gmdhNa4w",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-07T23:08:01Z",
+   "privacy": "private",
+   "url": "https://youtu.be/s6-gmdhNa4w"
+  },
+  {
+   "video_id": "MQnqEDYaXTM",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-07T23:07:55Z",
+   "privacy": "private",
+   "url": "https://youtu.be/MQnqEDYaXTM"
+  },
+  {
+   "video_id": "955QfdWRDu4",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-07T23:07:47Z",
+   "privacy": "private",
+   "url": "https://youtu.be/955QfdWRDu4"
+  },
+  {
+   "video_id": "scuMBDT3RTA",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-07T23:06:51Z",
+   "privacy": "private",
+   "url": "https://youtu.be/scuMBDT3RTA"
+  },
+  {
+   "video_id": "5uTAlJFhdIw",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-07T23:05:52Z",
+   "privacy": "private",
+   "url": "https://youtu.be/5uTAlJFhdIw"
+  },
+  {
+   "video_id": "-lNjyBvFVqM",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-07T23:04:34Z",
+   "privacy": "private",
+   "url": "https://youtu.be/-lNjyBvFVqM"
+  },
+  {
+   "video_id": "PuMCDWz_kcM",
+   "slug": "ios_update_fails",
+   "stage": "draft",
+   "published_at": "2026-12-07T23:00:29Z",
+   "privacy": "private",
+   "url": "https://youtu.be/PuMCDWz_kcM"
+  },
+  {
+   "video_id": "jzn0IMzqSng",
+   "slug": "ios_update_fails",
+   "stage": "draft",
+   "published_at": "2026-12-07T22:59:17Z",
+   "privacy": "private",
+   "url": "https://youtu.be/jzn0IMzqSng"
+  },
+  {
+   "video_id": "fBn-2PDMZnk",
+   "slug": "ios_update_fails",
+   "stage": "draft",
+   "published_at": "2026-12-07T22:58:13Z",
+   "privacy": "private",
+   "url": "https://youtu.be/fBn-2PDMZnk"
+  },
+  {
+   "video_id": "_o4Q_I4OBu4",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-07T19:30:31Z",
+   "privacy": "public",
+   "url": "https://youtu.be/_o4Q_I4OBu4"
+  },
+  {
+   "video_id": "oc1qszEJBQo",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-07T18:00:31Z",
+   "privacy": "public",
+   "url": "https://youtu.be/oc1qszEJBQo"
+  },
+  {
+   "video_id": "FxAhgBajusI",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-07T16:30:34Z",
+   "privacy": "public",
+   "url": "https://youtu.be/FxAhgBajusI"
+  },
+  {
+   "video_id": "VNbuW8m232Q",
+   "slug": "IPHONE_BATTERY_AGING_PERFORMANCE_20261213",
+   "stage": "published",
+   "published_at": "2026-12-07T15:30:26Z",
+   "privacy": "public",
+   "url": "https://youtu.be/VNbuW8m232Q"
+  },
+  {
+   "video_id": "fLWgjyFefso",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-07T14:30:07Z",
+   "privacy": "public",
+   "url": "https://youtu.be/fLWgjyFefso"
+  },
+  {
+   "video_id": "jHJ20H5wRtw",
+   "slug": "myth_airplane_mode_wifi",
+   "stage": "published",
+   "published_at": "2026-12-07T13:30:12Z",
+   "privacy": "public",
+   "url": "https://youtu.be/jHJ20H5wRtw"
+  },
+  {
+   "video_id": "6Cj-5Ge1TyI",
+   "slug": "myth_classroom_private_comment",
+   "stage": "published",
+   "published_at": "2026-12-07T12:00:13Z",
+   "privacy": "public",
+   "url": "https://youtu.be/6Cj-5Ge1TyI"
+  },
+  {
+   "video_id": "-1eSasBhPp8",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-07T11:02:51Z",
+   "privacy": "private",
+   "url": "https://youtu.be/-1eSasBhPp8"
+  },
+  {
+   "video_id": "Ek1zogV7KbQ",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-07T11:00:07Z",
+   "privacy": "private",
+   "url": "https://youtu.be/Ek1zogV7KbQ"
+  },
+  {
+   "video_id": "OvGULGpxVAM",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-07T10:58:01Z",
+   "privacy": "private",
+   "url": "https://youtu.be/OvGULGpxVAM"
+  },
+  {
+   "video_id": "As6QhON2nx8",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-07T10:45:08Z",
+   "privacy": "private",
+   "url": "https://youtu.be/As6QhON2nx8"
+  },
+  {
+   "video_id": "NeXoTBxvxJk",
+   "slug": "myth_samsung_secure_folder_backup",
+   "stage": "published",
+   "published_at": "2026-12-07T10:30:16Z",
+   "privacy": "public",
+   "url": "https://youtu.be/NeXoTBxvxJk"
+  },
+  {
+   "video_id": "h-R8MDDrDm0",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-07T10:25:38Z",
+   "privacy": "private",
+   "url": "https://youtu.be/h-R8MDDrDm0"
+  },
+  {
+   "video_id": "JLNUmoKukMM",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-07T10:24:18Z",
+   "privacy": "private",
+   "url": "https://youtu.be/JLNUmoKukMM"
+  },
+  {
+   "video_id": "4aDx5fTJRw0",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-07T10:22:35Z",
+   "privacy": "private",
+   "url": "https://youtu.be/4aDx5fTJRw0"
+  },
+  {
+   "video_id": "lqJeo-ajbPg",
+   "slug": "myth_android_cache_vs_data",
+   "stage": "published",
+   "published_at": "2026-12-07T09:00:15Z",
+   "privacy": "public",
+   "url": "https://youtu.be/lqJeo-ajbPg"
+  },
+  {
+   "video_id": "Ya50s-Yj664",
+   "slug": "myth_edge_collections_retired",
+   "stage": "published",
+   "published_at": "2026-12-07T07:30:02Z",
+   "privacy": "public",
+   "url": "https://youtu.be/Ya50s-Yj664"
+  },
+  {
+   "video_id": "DKcvDvYxeQY",
+   "slug": "myth_youtube_premium_shorts_background",
+   "stage": "published",
+   "published_at": "2026-12-07T06:00:37Z",
+   "privacy": "public",
+   "url": "https://youtu.be/DKcvDvYxeQY"
+  },
+  {
+   "video_id": "UdDoE_hf3Do",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-07T01:56:12Z",
+   "privacy": "private",
+   "url": "https://youtu.be/UdDoE_hf3Do"
+  },
+  {
+   "video_id": "dBdLjfopLj0",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-07T01:22:00Z",
+   "privacy": "private",
+   "url": "https://youtu.be/dBdLjfopLj0"
+  },
+  {
+   "video_id": "BT1wIauCW_Q",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-07T00:00:29Z",
+   "privacy": "private",
+   "url": "https://youtu.be/BT1wIauCW_Q"
+  },
+  {
+   "video_id": "t2B7_iIZqaQ",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-06T23:46:58Z",
+   "privacy": "private",
+   "url": "https://youtu.be/t2B7_iIZqaQ"
+  },
+  {
+   "video_id": "6Cdvbsb2Z5Y",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-06T22:51:39Z",
+   "privacy": "private",
+   "url": "https://youtu.be/6Cdvbsb2Z5Y"
+  },
+  {
+   "video_id": "F04_CN1gMYE",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-06T22:45:32Z",
+   "privacy": "private",
+   "url": "https://youtu.be/F04_CN1gMYE"
+  },
+  {
+   "video_id": "kRUDk3WVVQQ",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-06T22:42:57Z",
+   "privacy": "private",
+   "url": "https://youtu.be/kRUDk3WVVQQ"
+  },
+  {
+   "video_id": "K8Y53u74BVM",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-06T22:40:53Z",
+   "privacy": "private",
+   "url": "https://youtu.be/K8Y53u74BVM"
+  },
+  {
+   "video_id": "6QzyYhAN6Dk",
+   "slug": "myth_trello_archive_card",
+   "stage": "published",
+   "published_at": "2026-12-06T18:00:36Z",
+   "privacy": "public",
+   "url": "https://youtu.be/6QzyYhAN6Dk"
+  },
+  {
+   "video_id": "hEZjWpK1Sq4",
+   "slug": "app_location_always",
+   "stage": "published",
+   "published_at": "2026-12-06T17:00:13Z",
+   "privacy": "public",
+   "url": "https://youtu.be/hEZjWpK1Sq4"
+  },
+  {
+   "video_id": "daV8CKUb__g",
+   "slug": "myth_proton_subject_lines",
+   "stage": "published",
+   "published_at": "2026-12-06T16:00:10Z",
+   "privacy": "public",
+   "url": "https://youtu.be/daV8CKUb__g"
+  },
+  {
+   "video_id": "Ubfiu1-66hc",
+   "slug": "android_call_log",
+   "stage": "published",
+   "published_at": "2026-12-06T15:00:10Z",
+   "privacy": "public",
+   "url": "https://youtu.be/Ubfiu1-66hc"
+  },
+  {
+   "video_id": "4SLjfSoFm28",
+   "slug": "whatsapp_undelivered_30days",
+   "stage": "published",
+   "published_at": "2026-12-06T14:00:15Z",
+   "privacy": "public",
+   "url": "https://youtu.be/4SLjfSoFm28"
+  },
+  {
+   "video_id": "MNBGl3SwkfM",
+   "slug": "myth_docs_outline",
+   "stage": "published",
+   "published_at": "2026-12-06T13:00:38Z",
+   "privacy": "public",
+   "url": "https://youtu.be/MNBGl3SwkfM"
+  },
+  {
+   "video_id": "idDGicoLTIQ",
+   "slug": "google_password_breach",
+   "stage": "published",
+   "published_at": "2026-12-06T12:00:24Z",
+   "privacy": "public",
+   "url": "https://youtu.be/idDGicoLTIQ"
+  },
+  {
+   "video_id": "VlVqmT5XMU8",
+   "slug": "myth_signal_disappearing",
+   "stage": "published",
+   "published_at": "2026-12-06T11:30:18Z",
+   "privacy": "public",
+   "url": "https://youtu.be/VlVqmT5XMU8"
+  },
+  {
+   "video_id": "U5ba7vGAcm4",
+   "slug": null,
+   "stage": "published",
+   "published_at": "2026-12-06T10:00:09Z",
+   "privacy": "public",
+   "url": "https://youtu.be/U5ba7vGAcm4"
+  },
+  {
+   "video_id": "Ql2ZuFtsSes",
+   "slug": "telegram_group_delete",
+   "stage": "published",
+   "published_at": "2026-12-06T09:10:34Z",
+   "privacy": "public",
+   "url": "https://youtu.be/Ql2ZuFtsSes"
+  },
+  {
+   "video_id": "FagqYBwelp0",
+   "slug": "myth_reddit_edit_post",
+   "stage": "published",
+   "published_at": "2026-12-06T08:30:17Z",
+   "privacy": "public",
+   "url": "https://youtu.be/FagqYBwelp0"
+  },
+  {
+   "video_id": "X2ZlHyK4giQ",
+   "slug": "myth_duolingo_streak_freeze",
+   "stage": "published",
+   "published_at": "2026-12-06T07:00:01Z",
+   "privacy": "public",
+   "url": "https://youtu.be/X2ZlHyK4giQ"
+  },
+  {
+   "video_id": "Qo4Od3MZCwg",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-06T06:42:17Z",
+   "privacy": "private",
+   "url": "https://youtu.be/Qo4Od3MZCwg"
+  },
+  {
+   "video_id": "eMv90pATP8o",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-06T06:40:34Z",
+   "privacy": "private",
+   "url": "https://youtu.be/eMv90pATP8o"
+  },
+  {
+   "video_id": "oGlU3y4kjAo",
+   "slug": "dropbox_owner_delete",
+   "stage": "published",
+   "published_at": "2026-12-06T06:40:16Z",
+   "privacy": "public",
+   "url": "https://youtu.be/oGlU3y4kjAo"
+  },
+  {
+   "video_id": "ynyrF9vhT1M",
+   "slug": null,
+   "stage": "draft",
+   "published_at": "2026-12-06T06:25:18Z",
+   "privacy": "unlisted",
+   "url": "https://youtu.be/ynyrF9vhT1M"
+  },
+  {
+   "video_id": "2GMpuDdPYI4",
+   "slug": "bitwarden_vault_zero_knowledge",
+   "stage": "published",
+   "published_at": "2026-12-06T06:00:29Z",
+   "privacy": "public",
+   "url": "https://youtu.be/2GMpuDdPYI4"
+  },
+  {
+   "video_id": "52G0S1xW2gs",
+   "slug": "stv_strava",
+   "stage": "published",
+   "published_at": "2026-12-05T21:00:33Z",
+   "privacy": "public",
+   "url": "https://youtu.be/52G0S1xW2gs"
+  },
+  {
+   "video_id": "DmphZun1jO4",
+   "slug": "waz_avoid_tolls",
+   "stage": "published",
+   "published_at": "2026-12-05T19:30:11Z",
+   "privacy": "public",
+   "url": "https://youtu.be/DmphZun1jO4"
+  },
+  {
+   "video_id": "vmzJo69m-PA",
+   "slug": "myth_linkedin_profile_view_hidden",
+   "stage": "published",
+   "published_at": "2026-12-05T18:00:09Z",
+   "privacy": "public",
+   "url": "https://youtu.be/vmzJo69m-PA"
+  },
+  {
+   "video_id": "vbd0lPEyOUU",
+   "slug": "dds_drive_delete_shared",
+   "stage": "published",
+   "published_at": "2026-12-05T16:30:09Z",
+   "privacy": "public",
+   "url": "https://youtu.be/vbd0lPEyOUU"
+  },
+  {
+   "video_id": "MqCXPQjg9u0",
+   "slug": "wal_whatsapp_linked",
+   "stage": "published",
+   "published_at": "2026-12-05T15:00:39Z",
+   "privacy": "public",
+   "url": "https://youtu.be/MqCXPQjg9u0"
+  },
+  {
+   "video_id": "q-rdUQFfx0Y",
+   "slug": "aab_android_auto_backup",
+   "stage": "published",
+   "published_at": "2026-12-05T13:30:23Z",
+   "privacy": "public",
+   "url": "https://youtu.be/q-rdUQFfx0Y"
+  },
+  {
+   "video_id": "jCmuleBNoAg",
+   "slug": "teams_meeting_poll",
+   "stage": "published",
+   "published_at": "2026-12-05T12:00:33Z",
+   "privacy": "public",
+   "url": "https://youtu.be/jCmuleBNoAg"
+  },
+  {
+   "video_id": "pn1wzFg1HN0",
+   "slug": "yup_youtube_unlisted",
+   "stage": "published",
+   "published_at": "2026-12-05T10:30:39Z",
+   "privacy": "public",
+   "url": "https://youtu.be/pn1wzFg1HN0"
+  },
+  {
+   "video_id": "IoV3Hy2HJo8",
+   "slug": "wrk_windows_reset",
+   "stage": "published",
+   "published_at": "2026-12-05T09:00:07Z",
+   "privacy": "public",
+   "url": "https://youtu.be/IoV3Hy2HJo8"
+  },
+  {
+   "video_id": "Ij7uRuOUim4",
+   "slug": "apd_android_photos_delete",
+   "stage": "published",
+   "published_at": "2026-12-05T08:00:04Z",
+   "privacy": "public",
+   "url": "https://youtu.be/Ij7uRuOUim4"
+  },
+  {
+   "video_id": "U6zuxBVtXnM",
+   "slug": "wsb_windows_sleep_battery",
+   "stage": "published",
+   "published_at": "2026-12-05T07:00:21Z",
+   "privacy": "public",
+   "url": "https://youtu.be/U6zuxBVtXnM"
+  },
+  {
+   "video_id": "pyNvKOQWF5k",
+   "slug": "myth_youtube_premium_offline_computer",
+   "stage": "draft",
+   "published_at": "2026-12-05T06:34:48Z",
+   "privacy": "private",
+   "url": "https://youtu.be/pyNvKOQWF5k"
+  },
+  {
+   "video_id": "a4OMeGYD2hA",
+   "slug": "myth_youtube_premium_offline_computer",
+   "stage": "draft",
+   "published_at": "2026-12-05T06:34:02Z",
+   "privacy": "private",
+   "url": "https://youtu.be/a4OMeGYD2hA"
+  },
+  {
+   "video_id": "0fndnSc2Do8",
+   "slug": "apple_icloud_private_relay",
+   "stage": "published",
+   "published_at": "2026-12-05T05:31:10Z",
+   "privacy": "public",
+   "url": "https://youtu.be/0fndnSc2Do8"
+  },
+  {
+   "video_id": "cXgk-hwIAJM",
+   "slug": "android_font_size",
+   "stage": "published",
+   "published_at": "2026-12-05T04:01:04Z",
+   "privacy": "public",
+   "url": "https://youtu.be/cXgk-hwIAJM"
+  },
+  {
+   "video_id": "z-VDUPWb-CU",
+   "slug": "android_archive_apps",
+   "stage": "published",
+   "published_at": "2026-12-05T02:31:33Z",
+   "privacy": "public",
+   "url": "https://youtu.be/z-VDUPWb-CU"
+  },
+  {
+   "video_id": "25-9c-QVfZk",
+   "slug": "outlook_conversation_cleanup",
+   "stage": "published",
+   "published_at": "2026-12-05T01:01:16Z",
+   "privacy": "public",
+   "url": "https://youtu.be/25-9c-QVfZk"
+  },
+  {
+   "video_id": "kH9FiYDUgEc",
+   "slug": "iphone_hide_my_email",
+   "stage": "published",
+   "published_at": "2026-12-04T23:31:11Z",
+   "privacy": "public",
+   "url": "https://youtu.be/kH9FiYDUgEc"
+  },
+  {
+   "video_id": "tsOgTwGRewk",
+   "slug": "myth_samsung_water_salt",
+   "stage": "published",
+   "published_at": "2026-12-04T21:00:12Z",
+   "privacy": "public",
+   "url": "https://youtu.be/tsOgTwGRewk"
+  },
+  {
+   "video_id": "cuKIU_9pIfA",
+   "slug": "myth_gmail_deleted_forever",
+   "stage": "published",
+   "published_at": "2026-12-04T20:00:12Z",
+   "privacy": "public",
+   "url": "https://youtu.be/cuKIU_9pIfA"
+  },
+  {
+   "video_id": "tPx7Fj_UPYc",
+   "slug": "myth_whatsapp_disappearing",
+   "stage": "published",
+   "published_at": "2026-12-04T19:00:10Z",
+   "privacy": "public",
+   "url": "https://youtu.be/tPx7Fj_UPYc"
+  },
+  {
+   "video_id": "m_e3v80BdPQ",
+   "slug": "myth_spotify_offline_30days",
+   "stage": "published",
+   "published_at": "2026-12-04T17:00:04Z",
+   "privacy": "public",
+   "url": "https://youtu.be/m_e3v80BdPQ"
+  },
+  {
+   "video_id": "RKB_WfDXkW4",
+   "slug": "teams_translate_message",
+   "stage": "published",
+   "published_at": "2026-12-04T16:31:12Z",
+   "privacy": "public",
+   "url": "https://youtu.be/RKB_WfDXkW4"
+  },
+  {
+   "video_id": "Yiymvc_Xplw",
+   "slug": "onedrive_camera_backup",
+   "stage": "published",
+   "published_at": "2026-12-04T15:01:28Z",
+   "privacy": "public",
+   "url": "https://youtu.be/Yiymvc_Xplw"
+  },
+  {
+   "video_id": "IdqROIvYfcI",
+   "slug": "outlook_focused_inbox",
+   "stage": "published",
+   "published_at": "2026-12-04T13:31:28Z",
+   "privacy": "public",
+   "url": "https://youtu.be/IdqROIvYfcI"
+  },
+  {
+   "video_id": "KWO8117s8AQ",
+   "slug": "iphone_call_filtering",
+   "stage": "published",
+   "published_at": "2026-12-04T12:01:04Z",
+   "privacy": "public",
+   "url": "https://youtu.be/KWO8117s8AQ"
+  },
+  {
+   "video_id": "jHGSAjvmdec",
+   "slug": "wifi",
+   "stage": "published",
+   "published_at": "2026-12-04T11:00:29Z",
+   "privacy": "public",
+   "url": "https://youtu.be/jHGSAjvmdec"
+  },
+  {
+   "video_id": "l8Duf88_8eE",
+   "slug": "windows_file_extensions",
+   "stage": "published",
+   "published_at": "2026-12-04T10:31:01Z",
+   "privacy": "public",
+   "url": "https://youtu.be/l8Duf88_8eE"
+  },
+  {
+   "video_id": "27KILSAnOc0",
+   "slug": "whatsapp_web_calls",
+   "stage": "published",
+   "published_at": "2026-12-04T09:51:25Z",
+   "privacy": "public",
+   "url": "https://youtu.be/27KILSAnOc0"
+  },
+  {
+   "video_id": "1IrZwQt-zMg",
+   "slug": "gemini_tasks_mena",
+   "stage": "published",
+   "published_at": "2026-12-04T09:10:31Z",
+   "privacy": "public",
+   "url": "https://youtu.be/1IrZwQt-zMg"
+  },
+  {
+   "video_id": "jJm_4bqfbKQ",
+   "slug": "youtube_autoplay",
+   "stage": "published",
+   "published_at": "2026-12-04T08:41:23Z",
+   "privacy": "public",
+   "url": "https://youtu.be/jJm_4bqfbKQ"
+  },
+  {
+   "video_id": "YBsdQIEKgeg",
+   "slug": "outlook_search_folders",
+   "stage": "published",
+   "published_at": "2026-12-04T08:29:09Z",
+   "privacy": "public",
+   "url": "https://youtu.be/YBsdQIEKgeg"
+  },
+  {
+   "video_id": "jLLmOuZNLLc",
+   "slug": "phone_as_webcam",
+   "stage": "published",
+   "published_at": "2026-12-04T07:48:23Z",
+   "privacy": "public",
+   "url": "https://youtu.be/jLLmOuZNLLc"
+  },
+  {
+   "video_id": "R8Od4k97fvg",
+   "slug": "outlook_search_filters",
+   "stage": "published",
+   "published_at": "2026-12-04T07:11:29Z",
+   "privacy": "public",
+   "url": "https://youtu.be/R8Od4k97fvg"
+  },
+  {
+   "video_id": "XZPhjA3S-0o",
+   "slug": "windows_hello",
+   "stage": "published",
+   "published_at": "2026-12-04T07:07:31Z",
+   "privacy": "public",
+   "url": "https://youtu.be/XZPhjA3S-0o"
+  },
+  {
+   "video_id": "3gF7IBflN0M",
+   "slug": "youtube_auto_captions",
+   "stage": "draft",
+   "published_at": "2026-12-04T06:46:29Z",
+   "privacy": "private",
+   "url": "https://youtu.be/3gF7IBflN0M"
+  },
+  {
+   "video_id": "KLsvdoj96AY",
+   "slug": "onedrive_personal_vault",
+   "stage": "draft",
+   "published_at": "2026-12-04T06:32:12Z",
+   "privacy": "private",
+   "url": "https://youtu.be/KLsvdoj96AY"
+  },
+  {
+   "video_id": "M1sKrbEk_7E",
+   "slug": "whatsapp_scheduled_messages",
+   "stage": "published",
+   "published_at": "2026-12-04T06:26:09Z",
+   "privacy": "public",
+   "url": "https://youtu.be/M1sKrbEk_7E"
+  },
+  {
+   "video_id": "PwCZLy0k1NY",
+   "slug": "windows_backup",
+   "stage": "published",
+   "published_at": "2026-12-04T06:02:07Z",
+   "privacy": "public",
+   "url": "https://youtu.be/PwCZLy0k1NY"
+  },
+  {
+   "video_id": "aj0fvJpM6mw",
+   "slug": "pixel_mobile_data_usage",
+   "stage": "published",
+   "published_at": "2026-12-04T05:41:27Z",
+   "privacy": "public",
+   "url": "https://youtu.be/aj0fvJpM6mw"
+  },
+  {
+   "video_id": "xM1wzTNPWbs",
+   "slug": "snapchat_change_username",
+   "stage": "draft",
+   "published_at": "2026-12-04T05:28:00Z",
+   "privacy": "private",
+   "url": "https://youtu.be/xM1wzTNPWbs"
+  },
+  {
+   "video_id": "_H8CM-5AZLw",
+   "slug": "instapay_data_privacy",
+   "stage": "published",
+   "published_at": "2026-12-04T04:11:03Z",
+   "privacy": "public",
+   "url": "https://youtu.be/_H8CM-5AZLw"
+  },
+  {
+   "video_id": "PTa3rKD-aFs",
+   "slug": "android_identity_check",
+   "stage": "published",
+   "published_at": "2026-12-04T02:41:27Z",
+   "privacy": "public",
+   "url": "https://youtu.be/PTa3rKD-aFs"
+  },
+  {
+   "video_id": "ZSKKJ6WTWZM",
+   "slug": "maps_depart_arrive_time",
+   "stage": "published",
+   "published_at": "2026-12-04T01:01:32Z",
+   "privacy": "public",
+   "url": "https://youtu.be/ZSKKJ6WTWZM"
+  },
+  {
+   "video_id": "fyBKg7YYrX8",
+   "slug": "word_web_export_pdf",
+   "stage": "published",
+   "published_at": "2026-12-03T23:31:31Z",
+   "privacy": "public",
+   "url": "https://youtu.be/fyBKg7YYrX8"
+  },
+  {
+   "video_id": "a7e-8n8Q1ws",
+   "slug": "apple_official_ringtones",
+   "stage": "published",
+   "published_at": "2026-12-03T22:30:16Z",
+   "privacy": "public",
+   "url": "https://youtu.be/a7e-8n8Q1ws"
+  },
+  {
+   "video_id": "Ko65DRo3bZ8",
+   "slug": "chrome_one_time_permission",
+   "stage": "published",
+   "published_at": "2026-12-03T22:01:08Z",
+   "privacy": "public",
+   "url": "https://youtu.be/Ko65DRo3bZ8"
+  },
+  {
+   "video_id": "fvOXNfqQi4Q",
+   "slug": "facebook_unlock_account",
+   "stage": "published",
+   "published_at": "2026-12-03T20:31:20Z",
+   "privacy": "public",
+   "url": "https://youtu.be/fvOXNfqQi4Q"
+  },
+  {
+   "video_id": "FgJ5Jhb3-ms",
+   "slug": "gdocs_voice_typing",
+   "stage": "published",
+   "published_at": "2026-12-03T19:01:28Z",
+   "privacy": "public",
+   "url": "https://youtu.be/FgJ5Jhb3-ms"
+  },
+  {
+   "video_id": "F3ai9sHkKE8",
+   "slug": "youtube_lens_shorts",
+   "stage": "published",
+   "published_at": "2026-12-03T17:31:01Z",
+   "privacy": "public",
+   "url": "https://youtu.be/F3ai9sHkKE8"
+  },
+  {
+   "video_id": "kMaNkqtNfUo",
+   "slug": "ppt_presenter_view",
+   "stage": "published",
+   "published_at": "2026-12-03T16:01:34Z",
+   "privacy": "public",
+   "url": "https://youtu.be/kMaNkqtNfUo"
+  },
+  {
+   "video_id": "6CHdiOkJQyY",
+   "slug": "iphone_back_tap",
+   "stage": "published",
+   "published_at": "2026-12-03T14:31:14Z",
+   "privacy": "public",
+   "url": "https://youtu.be/6CHdiOkJQyY"
+  },
+  {
+   "video_id": "y-0It2VXgG4",
+   "slug": "google_account_third_party_access",
+   "stage": "published",
+   "published_at": "2026-12-03T13:01:11Z",
+   "privacy": "public",
+   "url": "https://youtu.be/y-0It2VXgG4"
+  },
+  {
+   "video_id": "tXYr6bLT2jI",
+   "slug": "whatsapp_status_privacy",
+   "stage": "published",
+   "published_at": "2026-12-03T11:31:12Z",
+   "privacy": "public",
+   "url": "https://youtu.be/tXYr6bLT2jI"
+  },
+  {
+   "video_id": "jNkVcuuitAQ",
+   "slug": "iphone_hide_photos",
+   "stage": "published",
+   "published_at": "2026-12-03T10:06:29Z",
+   "privacy": "public",
+   "url": "https://youtu.be/jNkVcuuitAQ"
+  },
+  {
+   "video_id": "85H1fX8629c",
+   "slug": "windows_win_x",
+   "stage": "published",
+   "published_at": "2026-12-03T10:01:09Z",
+   "privacy": "public",
+   "url": "https://youtu.be/85H1fX8629c"
+  },
+  {
+   "video_id": "ocA-1otO-4I",
+   "slug": "android_theft_remote_offline",
+   "stage": "published",
+   "published_at": "2026-12-03T08:31:24Z",
+   "privacy": "public",
+   "url": "https://youtu.be/ocA-1otO-4I"
+  },
+  {
+   "video_id": "U2jXvQPm46s",
+   "slug": "messenger_leave_voice_video_message",
+   "stage": "published",
+   "published_at": "2026-12-03T07:01:05Z",
+   "privacy": "public",
+   "url": "https://youtu.be/U2jXvQPm46s"
+  },
+  {
+   "video_id": "8EO2gfizsw8",
+   "slug": "gmail_schedule_send",
+   "stage": "published",
+   "published_at": "2026-12-03T05:31:07Z",
+   "privacy": "public",
+   "url": "https://youtu.be/8EO2gfizsw8"
+  },
+  {
+   "video_id": "D6GRFCPtDog",
+   "slug": "messenger_who_can_message",
+   "stage": "published",
+   "published_at": "2026-12-03T04:01:37Z",
+   "privacy": "public",
+   "url": "https://youtu.be/D6GRFCPtDog"
+  },
+  {
+   "video_id": "uYEztuMHWSI",
+   "slug": "android_theft_authfail",
+   "stage": "published",
+   "published_at": "2026-12-03T02:31:37Z",
+   "privacy": "public",
+   "url": "https://youtu.be/uYEztuMHWSI"
+  },
+  {
+   "video_id": "ROcvRo9jA9o",
+   "slug": "messenger_edit_message",
+   "stage": "published",
+   "published_at": "2026-12-03T01:01:16Z",
+   "privacy": "public",
+   "url": "https://youtu.be/ROcvRo9jA9o"
+  },
+  {
+   "video_id": "6wa1nY-dxs4",
+   "slug": "gmail_email_to_task",
+   "stage": "published",
+   "published_at": "2026-12-03T00:55:39Z",
+   "privacy": "public",
+   "url": "https://youtu.be/6wa1nY-dxs4"
+  },
+  {
+   "video_id": "389BUNVG0rA",
+   "slug": "snipping_tool_delay",
+   "stage": "published",
+   "published_at": "2026-12-03T00:53:26Z",
+   "privacy": "public",
+   "url": "https://youtu.be/389BUNVG0rA"
+  },
+  {
+   "video_id": "mvRLrnQ6JMA",
+   "slug": "snipping_tool_video",
+   "stage": "published",
+   "published_at": "2026-12-03T00:49:57Z",
+   "privacy": "public",
+   "url": "https://youtu.be/mvRLrnQ6JMA"
+  },
+  {
+   "video_id": "hNRbISpOLts",
+   "slug": "keep_share_note_collaborator",
+   "stage": "published",
+   "published_at": "2026-12-03T00:46:25Z",
+   "privacy": "public",
+   "url": "https://youtu.be/hNRbISpOLts"
+  },
+  {
+   "video_id": "I2KYUyHf--8",
+   "slug": "android_find_lost_phone",
+   "stage": "published",
+   "published_at": "2026-12-03T00:44:10Z",
+   "privacy": "public",
+   "url": "https://youtu.be/I2KYUyHf--8"
+  },
+  {
+   "video_id": "yr5DarDSMlg",
+   "slug": "windows_system_restore",
+   "stage": "published",
+   "published_at": "2026-12-03T00:40:33Z",
+   "privacy": "public",
+   "url": "https://youtu.be/yr5DarDSMlg"
+  },
+  {
+   "video_id": "UI8kaI05KB0",
+   "slug": "iphone_forgot_passcode_no_computer",
+   "stage": "published",
+   "published_at": "2026-12-03T00:38:21Z",
+   "privacy": "public",
+   "url": "https://youtu.be/UI8kaI05KB0"
+  },
+  {
+   "video_id": "CQt5K1991Bs",
+   "slug": "facebook_profile_lock",
+   "stage": "published",
+   "published_at": "2026-12-03T00:33:34Z",
+   "privacy": "public",
+   "url": "https://youtu.be/CQt5K1991Bs"
+  },
+  {
+   "video_id": "ygHWT0eTV9Q",
+   "slug": "messenger_communities",
+   "stage": "published",
+   "published_at": "2026-12-03T00:30:29Z",
+   "privacy": "public",
+   "url": "https://youtu.be/ygHWT0eTV9Q"
+  },
+  {
+   "video_id": "K76Gylf-reY",
+   "slug": "we_bundle_remaining",
+   "stage": "published",
+   "published_at": "2026-12-03T00:21:20Z",
+   "privacy": "public",
+   "url": "https://youtu.be/K76Gylf-reY"
+  },
+  {
+   "video_id": "8f9s2JeG3S0",
+   "slug": "messenger_chat_search",
+   "stage": "published",
+   "published_at": "2026-12-03T00:15:05Z",
+   "privacy": "public",
+   "url": "https://youtu.be/8f9s2JeG3S0"
+  },
+  {
+   "video_id": "dJ2Y8Pd-WDw",
+   "slug": "etisalat_balance_transfer_card",
+   "stage": "published",
+   "published_at": "2026-12-03T00:13:11Z",
+   "privacy": "public",
+   "url": "https://youtu.be/dJ2Y8Pd-WDw"
+  },
+  {
+   "video_id": "76RdvpHL4QI",
+   "slug": "iphone_low_data_mode",
+   "stage": "published",
+   "published_at": "2026-12-03T00:06:01Z",
+   "privacy": "public",
+   "url": "https://youtu.be/76RdvpHL4QI"
+  },
+  {
+   "video_id": "6qDKD8XYeE8",
+   "slug": "google_safe_search",
+   "stage": "published",
+   "published_at": "2026-12-02T23:58:58Z",
+   "privacy": "public",
+   "url": "https://youtu.be/6qDKD8XYeE8"
+  },
+  {
+   "video_id": "Mx4RooeaNSo",
+   "slug": "youtube_caption_style",
+   "stage": "published",
+   "published_at": "2026-12-02T23:57:20Z",
+   "privacy": "public",
+   "url": "https://youtu.be/Mx4RooeaNSo"
+  },
+  {
+   "video_id": "WugvSDp6NQs",
+   "slug": "drive_folder_permissions",
+   "stage": "published",
+   "published_at": "2026-12-02T23:44:02Z",
+   "privacy": "public",
+   "url": "https://youtu.be/WugvSDp6NQs"
+  },
+  {
+   "video_id": "qP5WFu-V3-k",
+   "slug": "gmail_labels_create",
+   "stage": "published",
+   "published_at": "2026-12-02T23:39:47Z",
+   "privacy": "public",
+   "url": "https://youtu.be/qP5WFu-V3-k"
+  },
+  {
+   "video_id": "6m9twBz1_0U",
+   "slug": "spotify_audio_quality",
+   "stage": "published",
+   "published_at": "2026-12-02T23:36:02Z",
+   "privacy": "public",
+   "url": "https://youtu.be/6m9twBz1_0U"
+  },
+  {
+   "video_id": "tD_eDis9hKg",
+   "slug": "netflix_downloads_for_you",
+   "stage": "published",
+   "published_at": "2026-12-02T23:32:33Z",
+   "privacy": "public",
+   "url": "https://youtu.be/tD_eDis9hKg"
+  },
+  {
+   "video_id": "MBc2pmU91gw",
+   "slug": "netflix_data_usage",
+   "stage": "published",
+   "published_at": "2026-12-02T23:28:27Z",
+   "privacy": "public",
+   "url": "https://youtu.be/MBc2pmU91gw"
+  },
+  {
+   "video_id": "p_JrvAUZO2w",
+   "slug": "netflix_maturity_rating",
+   "stage": "published",
+   "published_at": "2026-12-02T23:26:21Z",
+   "privacy": "public",
+   "url": "https://youtu.be/p_JrvAUZO2w"
+  },
+  {
+   "video_id": "N0RPy_-15Q4",
+   "slug": "netflix_stop_previews",
+   "stage": "published",
+   "published_at": "2026-12-02T23:24:11Z",
+   "privacy": "public",
+   "url": "https://youtu.be/N0RPy_-15Q4"
+  },
+  {
+   "video_id": "RbZSeYITMcU",
+   "slug": "spotify_podcast_free_download",
+   "stage": "published",
+   "published_at": "2026-12-02T23:22:34Z",
+   "privacy": "public",
+   "url": "https://youtu.be/RbZSeYITMcU"
+  },
+  {
+   "video_id": "tAmnMfL7wuc",
+   "slug": "netflix_smart_download_next",
+   "stage": "published",
+   "published_at": "2026-12-02T23:19:48Z",
+   "privacy": "public",
+   "url": "https://youtu.be/tAmnMfL7wuc"
+  },
+  {
+   "video_id": "jI21e2DGvUM",
+   "slug": "chrome_clear_data_android",
+   "stage": "published",
+   "published_at": "2026-12-02T23:15:58Z",
+   "privacy": "public",
+   "url": "https://youtu.be/jI21e2DGvUM"
+  },
+  {
+   "video_id": "EZazkGSFVMA",
+   "slug": "chrome_translate_pages",
+   "stage": "published",
+   "published_at": "2026-12-02T23:05:00Z",
+   "privacy": "public",
+   "url": "https://youtu.be/EZazkGSFVMA"
+  },
+  {
+   "video_id": "pkpPV96nCEE",
+   "slug": "calendar_recurring_event",
+   "stage": "published",
+   "published_at": "2026-12-02T23:02:03Z",
+   "privacy": "public",
+   "url": "https://youtu.be/pkpPV96nCEE"
+  },
+  {
+   "video_id": "TkOaX6BArkw",
+   "slug": "gmail_signature",
+   "stage": "published",
+   "published_at": "2026-12-02T22:59:27Z",
+   "privacy": "public",
+   "url": "https://youtu.be/TkOaX6BArkw"
+  },
+  {
+   "video_id": "ayIjPiOtWj4",
+   "slug": "gmail_vacation_responder",
+   "stage": "published",
+   "published_at": "2026-12-02T22:55:05Z",
+   "privacy": "public",
+   "url": "https://youtu.be/ayIjPiOtWj4"
+  },
+  {
+   "video_id": "RUXkIGyilbA",
+   "slug": "chrome_tab_groups",
+   "stage": "published",
+   "published_at": "2026-12-02T22:46:08Z",
+   "privacy": "public",
+   "url": "https://youtu.be/RUXkIGyilbA"
+  },
+  {
+   "video_id": "-Sg2y1BOenE",
+   "slug": "iphone_icloud_shared_photo_library",
+   "stage": "published",
+   "published_at": "2026-12-02T22:42:40Z",
+   "privacy": "public",
+   "url": "https://youtu.be/-Sg2y1BOenE"
+  },
+  {
+   "video_id": "gNKvxDI5ifM",
+   "slug": "facebook_group_nickname",
+   "stage": "published",
+   "published_at": "2026-12-02T22:39:40Z",
+   "privacy": "public",
+   "url": "https://youtu.be/gNKvxDI5ifM"
+  },
+  {
+   "video_id": "7uGLO70hd-k",
+   "slug": "instapay_wallet_limits",
+   "stage": "published",
+   "published_at": "2026-12-02T22:38:19Z",
+   "privacy": "public",
+   "url": "https://youtu.be/7uGLO70hd-k"
+  },
+  {
+   "video_id": "SG5PU3bR86Q",
+   "slug": "whatsapp_account_info",
+   "stage": "published",
+   "published_at": "2026-12-02T22:34:26Z",
+   "privacy": "public",
+   "url": "https://youtu.be/SG5PU3bR86Q"
+  },
+  {
+   "video_id": "XZsUtaSJvgQ",
+   "slug": "outlook_auto_reply",
+   "stage": "published",
+   "published_at": "2026-12-02T22:33:09Z",
+   "privacy": "public",
+   "url": "https://youtu.be/XZsUtaSJvgQ"
+  },
+  {
+   "video_id": "Kb9PKhCNKP0",
+   "slug": "drive_offline",
+   "stage": "published",
+   "published_at": "2026-12-02T22:31:41Z",
+   "privacy": "public",
+   "url": "https://youtu.be/Kb9PKhCNKP0"
+  },
+  {
+   "video_id": "4g_9uFUqX3w",
+   "slug": "gmail_undo_send",
+   "stage": "published",
+   "published_at": "2026-12-02T22:30:05Z",
+   "privacy": "public",
+   "url": "https://youtu.be/4g_9uFUqX3w"
+  },
+  {
+   "video_id": "ws4YEt5Qnqo",
+   "slug": "gmail_phishing_long",
+   "stage": "published",
+   "published_at": "2026-12-02T22:27:21Z",
+   "privacy": "public",
+   "url": "https://youtu.be/ws4YEt5Qnqo"
+  },
+  {
+   "video_id": "6XTEooGua1M",
+   "slug": "photos_locked_folder",
+   "stage": "published",
+   "published_at": "2026-12-02T21:16:28Z",
+   "privacy": "public",
+   "url": "https://youtu.be/6XTEooGua1M"
+  },
+  {
+   "video_id": "aekBkipHqmM",
+   "slug": "youtube_pause_watch_history",
+   "stage": "published",
+   "published_at": "2026-12-02T21:10:54Z",
+   "privacy": "public",
+   "url": "https://youtu.be/aekBkipHqmM"
+  },
+  {
+   "video_id": "1rXKnmL04FM",
+   "slug": "google_account_5steps_long",
+   "stage": "published",
+   "published_at": "2026-12-02T19:33:33Z",
+   "privacy": "public",
+   "url": "https://youtu.be/1rXKnmL04FM"
+  },
+  {
+   "video_id": "SuPSUjFKFqU",
+   "slug": "netflix_hide_history",
+   "stage": "published",
+   "published_at": "2026-12-02T19:21:13Z",
+   "privacy": "public",
+   "url": "https://youtu.be/SuPSUjFKFqU"
+  },
+  {
+   "video_id": "nJA2l4dbAHQ",
+   "slug": "netflix_profile_lock",
+   "stage": "published",
+   "published_at": "2026-12-02T19:17:45Z",
+   "privacy": "public",
+   "url": "https://youtu.be/nJA2l4dbAHQ"
+  },
+  {
+   "video_id": "BYt6lD7k_xM",
+   "slug": "apple_safety_check",
+   "stage": "published",
+   "published_at": "2026-12-02T19:14:55Z",
+   "privacy": "public",
+   "url": "https://youtu.be/BYt6lD7k_xM"
+  },
+  {
+   "video_id": "Mz7iELnsWQ8",
+   "slug": "instagram_login_activity",
+   "stage": "published",
+   "published_at": "2026-12-02T19:11:48Z",
+   "privacy": "public",
+   "url": "https://youtu.be/Mz7iELnsWQ8"
+  },
+  {
+   "video_id": "i_pOSzAlnsU",
+   "slug": "samsung_one_handed_mode",
+   "stage": "published",
+   "published_at": "2026-12-02T19:08:07Z",
+   "privacy": "public",
+   "url": "https://youtu.be/i_pOSzAlnsU"
+  },
+  {
+   "video_id": "OsFG5Ea0KiU",
+   "slug": "spotify_recover_playlist",
+   "stage": "published",
+   "published_at": "2026-12-02T19:02:06Z",
+   "privacy": "public",
+   "url": "https://youtu.be/OsFG5Ea0KiU"
+  },
+  {
+   "video_id": "fg8xvoIb46Y",
+   "slug": "spotify_listening_activity",
+   "stage": "published",
+   "published_at": "2026-12-02T18:58:54Z",
+   "privacy": "public",
+   "url": "https://youtu.be/fg8xvoIb46Y"
+  },
+  {
+   "video_id": "TtREyHWr3EI",
+   "slug": "netflix_signout_devices",
+   "stage": "published",
+   "published_at": "2026-12-02T18:42:36Z",
+   "privacy": "public",
+   "url": "https://youtu.be/TtREyHWr3EI"
+  },
+  {
+   "video_id": "jfOwv-ZVJqo",
+   "slug": "google_alerts_your_name",
+   "stage": "published",
+   "published_at": "2026-12-02T18:39:34Z",
+   "privacy": "public",
+   "url": "https://youtu.be/jfOwv-ZVJqo"
+  },
+  {
+   "video_id": "SrMmJurHa6w",
+   "slug": "excel_stocks",
+   "stage": "published",
+   "published_at": "2026-12-02T18:36:20Z",
+   "privacy": "public",
+   "url": "https://youtu.be/SrMmJurHa6w"
+  },
+  {
+   "video_id": "D5ngAoLx8ac",
+   "slug": "excel_autofill",
+   "stage": "published",
+   "published_at": "2026-12-02T18:33:48Z",
+   "privacy": "public",
+   "url": "https://youtu.be/D5ngAoLx8ac"
+  },
+  {
+   "video_id": "H_xWUtYEMCI",
+   "slug": "powerpoint_live_subtitles",
+   "stage": "published",
+   "published_at": "2026-12-02T18:17:29Z",
+   "privacy": "public",
+   "url": "https://youtu.be/H_xWUtYEMCI"
+  },
+  {
+   "video_id": "B8TC--nOqGQ",
+   "slug": "youtube_fewer_shorts",
+   "stage": "published",
+   "published_at": "2026-12-02T18:14:45Z",
+   "privacy": "public",
+   "url": "https://youtu.be/B8TC--nOqGQ"
+  },
+  {
+   "video_id": "5pI-KQDFIWM",
+   "slug": "samsung_secure_folder",
+   "stage": "published",
+   "published_at": "2026-12-02T18:12:05Z",
+   "privacy": "public",
+   "url": "https://youtu.be/5pI-KQDFIWM"
+  },
+  {
+   "video_id": "i8HVAHUtOZo",
+   "slug": "samsung_maintenance_mode",
+   "stage": "published",
+   "published_at": "2026-12-02T18:06:55Z",
+   "privacy": "public",
+   "url": "https://youtu.be/i8HVAHUtOZo"
+  },
+  {
+   "video_id": "Vh5NMOmJ2dc",
+   "slug": "outlook_recall",
+   "stage": "published",
+   "published_at": "2026-12-02T18:03:12Z",
+   "privacy": "public",
+   "url": "https://youtu.be/Vh5NMOmJ2dc"
+  },
+  {
+   "video_id": "pJu9u83QiyE",
+   "slug": "youtube_dont_recommend_channel",
+   "stage": "published",
+   "published_at": "2026-12-02T18:00:14Z",
+   "privacy": "public",
+   "url": "https://youtu.be/pJu9u83QiyE"
+  },
+  {
+   "video_id": "mVCkBtWscKs",
+   "slug": "facebook_privacy_checkup",
+   "stage": "published",
+   "published_at": "2026-12-02T17:57:35Z",
+   "privacy": "public",
+   "url": "https://youtu.be/mVCkBtWscKs"
+  },
+  {
+   "video_id": "iqBeqBAUW8Q",
+   "slug": "windows_nearby_sharing",
+   "stage": "published",
+   "published_at": "2026-12-02T17:53:46Z",
+   "privacy": "public",
+   "url": "https://youtu.be/iqBeqBAUW8Q"
+  },
+  {
+   "video_id": "5OKO7NssRq0",
+   "slug": "short_quickshare_iphone_v5",
+   "stage": "published",
+   "published_at": "2026-12-02T14:29:53Z",
+   "privacy": "public",
+   "url": "https://youtu.be/5OKO7NssRq0"
+  },
+  {
+   "video_id": "beNQUF981XE",
+   "slug": "short_instant_hotspot_v5",
+   "stage": "published",
+   "published_at": "2026-12-02T11:27:56Z",
+   "privacy": "public",
+   "url": "https://youtu.be/beNQUF981XE"
+  },
+  {
+   "video_id": "rLhZnXAiJaQ",
+   "slug": "short_windows_pause_updates_v6",
+   "stage": "published",
+   "published_at": "2026-12-02T08:21:19Z",
+   "privacy": "public",
+   "url": "https://youtu.be/rLhZnXAiJaQ"
+  },
+  {
+   "video_id": "JppKrpudb8w",
+   "slug": "short_screentime_passcode_v5",
+   "stage": "published",
+   "published_at": "2026-12-02T05:14:23Z",
+   "privacy": "public",
+   "url": "https://youtu.be/JppKrpudb8w"
+  },
+  {
+   "video_id": "cmu4TyA6jAs",
+   "slug": "short_screentime_passcode_v5",
+   "stage": "draft",
+   "published_at": "2026-12-02T05:12:32Z",
+   "privacy": "private",
+   "url": "https://youtu.be/cmu4TyA6jAs"
+  },
+  {
+   "video_id": "q4Nyp3GdgPQ",
+   "slug": "short_samsung_pause_pd_v5",
+   "stage": "published",
+   "published_at": "2026-12-02T02:09:06Z",
+   "privacy": "public",
+   "url": "https://youtu.be/q4Nyp3GdgPQ"
+  },
+  {
+   "video_id": "q99NqQBfaq0",
+   "slug": "short_icloud_storage_v5",
+   "stage": "published",
+   "published_at": "2026-12-01T23:03:24Z",
+   "privacy": "public",
+   "url": "https://youtu.be/q99NqQBfaq0"
+  },
+  {
+   "video_id": "yK1VfU3VQ7g",
+   "slug": "short_files_trash_v5",
+   "stage": "published",
+   "published_at": "2026-12-01T21:31:09Z",
+   "privacy": "public",
+   "url": "https://youtu.be/yK1VfU3VQ7g"
+  },
+  {
+   "video_id": "QugPsedyZEg",
+   "slug": "short_icloud_backup_v4",
+   "stage": "published",
+   "published_at": "2026-12-01T19:57:31Z",
+   "privacy": "public",
+   "url": "https://youtu.be/QugPsedyZEg"
+  },
+  {
+   "video_id": "IUn3JtJJVXo",
+   "slug": "short_android_emergency_info_v4",
+   "stage": "published",
+   "published_at": "2026-12-01T16:45:19Z",
+   "privacy": "public",
+   "url": "https://youtu.be/IUn3JtJJVXo"
+  },
+  {
+   "video_id": "r7t-2k3DivQ",
+   "slug": "short_printscreen_v4",
+   "stage": "published",
+   "published_at": "2026-12-01T13:38:50Z",
+   "privacy": "public",
+   "url": "https://youtu.be/r7t-2k3DivQ"
+  },
+  {
+   "video_id": "FyzN-xsS_vI",
+   "slug": "short_dmcorrect_v4",
+   "stage": "published",
+   "published_at": "2026-12-01T08:40:27Z",
+   "privacy": "public",
+   "url": "https://youtu.be/FyzN-xsS_vI"
+  },
+  {
+   "video_id": "awxedA7I8BE",
+   "slug": "usb_upload2_m14_remux",
+   "stage": "published",
+   "published_at": "2026-12-01T02:28:10Z",
+   "privacy": "public",
+   "url": "https://youtu.be/awxedA7I8BE"
+  },
+  {
+   "video_id": "PwC46BWOE3M",
+   "slug": "w73_long1_maps_location_sharing_master_1080p",
+   "stage": "published",
+   "published_at": "2026-12-01T01:25:41Z",
+   "privacy": "public",
+   "url": "https://youtu.be/PwC46BWOE3M"
+  },
+  {
+   "video_id": "b-70sTQpJjs",
+   "slug": "short_charge80sx_v4",
+   "stage": "published",
+   "published_at": "2026-11-30T23:12:46Z",
+   "privacy": "public",
+   "url": "https://youtu.be/b-70sTQpJjs"
+  },
+  {
+   "video_id": "QTQblKbhR14",
+   "slug": "m1",
+   "stage": "published",
+   "published_at": "2026-11-30T21:12:08Z",
+   "privacy": "public",
+   "url": "https://youtu.be/QTQblKbhR14"
+  },
+  {
+   "video_id": "2m60BQ31brw",
+   "slug": "207_upload",
+   "stage": "published",
+   "published_at": "2026-11-30T20:30:38Z",
+   "privacy": "public",
+   "url": "https://youtu.be/2m60BQ31brw"
+  },
+  {
+   "video_id": "3d9zEfxPo38",
+   "slug": "w73_upload",
+   "stage": "published",
+   "published_at": "2026-11-30T17:37:03Z",
+   "privacy": "public",
+   "url": "https://youtu.be/3d9zEfxPo38"
+  },
+  {
+   "video_id": "Bqd76jRt6Tk",
+   "slug": "207_upload",
+   "stage": "draft",
+   "published_at": "2026-11-30T16:13:44Z",
+   "privacy": "private",
+   "url": "https://youtu.be/Bqd76jRt6Tk"
+  },
+  {
+   "video_id": "JJQoetT13Z4",
+   "slug": "207_upload",
+   "stage": "draft",
+   "published_at": "2026-11-30T16:01:50Z",
+   "privacy": "private",
+   "url": "https://youtu.be/JJQoetT13Z4"
+  },
+  {
+   "video_id": "UwnQppjsvyY",
+   "slug": "w66_208p",
+   "stage": "published",
+   "published_at": "2026-11-30T15:49:55Z",
+   "privacy": "public",
+   "url": "https://youtu.be/UwnQppjsvyY"
+  },
+  {
+   "video_id": "W4UvaKzNMGc",
+   "slug": "em2",
+   "stage": "published",
+   "published_at": "2026-11-30T09:41:23Z",
+   "privacy": "public",
+   "url": "https://youtu.be/W4UvaKzNMGc"
+  },
+  {
+   "video_id": "KX5bbzCYbnQ",
+   "slug": "short_pcstorage_v4",
+   "stage": "published",
+   "published_at": "2026-11-30T04:05:12Z",
+   "privacy": "public",
+   "url": "https://youtu.be/KX5bbzCYbnQ"
+  },
+  {
+   "video_id": "_piKyagTcvM",
+   "slug": "short_samsungfast_v4",
+   "stage": "published",
+   "published_at": "2026-11-30T03:26:02Z",
+   "privacy": "public",
+   "url": "https://youtu.be/_piKyagTcvM"
+  },
+  {
+   "video_id": "M5Sbv6-L2AA",
+   "slug": "long_phoneslow_v5",
+   "stage": "published",
+   "published_at": "2026-11-30T03:05:46Z",
+   "privacy": "public",
+   "url": "https://youtu.be/M5Sbv6-L2AA"
+  },
+  {
+   "video_id": "JJ3Ejn6PHVA",
+   "slug": "long_wasend_v5",
+   "stage": "published",
+   "published_at": "2026-11-30T02:44:34Z",
+   "privacy": "public",
+   "url": "https://youtu.be/JJ3Ejn6PHVA"
+  },
+  {
+   "video_id": "6ze7Nmt_2GY",
+   "slug": "short_pcstartup_v4",
+   "stage": "published",
+   "published_at": "2026-11-30T02:29:27Z",
+   "privacy": "public",
+   "url": "https://youtu.be/6ze7Nmt_2GY"
+  },
+  {
+   "video_id": "1ARlvSz2tT8",
+   "slug": "short_familylink_v3",
+   "stage": "published",
+   "published_at": "2026-11-30T01:42:14Z",
+   "privacy": "public",
+   "url": "https://youtu.be/1ARlvSz2tT8"
+  },
+  {
+   "video_id": "t0BrCdsIAGY",
+   "slug": "d0519-03-battery_v1",
+   "stage": "published",
+   "published_at": "2026-11-30T00:03:04Z",
+   "privacy": "public",
+   "url": "https://youtu.be/t0BrCdsIAGY"
+  },
+  {
+   "video_id": "yN0XP59a068",
+   "slug": "d0519-02-taskmgr_v1",
+   "stage": "published",
+   "published_at": "2026-11-29T23:56:34Z",
+   "privacy": "public",
+   "url": "https://youtu.be/yN0XP59a068"
+  },
+  {
+   "video_id": "fWQBbyhbU4s",
+   "slug": "short_fines_v3",
+   "stage": "published",
+   "published_at": "2026-11-29T23:22:24Z",
+   "privacy": "public",
+   "url": "https://youtu.be/fWQBbyhbU4s"
+  },
+  {
+   "video_id": "Z2jTxcEimZU",
+   "slug": "short_passkey_nopill",
+   "stage": "published",
+   "published_at": "2026-11-29T12:40:37Z",
+   "privacy": "public",
+   "url": "https://youtu.be/Z2jTxcEimZU"
+  },
+  {
+   "video_id": "bM8IAp5XJ_U",
+   "slug": "short_fiber",
+   "stage": "published",
+   "published_at": "2026-11-29T12:36:00Z",
+   "privacy": "public",
+   "url": "https://youtu.be/bM8IAp5XJ_U"
+  },
+  {
+   "video_id": "FNOvYYP4lsU",
+   "slug": "short_swipeapps",
+   "stage": "published",
+   "published_at": "2026-11-29T01:49:15Z",
+   "privacy": "public",
+   "url": "https://youtu.be/FNOvYYP4lsU"
+  },
+  {
+   "video_id": "42iDmVFRTBQ",
+   "slug": "vid3",
+   "stage": "published",
+   "published_at": "2026-11-29T00:59:23Z",
+   "privacy": "public",
+   "url": "https://youtu.be/42iDmVFRTBQ"
+  },
+  {
+   "video_id": "jPLgEdvUJBA",
+   "slug": "vid2",
+   "stage": "published",
+   "published_at": "2026-11-29T00:47:58Z",
+   "privacy": "public",
+   "url": "https://youtu.be/jPLgEdvUJBA"
+  },
+  {
+   "video_id": "-6_jP1UhUeE",
+   "slug": "vid1",
+   "stage": "published",
+   "published_at": "2026-11-29T00:38:21Z",
+   "privacy": "public",
+   "url": "https://youtu.be/-6_jP1UhUeE"
+  },
+  {
+   "video_id": "ifDcGZb7rds",
+   "slug": "short_xiaomislow",
+   "stage": "published",
+   "published_at": "2026-11-29T00:22:00Z",
+   "privacy": "public",
+   "url": "https://youtu.be/ifDcGZb7rds"
+  },
+  {
+   "video_id": "XSHQiYjxe_U",
+   "slug": "short_ramclean",
+   "stage": "published",
+   "published_at": "2026-11-29T00:09:56Z",
+   "privacy": "public",
+   "url": "https://youtu.be/XSHQiYjxe_U"
+  },
+  {
+   "video_id": "jgsIpKaUoB8",
+   "slug": "short_gstorage",
+   "stage": "published",
+   "published_at": "2026-11-28T23:54:28Z",
+   "privacy": "public",
+   "url": "https://youtu.be/jgsIpKaUoB8"
+  },
+  {
+   "video_id": "axr8jhBILys",
+   "slug": "short_playprotect",
+   "stage": "published",
+   "published_at": "2026-11-28T23:26:51Z",
+   "privacy": "public",
+   "url": "https://youtu.be/axr8jhBILys"
+  },
+  {
+   "video_id": "dhlVPPS7nUM",
+   "slug": "short_shakwa",
+   "stage": "published",
+   "published_at": "2026-11-28T23:17:37Z",
+   "privacy": "public",
+   "url": "https://youtu.be/dhlVPPS7nUM"
+  },
+  {
+   "video_id": "GWqMxQeHhUE",
+   "slug": "short_electricity",
+   "stage": "published",
+   "published_at": "2026-11-28T23:17:16Z",
+   "privacy": "public",
+   "url": "https://youtu.be/GWqMxQeHhUE"
+  },
+  {
+   "video_id": "TT2vpnD9v_Y",
+   "slug": "short_incognito",
+   "stage": "published",
+   "published_at": "2026-11-28T23:16:37Z",
+   "privacy": "public",
+   "url": "https://youtu.be/TT2vpnD9v_Y"
+  },
+  {
+   "video_id": "ihF424CsM7M",
+   "slug": "short_usbc",
+   "stage": "published",
+   "published_at": "2026-11-28T23:16:16Z",
+   "privacy": "public",
+   "url": "https://youtu.be/ihF424CsM7M"
+  },
+  {
+   "video_id": "XgLsieWfY-M",
+   "slug": "short_g5",
+   "stage": "published",
+   "published_at": "2026-11-28T23:14:20Z",
+   "privacy": "public",
+   "url": "https://youtu.be/XgLsieWfY-M"
+  },
+  {
+   "video_id": "c_dnSiIW5uQ",
+   "slug": "short_esim",
+   "stage": "published",
+   "published_at": "2026-11-28T23:14:00Z",
+   "privacy": "public",
+   "url": "https://youtu.be/c_dnSiIW5uQ"
+  },
+  {
+   "video_id": "jOGxCU6it3c",
+   "slug": "short_appperms",
+   "stage": "published",
+   "published_at": "2026-11-28T23:13:40Z",
+   "privacy": "public",
+   "url": "https://youtu.be/jOGxCU6it3c"
+  },
+  {
+   "video_id": "sqqYWxlmFIA",
+   "slug": "short_findhub",
+   "stage": "published",
+   "published_at": "2026-11-28T23:13:21Z",
+   "privacy": "public",
+   "url": "https://youtu.be/sqqYWxlmFIA"
+  },
+  {
+   "video_id": "McjW2kRJTJM",
+   "slug": "short_rcs",
+   "stage": "published",
+   "published_at": "2026-11-28T23:12:56Z",
+   "privacy": "public",
+   "url": "https://youtu.be/McjW2kRJTJM"
+  },
+  {
+   "video_id": "Cy3yrsINhGI",
+   "slug": "short_wellbeing",
+   "stage": "published",
+   "published_at": "2026-11-28T22:22:38Z",
+   "privacy": "public",
+   "url": "https://youtu.be/Cy3yrsINhGI"
+  },
+  {
+   "video_id": "OT8-m19AnWc",
+   "slug": "short_iphstorage",
+   "stage": "published",
+   "published_at": "2026-11-28T22:17:27Z",
+   "privacy": "public",
+   "url": "https://youtu.be/OT8-m19AnWc"
+  },
+  {
+   "video_id": "_9pp0r0yiWI",
+   "slug": "short_findhubacc",
+   "stage": "published",
+   "published_at": "2026-11-28T22:11:53Z",
+   "privacy": "public",
+   "url": "https://youtu.be/_9pp0r0yiWI"
+  },
+  {
+   "video_id": "6gL39-PHci8",
+   "slug": "short_appupdates",
+   "stage": "published",
+   "published_at": "2026-11-28T22:09:33Z",
+   "privacy": "public",
+   "url": "https://youtu.be/6gL39-PHci8"
+  },
+  {
+   "video_id": "AY3sDJVgT2o",
+   "slug": "short_greenind",
+   "stage": "published",
+   "published_at": "2026-11-28T22:06:33Z",
+   "privacy": "public",
+   "url": "https://youtu.be/AY3sDJVgT2o"
+  },
+  {
+   "video_id": "cFKZr0FwiBQ",
+   "slug": "short_wabackup",
+   "stage": "published",
+   "published_at": "2026-11-28T22:02:43Z",
+   "privacy": "public",
+   "url": "https://youtu.be/cFKZr0FwiBQ"
+  },
+  {
+   "video_id": "_fUuQZ8ucFA",
+   "slug": "short_imei",
+   "stage": "published",
+   "published_at": "2026-11-28T21:59:04Z",
+   "privacy": "public",
+   "url": "https://youtu.be/_fUuQZ8ucFA"
+  },
+  {
+   "video_id": "seoadg5cLmo",
+   "slug": "short_adcenter",
+   "stage": "published",
+   "published_at": "2026-11-28T21:56:51Z",
+   "privacy": "public",
+   "url": "https://youtu.be/seoadg5cLmo"
+  },
+  {
+   "video_id": "NvjtQr-tXmQ",
+   "slug": "long_maps",
+   "stage": "published",
+   "published_at": "2026-11-28T21:49:10Z",
+   "privacy": "public",
+   "url": "https://youtu.be/NvjtQr-tXmQ"
+  },
+  {
+   "video_id": "xzF5GOdE3Hg",
+   "slug": "short_charge80",
+   "stage": "published",
+   "published_at": "2026-11-28T21:43:11Z",
+   "privacy": "public",
+   "url": "https://youtu.be/xzF5GOdE3Hg"
+  },
+  {
+   "video_id": "QyQ8bA_R5AM",
+   "slug": "short_charger",
+   "stage": "published",
+   "published_at": "2026-11-28T21:34:49Z",
+   "privacy": "public",
+   "url": "https://youtu.be/QyQ8bA_R5AM"
+  },
+  {
+   "video_id": "syL5NR1clRg",
+   "slug": "short_lockscreen",
+   "stage": "published",
+   "published_at": "2026-11-28T21:09:43Z",
+   "privacy": "public",
+   "url": "https://youtu.be/syL5NR1clRg"
+  },
+  {
+   "video_id": "UbyVzcR2tNA",
+   "slug": "short_ssd",
+   "stage": "published",
+   "published_at": "2026-11-28T21:02:12Z",
+   "privacy": "public",
+   "url": "https://youtu.be/UbyVzcR2tNA"
+  },
+  {
+   "video_id": "1i7akXDjPOI",
+   "slug": "short_heat",
+   "stage": "published",
+   "published_at": "2026-11-28T20:58:40Z",
+   "privacy": "public",
+   "url": "https://youtu.be/1i7akXDjPOI"
+  },
+  {
+   "video_id": "6cnEoev7UuQ",
+   "slug": "short_bluetooth",
+   "stage": "published",
+   "published_at": "2026-11-28T18:18:16Z",
+   "privacy": "public",
+   "url": "https://youtu.be/6cnEoev7UuQ"
+  },
+  {
+   "video_id": "6dFyzTjGEJg",
+   "slug": "short_password",
+   "stage": "published",
+   "published_at": "2026-11-28T16:20:09Z",
+   "privacy": "public",
+   "url": "https://youtu.be/6dFyzTjGEJg"
+  },
+  {
+   "video_id": "wRsSNpduqhw",
+   "slug": "video2_v4_new",
+   "stage": "published",
+   "published_at": "2026-11-28T15:50:29Z",
+   "privacy": "public",
+   "url": "https://youtu.be/wRsSNpduqhw"
+  },
+  {
+   "video_id": "y6yWuhou22M",
+   "slug": "short_qr",
+   "stage": "published",
+   "published_at": "2026-11-28T15:41:09Z",
+   "privacy": "public",
+   "url": "https://youtu.be/y6yWuhou22M"
+  },
+  {
+   "video_id": "J0Cm85Qf6T4",
+   "slug": "short_enter",
+   "stage": "published",
+   "published_at": "2026-11-28T15:40:44Z",
+   "privacy": "public",
+   "url": "https://youtu.be/J0Cm85Qf6T4"
+  },
+  {
+   "video_id": "wcFZ0UVJWyY",
+   "slug": "new_instinct_short_v2",
+   "stage": "published",
+   "published_at": "2026-11-28T14:05:38Z",
+   "privacy": "public",
+   "url": "https://youtu.be/wcFZ0UVJWyY"
+  },
+  {
+   "video_id": "UxRfAiAYttg",
+   "slug": "new_muse_instinct_short_v2",
+   "stage": "published",
+   "published_at": "2026-11-28T14:05:18Z",
+   "privacy": "public",
+   "url": "https://youtu.be/UxRfAiAYttg"
+  },
+  {
+   "video_id": "Zb-LreZPjys",
+   "slug": "new_muse_short_v2",
+   "stage": "published",
+   "published_at": "2026-11-28T14:04:51Z",
+   "privacy": "public",
+   "url": "https://youtu.be/Zb-LreZPjys"
+  },
+  {
+   "video_id": "u6uCIhQDuJA",
+   "slug": "short",
+   "stage": "published",
+   "published_at": "2026-11-27T15:05:15Z",
+   "privacy": "public",
+   "url": "https://youtu.be/u6uCIhQDuJA"
+  },
+  {
+   "video_id": "X044VBgawf8",
+   "slug": "short",
+   "stage": "published",
+   "published_at": "2026-11-27T15:03:50Z",
+   "privacy": "public",
+   "url": "https://youtu.be/X044VBgawf8"
+  },
+  {
+   "video_id": "LnQH9Eidt2M",
+   "slug": "short",
+   "stage": "published",
+   "published_at": "2026-11-27T15:03:21Z",
+   "privacy": "public",
+   "url": "https://youtu.be/LnQH9Eidt2M"
+  },
+  {
+   "video_id": "-L7R7lIbbrs",
+   "slug": "short",
+   "stage": "published",
+   "published_at": "2026-11-27T15:00:48Z",
+   "privacy": "public",
+   "url": "https://youtu.be/-L7R7lIbbrs"
+  },
+  {
+   "video_id": "BbMd12hZBXM",
+   "slug": "short3",
+   "stage": "published",
+   "published_at": "2026-11-27T12:03:58Z",
+   "privacy": "public",
+   "url": "https://youtu.be/BbMd12hZBXM"
+  },
+  {
+   "video_id": "KxOfZutGrgM",
+   "slug": "short2",
+   "stage": "published",
+   "published_at": "2026-11-27T12:02:35Z",
+   "privacy": "public",
+   "url": "https://youtu.be/KxOfZutGrgM"
+  },
+  {
+   "video_id": "U7dB4ng-WgQ",
+   "slug": "short1",
+   "stage": "published",
+   "published_at": "2026-11-27T12:01:21Z",
+   "privacy": "public",
+   "url": "https://youtu.be/U7dB4ng-WgQ"
+  },
+  {
+   "video_id": "vKJZqLcLfPE",
+   "slug": "video1",
+   "stage": "published",
+   "published_at": "2026-11-27T02:45:21Z",
+   "privacy": "public",
+   "url": "https://youtu.be/vKJZqLcLfPE"
+  }
+ ],
+ "synced_at": "2026-12-26T16:17:09.058Z"
+}
