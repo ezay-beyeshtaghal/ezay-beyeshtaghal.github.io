@@ -1,14 +1,14 @@
 {
  "schema": 2,
- "generated_at": "2026-12-31T01:16:22.273Z",
+ "generated_at": "2026-12-31T06:13:56.330Z",
  "data_as_of": "2026-12-31T01:16:22.273Z",
  "read_at": "2026-12-31T01:16:22.273Z",
  "source": "channel_read_public",
  "counts": {
   "published": {
-   "count": 329,
+   "count": null,
    "basis": "privacyStatus=public",
-   "surface": "يوتيوب: قايمة الرفع + تبويب الشورتس (innertube) · صفحة القناة · RSS"
+   "surface": null
   },
   "drafts": {
    "count": null,
@@ -21,49 +21,49 @@
    "video_id": "aIHzWw07mUE",
    "privacy": "public",
    "stage": "published",
-   "published_at": "2026-12-27T10:03:21+00:00"
+   "published_at": null
   },
   {
    "video_id": "OG81r2s1M7o",
    "privacy": "public",
    "stage": "published",
-   "published_at": "2026-12-26T14:27:24+00:00"
+   "published_at": null
   },
   {
    "video_id": "jSddAFv1rdw",
    "privacy": "public",
    "stage": "published",
-   "published_at": "2026-12-26T08:40:02+00:00"
+   "published_at": null
   },
   {
    "video_id": "LIE9XhvDf6E",
    "privacy": "public",
    "stage": "published",
-   "published_at": "2026-12-22T18:28:42+00:00"
+   "published_at": null
   },
   {
    "video_id": "Epi5rM19zoE",
    "privacy": "public",
    "stage": "published",
-   "published_at": "2026-12-22T16:52:46+00:00"
+   "published_at": null
   },
   {
    "video_id": "4-DGo80CqR0",
    "privacy": "public",
    "stage": "published",
-   "published_at": "2026-12-22T14:54:43+00:00"
+   "published_at": null
   },
   {
    "video_id": "RQhgpj-8eBc",
    "privacy": "public",
    "stage": "published",
-   "published_at": "2026-12-20T08:35:55+00:00"
+   "published_at": null
   },
   {
    "video_id": "RkATDaQZNps",
    "privacy": "public",
    "stage": "published",
-   "published_at": "2026-12-18T09:13:19+00:00"
+   "published_at": null
   },
   {
    "video_id": "EKhankT3mdA",
@@ -195,43 +195,43 @@
    "video_id": "9km2OTU0McU",
    "privacy": "public",
    "stage": "published",
-   "published_at": "2026-12-25T15:14:15+00:00"
+   "published_at": null
   },
   {
    "video_id": "ougK5e1Kn30",
    "privacy": "public",
    "stage": "published",
-   "published_at": "2026-12-23T14:00:40+00:00"
+   "published_at": null
   },
   {
    "video_id": "IdYIPAr0XWc",
    "privacy": "public",
    "stage": "published",
-   "published_at": "2026-12-21T15:08:15+00:00"
+   "published_at": null
   },
   {
    "video_id": "R7hwAOokSv0",
    "privacy": "public",
    "stage": "published",
-   "published_at": "2026-12-16T18:21:48+00:00"
+   "published_at": null
   },
   {
    "video_id": "ANbj1-ZQxWE",
    "privacy": "public",
    "stage": "published",
-   "published_at": "2026-12-16T17:51:47+00:00"
+   "published_at": null
   },
   {
    "video_id": "4LQ-0089JS4",
    "privacy": "public",
    "stage": "published",
-   "published_at": "2026-12-16T17:21:38+00:00"
+   "published_at": null
   },
   {
    "video_id": "a9_ALT_xbdY",
    "privacy": "public",
    "stage": "published",
-   "published_at": "2026-12-16T16:52:18+00:00"
+   "published_at": null
   },
   {
    "video_id": "X4YvNYSSnKE",
@@ -2014,23 +2014,12 @@
  },
  "sections": {
   "channel": {
-   "source": "يوتيوب: قايمة الرفع + تبويب الشورتس (innertube) · صفحة القناة · RSS",
-   "read_at": "2026-12-31T01:16:22.273Z",
-   "ok": true,
-   "reason": null,
-   "last_ok_read_at": null,
-   "data": {
-    "published": 329,
-    "long": 29,
-    "shorts": 300,
-    "page_count": 329,
-    "last_published": {
-     "id": "aIHzWw07mUE",
-     "title": "جوجل بلاي مش بينزل تطبيقات؟ السبب مش المتجر",
-     "published_at": "2026-12-27T10:03:21+00:00"
-    },
-    "rss_entries": 15
-   }
+   "source": null,
+   "read_at": null,
+   "ok": false,
+   "reason": "القراءة العامة مش متطابقة بين سطحين: RSS مش مقروء",
+   "last_ok_read_at": "2026-12-31T01:16:22.273Z",
+   "data": null
   },
   "drafts": {
    "source": null,
@@ -2065,18 +2054,12 @@
    "data": null
   },
   "publish_log": {
-   "source": "tracker/publish-log.csv + tracker/upload-log.csv في الريبو · القناة العامة للمقارنة",
-   "read_at": "2026-12-31T01:16:22.273Z",
-   "ok": true,
-   "reason": null,
-   "last_ok_read_at": null,
-   "data": {
-    "log_rows": 45,
-    "upload_log_rows": 26,
-    "catalog_rows": 45,
-    "channel_videos": 329,
-    "channel_not_in_log": 284
-   }
+   "source": null,
+   "read_at": null,
+   "ok": false,
+   "reason": "سجلات الريبو مش مقروءة أو قراءة القناة واقعة",
+   "last_ok_read_at": "2026-12-31T01:16:22.273Z",
+   "data": null
   }
  }
 }
