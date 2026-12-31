@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "generated_at": "2026-12-31T16:14:05.289Z",
- "data_as_of": "2026-12-31T16:14:05.289Z",
- "read_at": "2026-12-31T16:14:05.289Z",
+ "generated_at": "2026-12-31T16:40:09.395Z",
+ "data_as_of": "2026-12-31T16:40:09.395Z",
+ "read_at": "2026-12-31T16:40:09.395Z",
  "source": "channel_read_public",
  "counts": {
   "published": {
@@ -2018,7 +2018,7 @@
    "projects",
    "ledger"
   ],
-  "why": "مصدر الأقسام دي خاص: المسودات محتاجة قراءة القناة بحساب، ومراحل البايب لاين والمشاريع والليدجر ملفات داخلية مش في الريبو. الكاتب بيشتغل في GitHub Actions على أسطح عامة بس، ومفيش صلاحيات حساب في الريبو — فبياخد لقطة من الجهة اللي معاها القراءة (docs/status-snapshot.md) بدل أي سر.",
+  "why": "مصدر الأقسام دي خاص (قراءة القناة بحساب أو ملفات داخلية مش في الريبو). الكاتب بيشتغل في GitHub Actions على أسطح عامة بس، ومفيش صلاحيات حساب في الريبو — فبياخد لقطة من الجهة اللي معاها القراءة (docs/status-snapshot.md) بدل أي سر، والقسم اللي مالوش لقطة طازة بيفضل حد معروف.",
   "snapshot": {
    "path": "site/data/status_snapshot.json",
    "present": true,
@@ -2028,7 +2028,7 @@
  "sections": {
   "channel": {
    "source": "يوتيوب: قايمة الرفع + تبويب الشورتس (innertube) · صفحة القناة · RSS",
-   "read_at": "2026-12-31T16:14:05.289Z",
+   "read_at": "2026-12-31T16:40:09.395Z",
    "ok": true,
    "reason": null,
    "last_ok_read_at": null,
@@ -2090,7 +2090,7 @@
   },
   "publish_log": {
    "source": "tracker/publish-log.csv + tracker/upload-log.csv في الريبو · القناة العامة للمقارنة",
-   "read_at": "2026-12-31T16:14:05.289Z",
+   "read_at": "2026-12-31T16:40:09.395Z",
    "ok": true,
    "reason": null,
    "last_ok_read_at": null,
