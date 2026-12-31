@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "generated_at": "2026-12-31T15:57:42.526Z",
- "data_as_of": "2026-12-31T15:57:42.526Z",
- "read_at": "2026-12-31T15:57:42.526Z",
+ "generated_at": "2026-12-31T16:14:05.289Z",
+ "data_as_of": "2026-12-31T16:14:05.289Z",
+ "read_at": "2026-12-31T16:14:05.289Z",
  "source": "channel_read_public",
  "counts": {
   "published": {
@@ -2014,19 +2014,21 @@
  },
  "limitations": {
   "sections": [
-   "drafts",
    "pipeline",
    "projects",
    "ledger"
   ],
-  "last_read_at": "2026-12-28T14:46:23+02:00",
-  "reader": "كاتب قديم كان بيقرا القناة بحساب (videos.list)",
-  "why": "الكاتب الحالي بيشتغل في GitHub Actions على أسطح عامة بس، ومفيش صلاحيات حساب في الريبو."
+  "why": "مصدر الأقسام دي خاص: المسودات محتاجة قراءة القناة بحساب، ومراحل البايب لاين والمشاريع والليدجر ملفات داخلية مش في الريبو. الكاتب بيشتغل في GitHub Actions على أسطح عامة بس، ومفيش صلاحيات حساب في الريبو — فبياخد لقطة من الجهة اللي معاها القراءة (docs/status-snapshot.md) بدل أي سر.",
+  "snapshot": {
+   "path": "site/data/status_snapshot.json",
+   "present": true,
+   "generated_at": "2026-12-31T18:07:00+02:00"
+  }
  },
  "sections": {
   "channel": {
    "source": "يوتيوب: قايمة الرفع + تبويب الشورتس (innertube) · صفحة القناة · RSS",
-   "read_at": "2026-12-31T15:57:42.526Z",
+   "read_at": "2026-12-31T16:14:05.289Z",
    "ok": true,
    "reason": null,
    "last_ok_read_at": null,
@@ -2044,31 +2046,36 @@
    }
   },
   "drafts": {
-   "source": null,
-   "read_at": null,
-   "ok": false,
-   "reason": "المسودات (private) مش على السطح العام — محتاجة قراءة القناة بحساب.",
+   "source": "YouTube Studio · محتوى → فلتر Visibility: Private (القناة UC6dryo_7fA6BD9lr6vFTBVg)",
+   "read_at": "2026-12-31T18:06:00+02:00",
+   "ok": true,
+   "reason": null,
    "last_ok_read_at": null,
-   "data": null,
-   "public": false
+   "data": {
+    "count": 9
+   }
   },
   "pipeline": {
    "source": null,
    "read_at": null,
    "ok": false,
-   "reason": "مراحل السكريبت/الفيلم/الحزمة مش في ملفات الريبو ولا على سطح عام.",
+   "reason": "مراحل السكريبت/الفيلم/الحزمة مش في ملفات الريبو ولا على سطح عام، ومفيش لقطة طازة.",
    "last_ok_read_at": null,
    "data": null,
-   "public": false
+   "public": false,
+   "last_snapshot_at": null,
+   "stale_minutes": null
   },
   "projects": {
    "source": null,
    "read_at": null,
    "ok": false,
-   "reason": "العوائق والمشاريع مصدرها ملف المشاريع الداخلي، مش في الريبو.",
+   "reason": "العوائق والمشاريع مصدرها ملف المشاريع الداخلي، مش في الريبو، ومفيش لقطة طازة.",
    "last_ok_read_at": null,
    "data": null,
-   "public": false
+   "public": false,
+   "last_snapshot_at": null,
+   "stale_minutes": null
   },
   "ledger": {
    "source": null,
@@ -2077,11 +2084,13 @@
    "reason": "ملف أحداث الليدجر مش في الريبو، فمفيش لقطة جديدة.",
    "last_ok_read_at": null,
    "data": null,
-   "public": false
+   "public": false,
+   "last_snapshot_at": null,
+   "stale_minutes": null
   },
   "publish_log": {
    "source": "tracker/publish-log.csv + tracker/upload-log.csv في الريبو · القناة العامة للمقارنة",
-   "read_at": "2026-12-31T15:57:42.526Z",
+   "read_at": "2026-12-31T16:14:05.289Z",
    "ok": true,
    "reason": null,
    "last_ok_read_at": null,
