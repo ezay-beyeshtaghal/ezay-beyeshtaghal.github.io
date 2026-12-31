@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "generated_at": "2026-12-31T14:30:25.887Z",
- "data_as_of": "2026-12-31T14:30:25.887Z",
- "read_at": "2026-12-31T14:30:25.887Z",
+ "generated_at": "2026-12-31T15:57:42.526Z",
+ "data_as_of": "2026-12-31T15:57:42.526Z",
+ "read_at": "2026-12-31T15:57:42.526Z",
  "source": "channel_read_public",
  "counts": {
   "published": {
@@ -2012,10 +2012,21 @@
   "published": [],
   "scheduled": []
  },
+ "limitations": {
+  "sections": [
+   "drafts",
+   "pipeline",
+   "projects",
+   "ledger"
+  ],
+  "last_read_at": "2026-12-28T14:46:23+02:00",
+  "reader": "كاتب قديم كان بيقرا القناة بحساب (videos.list)",
+  "why": "الكاتب الحالي بيشتغل في GitHub Actions على أسطح عامة بس، ومفيش صلاحيات حساب في الريبو."
+ },
  "sections": {
   "channel": {
    "source": "يوتيوب: قايمة الرفع + تبويب الشورتس (innertube) · صفحة القناة · RSS",
-   "read_at": "2026-12-31T14:30:25.887Z",
+   "read_at": "2026-12-31T15:57:42.526Z",
    "ok": true,
    "reason": null,
    "last_ok_read_at": null,
@@ -2037,36 +2048,40 @@
    "read_at": null,
    "ok": false,
    "reason": "المسودات (private) مش على السطح العام — محتاجة قراءة القناة بحساب.",
-   "last_ok_read_at": "2026-12-28T14:46:23+02:00",
-   "data": null
+   "last_ok_read_at": null,
+   "data": null,
+   "public": false
   },
   "pipeline": {
    "source": null,
    "read_at": null,
    "ok": false,
    "reason": "مراحل السكريبت/الفيلم/الحزمة مش في ملفات الريبو ولا على سطح عام.",
-   "last_ok_read_at": "2026-12-28T14:46:23+02:00",
-   "data": null
+   "last_ok_read_at": null,
+   "data": null,
+   "public": false
   },
   "projects": {
    "source": null,
    "read_at": null,
    "ok": false,
    "reason": "العوائق والمشاريع مصدرها ملف المشاريع الداخلي، مش في الريبو.",
-   "last_ok_read_at": "2026-12-28T14:46:23+02:00",
-   "data": null
+   "last_ok_read_at": null,
+   "data": null,
+   "public": false
   },
   "ledger": {
    "source": null,
    "read_at": null,
    "ok": false,
    "reason": "ملف أحداث الليدجر مش في الريبو، فمفيش لقطة جديدة.",
-   "last_ok_read_at": "2026-12-28T14:46:23+02:00",
-   "data": null
+   "last_ok_read_at": null,
+   "data": null,
+   "public": false
   },
   "publish_log": {
    "source": "tracker/publish-log.csv + tracker/upload-log.csv في الريبو · القناة العامة للمقارنة",
-   "read_at": "2026-12-31T14:30:25.887Z",
+   "read_at": "2026-12-31T15:57:42.526Z",
    "ok": true,
    "reason": null,
    "last_ok_read_at": null,
