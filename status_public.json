@@ -1,0 +1,2106 @@
+{
+ "schema": 2,
+ "generated_at": "2026-12-31T16:40:09.395Z",
+ "data_as_of": "2026-12-31T16:40:09.395Z",
+ "read_at": "2026-12-31T16:40:09.395Z",
+ "source": "channel_read_public",
+ "counts": {
+  "published": {
+   "count": 329,
+   "basis": "privacyStatus=public",
+   "surface": "يوتيوب: قايمة الرفع + تبويب الشورتس (innertube) · صفحة القناة · RSS"
+  },
+  "drafts": {
+   "count": null,
+   "basis": "privacyStatus=private",
+   "surface": "محتاجة قراءة بحساب — مش على السطح العام"
+  }
+ },
+ "films": [
+  {
+   "video_id": "aIHzWw07mUE",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": "2026-12-27T10:03:21+00:00"
+  },
+  {
+   "video_id": "OG81r2s1M7o",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": "2026-12-26T14:27:24+00:00"
+  },
+  {
+   "video_id": "jSddAFv1rdw",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": "2026-12-26T08:40:02+00:00"
+  },
+  {
+   "video_id": "LIE9XhvDf6E",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": "2026-12-22T18:28:42+00:00"
+  },
+  {
+   "video_id": "Epi5rM19zoE",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": "2026-12-22T16:52:46+00:00"
+  },
+  {
+   "video_id": "4-DGo80CqR0",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": "2026-12-22T14:54:43+00:00"
+  },
+  {
+   "video_id": "RQhgpj-8eBc",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": "2026-12-20T08:35:55+00:00"
+  },
+  {
+   "video_id": "RkATDaQZNps",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": "2026-12-18T09:13:19+00:00"
+  },
+  {
+   "video_id": "EKhankT3mdA",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "5Wj5bIHKO7g",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "VnMSCBur83c",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "G2GoIJ6dLn4",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "7Cbd13qx62A",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "Q5UP3HXJzfc",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "Yz92aiuC-G0",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "G6ii1iADMBU",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "eM54spCV1hA",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "d0O1PrDD520",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "oc1qszEJBQo",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "fLWgjyFefso",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "ws4YEt5Qnqo",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "1rXKnmL04FM",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "PwC46BWOE3M",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "M5Sbv6-L2AA",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "JJ3Ejn6PHVA",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "NvjtQr-tXmQ",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "wRsSNpduqhw",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "u6uCIhQDuJA",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "vKJZqLcLfPE",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "9km2OTU0McU",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": "2026-12-25T15:14:15+00:00"
+  },
+  {
+   "video_id": "ougK5e1Kn30",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": "2026-12-23T14:00:40+00:00"
+  },
+  {
+   "video_id": "IdYIPAr0XWc",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": "2026-12-21T15:08:15+00:00"
+  },
+  {
+   "video_id": "R7hwAOokSv0",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": "2026-12-16T18:21:48+00:00"
+  },
+  {
+   "video_id": "ANbj1-ZQxWE",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": "2026-12-16T17:51:47+00:00"
+  },
+  {
+   "video_id": "4LQ-0089JS4",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": "2026-12-16T17:21:38+00:00"
+  },
+  {
+   "video_id": "a9_ALT_xbdY",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": "2026-12-16T16:52:18+00:00"
+  },
+  {
+   "video_id": "X4YvNYSSnKE",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "VVTnBhstNoo",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "0FxxdADq1K4",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "rW2vBxzzBF4",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "6qabZaLhMOg",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "fb3G8Hag1bk",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "D1fi5Iqc78U",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "YbA0BGFYs0s",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "hlKkPp2C6PM",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "bjHWL6KTZRE",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "Ut9vtYjooxU",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "plr6Qe6bubQ",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "FYr2NNl6M40",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "iBxzfpafxNs",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "0xHdtP0_OAI",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "n5dHxn2X7oo",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "LwX5q8D9tgM",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "3I43g_wzTls",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "JUAG42PWUWw",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "xowSYbqSCfs",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "5hHRSkw6vsE",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "lh7fSs5dlpQ",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "VnBzBWKhCx8",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "biYqtHigNLg",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "YLkVXz1ZjsM",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "7anov82vBK4",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "wEknbHXx5QI",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "m3g2oVL70dI",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "4YP8A3AaxyQ",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "D1oHcEpI1JQ",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "qiZnK4EYuNU",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "M6VQmM4oUi4",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "3qgzUEMAjCM",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "FMYAJNmcbDw",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "S6xpnLZlfU4",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "kSaVs60hYp4",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "Q9UIP5iYdoY",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "NCtFaEDz-G0",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "8QBZ-u0TGPg",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "O9uiV-ltwCs",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "anWU1-IxP8A",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "3iuF9Ib-M5E",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "3uGEwy3nCK8",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "MFXRXhAdrwc",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "hCmDztHTYDU",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "A08l-cSquAE",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "p456j_JI4uI",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "UccMgacLn18",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "9RGwDOI2WbE",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "qEm2xuHKYkA",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "LnT3HZSoysw",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "kMf9DO8qOpE",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "y77Tlbkw68w",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "RwbHoyoRGbc",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "9TPQTWJ0yCo",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "pSJkoQFd4PY",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "J4pAwRrQcLU",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "TNFsqvTJ2RU",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "8ZyIjG5VMmM",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "Sz-B9ybWx1g",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "MCVY0LRcjfY",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "_I7A28jOFQM",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "AvbBfHR1NTE",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "IiLDNiD-UE8",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "gpQCN--tFIM",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "38cGC9vB428",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "cNNxfA5yy3c",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "2WxU2d3mh_w",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "9OyxcO7FnF0",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "ULkYAXJ3RAw",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "qSrXIm76kbk",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "-1KAxhbhQN0",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "hKpT0cxOncA",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "EGkk9yYwnrg",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "EdMfvqqXygI",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "72BFpiw1h-c",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "AlIVIk_gW20",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "uUe3tTB9Mk8",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "GICZ0LutaS4",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "BO6hK4ummKs",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "km-Ua2XFocU",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "E2-OYuESKl4",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "p0xNsrYj1No",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "9nLyc1xto3g",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "iDluCPDRX3c",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "_o4Q_I4OBu4",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "FxAhgBajusI",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "VNbuW8m232Q",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "jHJ20H5wRtw",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "6Cj-5Ge1TyI",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "NeXoTBxvxJk",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "lqJeo-ajbPg",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "Ya50s-Yj664",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "DKcvDvYxeQY",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "6QzyYhAN6Dk",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "hEZjWpK1Sq4",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "daV8CKUb__g",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "Ubfiu1-66hc",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "4SLjfSoFm28",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "MNBGl3SwkfM",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "idDGicoLTIQ",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "VlVqmT5XMU8",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "U5ba7vGAcm4",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "Ql2ZuFtsSes",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "FagqYBwelp0",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "X2ZlHyK4giQ",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "oGlU3y4kjAo",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "2GMpuDdPYI4",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "52G0S1xW2gs",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "DmphZun1jO4",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "vmzJo69m-PA",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "vbd0lPEyOUU",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "MqCXPQjg9u0",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "q-rdUQFfx0Y",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "jCmuleBNoAg",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "pn1wzFg1HN0",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "IoV3Hy2HJo8",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "Ij7uRuOUim4",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "U6zuxBVtXnM",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "0fndnSc2Do8",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "cXgk-hwIAJM",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "z-VDUPWb-CU",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "25-9c-QVfZk",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "kH9FiYDUgEc",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "tsOgTwGRewk",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "cuKIU_9pIfA",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "tPx7Fj_UPYc",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "m_e3v80BdPQ",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "RKB_WfDXkW4",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "Yiymvc_Xplw",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "IdqROIvYfcI",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "KWO8117s8AQ",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "jHGSAjvmdec",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "l8Duf88_8eE",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "27KILSAnOc0",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "1IrZwQt-zMg",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "jJm_4bqfbKQ",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "YBsdQIEKgeg",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "jLLmOuZNLLc",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "R8Od4k97fvg",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "XZPhjA3S-0o",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "M1sKrbEk_7E",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "PwCZLy0k1NY",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "aj0fvJpM6mw",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "_H8CM-5AZLw",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "PTa3rKD-aFs",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "ZSKKJ6WTWZM",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "fyBKg7YYrX8",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "a7e-8n8Q1ws",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "Ko65DRo3bZ8",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "fvOXNfqQi4Q",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "FgJ5Jhb3-ms",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "F3ai9sHkKE8",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "kMaNkqtNfUo",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "6CHdiOkJQyY",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "y-0It2VXgG4",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "tXYr6bLT2jI",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "jNkVcuuitAQ",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "85H1fX8629c",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "ocA-1otO-4I",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "U2jXvQPm46s",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "8EO2gfizsw8",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "D6GRFCPtDog",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "uYEztuMHWSI",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "ROcvRo9jA9o",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "6wa1nY-dxs4",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "389BUNVG0rA",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "mvRLrnQ6JMA",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "hNRbISpOLts",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "I2KYUyHf--8",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "yr5DarDSMlg",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "UI8kaI05KB0",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "CQt5K1991Bs",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "ygHWT0eTV9Q",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "K76Gylf-reY",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "8f9s2JeG3S0",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "dJ2Y8Pd-WDw",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "76RdvpHL4QI",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "6qDKD8XYeE8",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "Mx4RooeaNSo",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "WugvSDp6NQs",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "qP5WFu-V3-k",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "6m9twBz1_0U",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "tD_eDis9hKg",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "MBc2pmU91gw",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "p_JrvAUZO2w",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "N0RPy_-15Q4",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "RbZSeYITMcU",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "tAmnMfL7wuc",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "jI21e2DGvUM",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "EZazkGSFVMA",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "pkpPV96nCEE",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "TkOaX6BArkw",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "ayIjPiOtWj4",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "RUXkIGyilbA",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "-Sg2y1BOenE",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "gNKvxDI5ifM",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "7uGLO70hd-k",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "SG5PU3bR86Q",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "XZsUtaSJvgQ",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "Kb9PKhCNKP0",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "4g_9uFUqX3w",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "6XTEooGua1M",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "aekBkipHqmM",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "SuPSUjFKFqU",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "nJA2l4dbAHQ",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "BYt6lD7k_xM",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "Mz7iELnsWQ8",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "i_pOSzAlnsU",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "OsFG5Ea0KiU",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "fg8xvoIb46Y",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "TtREyHWr3EI",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "jfOwv-ZVJqo",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "SrMmJurHa6w",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "D5ngAoLx8ac",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "H_xWUtYEMCI",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "B8TC--nOqGQ",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "5pI-KQDFIWM",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "i8HVAHUtOZo",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "Vh5NMOmJ2dc",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "pJu9u83QiyE",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "mVCkBtWscKs",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "iqBeqBAUW8Q",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "5OKO7NssRq0",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "beNQUF981XE",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "rLhZnXAiJaQ",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "JppKrpudb8w",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "q4Nyp3GdgPQ",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "q99NqQBfaq0",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "yK1VfU3VQ7g",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "QugPsedyZEg",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "IUn3JtJJVXo",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "r7t-2k3DivQ",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "FyzN-xsS_vI",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "awxedA7I8BE",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "b-70sTQpJjs",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "QTQblKbhR14",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "2m60BQ31brw",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "3d9zEfxPo38",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "UwnQppjsvyY",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "W4UvaKzNMGc",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "KX5bbzCYbnQ",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "_piKyagTcvM",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "6ze7Nmt_2GY",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "1ARlvSz2tT8",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "t0BrCdsIAGY",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "yN0XP59a068",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "fWQBbyhbU4s",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "Z2jTxcEimZU",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "bM8IAp5XJ_U",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "FNOvYYP4lsU",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "42iDmVFRTBQ",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "jPLgEdvUJBA",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "-6_jP1UhUeE",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "ifDcGZb7rds",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "XSHQiYjxe_U",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "jgsIpKaUoB8",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "axr8jhBILys",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "dhlVPPS7nUM",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "GWqMxQeHhUE",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "TT2vpnD9v_Y",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "ihF424CsM7M",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "XgLsieWfY-M",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "c_dnSiIW5uQ",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "jOGxCU6it3c",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "sqqYWxlmFIA",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "McjW2kRJTJM",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "Cy3yrsINhGI",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "OT8-m19AnWc",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "_9pp0r0yiWI",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "6gL39-PHci8",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "AY3sDJVgT2o",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "cFKZr0FwiBQ",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "_fUuQZ8ucFA",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "seoadg5cLmo",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "xzF5GOdE3Hg",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "QyQ8bA_R5AM",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "syL5NR1clRg",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "UbyVzcR2tNA",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "1i7akXDjPOI",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "6cnEoev7UuQ",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "6dFyzTjGEJg",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "y6yWuhou22M",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "J0Cm85Qf6T4",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "wcFZ0UVJWyY",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "UxRfAiAYttg",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "Zb-LreZPjys",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "X044VBgawf8",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "LnQH9Eidt2M",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "-L7R7lIbbrs",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "BbMd12hZBXM",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "KxOfZutGrgM",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  },
+  {
+   "video_id": "U7dB4ng-WgQ",
+   "privacy": "public",
+   "stage": "published",
+   "published_at": null
+  }
+ ],
+ "blockers": [],
+ "closed": [],
+ "pipeline": [
+  {
+   "stage": "سكريبت",
+   "count": null
+  },
+  {
+   "stage": "فيلم",
+   "count": null
+  },
+  {
+   "stage": "حزمة",
+   "count": null
+  }
+ ],
+ "today": {
+  "published": [],
+  "scheduled": []
+ },
+ "limitations": {
+  "sections": [
+   "pipeline",
+   "projects",
+   "ledger"
+  ],
+  "why": "مصدر الأقسام دي خاص (قراءة القناة بحساب أو ملفات داخلية مش في الريبو). الكاتب بيشتغل في GitHub Actions على أسطح عامة بس، ومفيش صلاحيات حساب في الريبو — فبياخد لقطة من الجهة اللي معاها القراءة (docs/status-snapshot.md) بدل أي سر، والقسم اللي مالوش لقطة طازة بيفضل حد معروف.",
+  "snapshot": {
+   "path": "site/data/status_snapshot.json",
+   "present": true,
+   "generated_at": "2026-12-31T18:07:00+02:00"
+  }
+ },
+ "sections": {
+  "channel": {
+   "source": "يوتيوب: قايمة الرفع + تبويب الشورتس (innertube) · صفحة القناة · RSS",
+   "read_at": "2026-12-31T16:40:09.395Z",
+   "ok": true,
+   "reason": null,
+   "last_ok_read_at": null,
+   "data": {
+    "published": 329,
+    "long": 29,
+    "shorts": 300,
+    "page_count": 329,
+    "last_published": {
+     "id": "aIHzWw07mUE",
+     "title": "جوجل بلاي مش بينزل تطبيقات؟ السبب مش المتجر",
+     "published_at": "2026-12-27T10:03:21+00:00"
+    },
+    "rss_entries": 15
+   }
+  },
+  "drafts": {
+   "source": "YouTube Studio · محتوى → فلتر Visibility: Private (القناة UC6dryo_7fA6BD9lr6vFTBVg)",
+   "read_at": "2026-12-31T18:06:00+02:00",
+   "ok": true,
+   "reason": null,
+   "last_ok_read_at": null,
+   "data": {
+    "count": 9
+   }
+  },
+  "pipeline": {
+   "source": null,
+   "read_at": null,
+   "ok": false,
+   "reason": "مراحل السكريبت/الفيلم/الحزمة مش في ملفات الريبو ولا على سطح عام، ومفيش لقطة طازة.",
+   "last_ok_read_at": null,
+   "data": null,
+   "public": false,
+   "last_snapshot_at": null,
+   "stale_minutes": null
+  },
+  "projects": {
+   "source": null,
+   "read_at": null,
+   "ok": false,
+   "reason": "العوائق والمشاريع مصدرها ملف المشاريع الداخلي، مش في الريبو، ومفيش لقطة طازة.",
+   "last_ok_read_at": null,
+   "data": null,
+   "public": false,
+   "last_snapshot_at": null,
+   "stale_minutes": null
+  },
+  "ledger": {
+   "source": null,
+   "read_at": null,
+   "ok": false,
+   "reason": "ملف أحداث الليدجر مش في الريبو، فمفيش لقطة جديدة.",
+   "last_ok_read_at": null,
+   "data": null,
+   "public": false,
+   "last_snapshot_at": null,
+   "stale_minutes": null
+  },
+  "publish_log": {
+   "source": "tracker/publish-log.csv + tracker/upload-log.csv في الريبو · القناة العامة للمقارنة",
+   "read_at": "2026-12-31T16:40:09.395Z",
+   "ok": true,
+   "reason": null,
+   "last_ok_read_at": null,
+   "data": {
+    "log_rows": 45,
+    "upload_log_rows": 26,
+    "catalog_rows": 45,
+    "channel_videos": 329,
+    "channel_not_in_log": 284
+   }
+  }
+ }
+}
