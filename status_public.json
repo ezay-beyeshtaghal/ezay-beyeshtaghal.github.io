@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "generated_at": "2026-12-31T16:40:09.395Z",
- "data_as_of": "2026-12-31T16:40:09.395Z",
- "read_at": "2026-12-31T16:40:09.395Z",
+ "generated_at": "2026-12-31T16:43:48.538Z",
+ "data_as_of": "2026-12-31T16:43:48.538Z",
+ "read_at": "2026-12-31T16:43:48.538Z",
  "source": "channel_read_public",
  "counts": {
   "published": {
@@ -11,9 +11,9 @@
    "surface": "يوتيوب: قايمة الرفع + تبويب الشورتس (innertube) · صفحة القناة · RSS"
   },
   "drafts": {
-   "count": null,
+   "count": 9,
    "basis": "privacyStatus=private",
-   "surface": "محتاجة قراءة بحساب — مش على السطح العام"
+   "surface": "YouTube Studio · محتوى → فلتر Visibility: Private (القناة UC6dryo_7fA6BD9lr6vFTBVg)"
   }
  },
  "films": [
@@ -2028,7 +2028,7 @@
  "sections": {
   "channel": {
    "source": "يوتيوب: قايمة الرفع + تبويب الشورتس (innertube) · صفحة القناة · RSS",
-   "read_at": "2026-12-31T16:40:09.395Z",
+   "read_at": "2026-12-31T16:43:48.538Z",
    "ok": true,
    "reason": null,
    "last_ok_read_at": null,
@@ -2090,7 +2090,7 @@
   },
   "publish_log": {
    "source": "tracker/publish-log.csv + tracker/upload-log.csv في الريبو · القناة العامة للمقارنة",
-   "read_at": "2026-12-31T16:40:09.395Z",
+   "read_at": "2026-12-31T16:43:48.538Z",
    "ok": true,
    "reason": null,
    "last_ok_read_at": null,
