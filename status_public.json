@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "generated_at": "2027-01-01T11:06:23.368Z",
- "data_as_of": "2027-01-01T11:06:23.368Z",
- "read_at": "2027-01-01T11:06:23.368Z",
+ "generated_at": "2027-01-01T16:02:21.902Z",
+ "data_as_of": "2027-01-01T16:02:21.902Z",
+ "read_at": "2027-01-01T16:02:21.902Z",
  "source": "channel_read_public",
  "counts": {
   "published": {
@@ -1995,41 +1995,20 @@
  "privacy_counts": {
   "private": 22
  },
- "blockers": [
-  {
-   "state": "واقف",
-   "what": "مسار واحد من السكريبت للنشر بدل خمس ماكينات",
-   "why": "كل مرحلة بتشتغل في مكان لوحدها والحزم مش بتتنقل بينها، فالفحص بيقيس الورق مش الفيلم.",
-   "needs": "مسار نقل حزم واحد",
-   "since": "2026-12-11T09:19:26+02:00",
-   "last_checked": "2027-01-01T12:25:00+02:00"
-  },
-  {
-   "state": "مستني قرار",
-   "what": "قرار المؤثرات الصوتية: النوع والكثافة على القناة",
-   "since": "2026-12-29T00:00:00+02:00",
-   "last_checked": "2027-01-01T12:25:00+02:00"
-  },
-  {
-   "state": "مستني قرار",
-   "what": "الفيلم الأول بالخطة الجديدة: موضوع صاعد + عنوان بمنتج + هوكين",
-   "since": "2026-12-31T00:00:00+02:00",
-   "last_checked": "2027-01-01T12:25:00+02:00"
-  }
- ],
+ "blockers": [],
  "closed": [],
  "pipeline": [
   {
-   "stage": "script",
-   "count": 1
+   "stage": "سكريبت",
+   "count": null
   },
   {
-   "stage": "render",
-   "count": 0
+   "stage": "فيلم",
+   "count": null
   },
   {
-   "stage": "published",
-   "count": 0
+   "stage": "حزمة",
+   "count": null
   }
  ],
  "today": {
@@ -2037,7 +2016,11 @@
   "scheduled": []
  },
  "limitations": {
-  "sections": [],
+  "sections": [
+   "pipeline",
+   "projects",
+   "ledger"
+  ],
   "why": "مصدر الأقسام دي خاص (قراءة القناة بحساب أو ملفات داخلية مش في الريبو). الكاتب بيشتغل في GitHub Actions على أسطح عامة بس، ومفيش صلاحيات حساب في الريبو — فبياخد لقطة من الجهة اللي معاها القراءة بدل أي سر، والقسم اللي مالوش لقطة طازة بيفضل حد معروف.",
   "snapshot": {
    "path": "site/data/status_snapshot.json",
@@ -2048,7 +2031,7 @@
  "sections": {
   "channel": {
    "source": "يوتيوب: قايمة الرفع + تبويب الشورتس (innertube) · صفحة القناة · RSS",
-   "read_at": "2027-01-01T11:06:23.368Z",
+   "read_at": "2027-01-01T16:02:21.902Z",
    "ok": true,
    "reason": null,
    "last_ok_read_at": null,
@@ -2076,77 +2059,41 @@
    }
   },
   "pipeline": {
-   "source": "مرحلة كل فيلم من آخر تحديث مكتوب على الفيلم نفسه",
-   "read_at": "2027-01-01T12:25:00+02:00",
-   "ok": true,
-   "reason": null,
+   "source": null,
+   "read_at": null,
+   "ok": false,
+   "reason": "مراحل السكريبت/الفيلم/الحزمة مش في ملفات الريبو ولا على سطح عام، ومفيش لقطة طازة.",
    "last_ok_read_at": null,
-   "data": {
-    "stages": [
-     {
-      "stage": "script",
-      "count": 1
-     },
-     {
-      "stage": "render",
-      "count": 0
-     },
-     {
-      "stage": "published",
-      "count": 0
-     }
-    ]
-   }
+   "data": null,
+   "public": false,
+   "last_snapshot_at": "2027-01-01T12:25:00+02:00",
+   "stale_minutes": null
   },
   "projects": {
-   "source": "سجل مشاريع القناة: اللي واقف واللي مستني قرار",
-   "read_at": "2027-01-01T12:25:00+02:00",
-   "ok": true,
-   "reason": null,
+   "source": null,
+   "read_at": null,
+   "ok": false,
+   "reason": "العوائق والمشاريع مصدرها ملف المشاريع الداخلي، مش في الريبو، ومفيش لقطة طازة.",
    "last_ok_read_at": null,
-   "data": {
-    "open_total": 3,
-    "blocked_total": 1,
-    "open": [
-     {
-      "state": "واقف",
-      "what": "مسار واحد من السكريبت للنشر بدل خمس ماكينات",
-      "why": "كل مرحلة بتشتغل في مكان لوحدها والحزم مش بتتنقل بينها، فالفحص بيقيس الورق مش الفيلم.",
-      "needs": "مسار نقل حزم واحد",
-      "since": "2026-12-11T09:19:26+02:00",
-      "last_checked": "2027-01-01T12:25:00+02:00"
-     },
-     {
-      "state": "مستني قرار",
-      "what": "قرار المؤثرات الصوتية: النوع والكثافة على القناة",
-      "since": "2026-12-29T00:00:00+02:00",
-      "last_checked": "2027-01-01T12:25:00+02:00"
-     },
-     {
-      "state": "مستني قرار",
-      "what": "الفيلم الأول بالخطة الجديدة: موضوع صاعد + عنوان بمنتج + هوكين",
-      "since": "2026-12-31T00:00:00+02:00",
-      "last_checked": "2027-01-01T12:25:00+02:00"
-     }
-    ],
-    "closed": []
-   }
+   "data": null,
+   "public": false,
+   "last_snapshot_at": "2027-01-01T12:25:00+02:00",
+   "stale_minutes": null
   },
   "ledger": {
-   "source": "نشاط القناة: الرفع والنشر والتعديل على القناة نفسها",
-   "read_at": "2027-01-01T12:41:00+02:00",
-   "ok": true,
-   "reason": null,
+   "source": null,
+   "read_at": null,
+   "ok": false,
+   "reason": "ملف أحداث الليدجر مش في الريبو، فمفيش لقطة جديدة.",
    "last_ok_read_at": null,
-   "data": {
-    "rows": 0,
-    "last_event_at": "2026-12-27T12:03:21+02:00",
-    "breakdown": "مفيش نشاط على القناة في آخر ٢٤ ساعة. آخر حاجة حصلت: فيلم نُشر ٢٧ ديسمبر ٢٠٢٦ · ١٢:٠٣."
-   }
+   "data": null,
+   "public": false,
+   "last_snapshot_at": "2027-01-01T12:41:00+02:00",
+   "stale_minutes": null
   },
   "publish_log": {
    "source": "سجلات الريبو: سجل النشر + سجل الرفع · القناة العامة للمقارنة",
-   "read_at": "2027-01-01T11:06:23.368Z",
+   "read_at": "2027-01-01T16:02:21.902Z",
    "ok": true,
    "reason": null,
    "last_ok_read_at": null,
