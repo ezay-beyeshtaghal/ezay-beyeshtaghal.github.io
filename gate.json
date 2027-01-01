@@ -1,0 +1,11 @@
+{
+ "signature": "fe845b7db2a3f5f6c924134dd7fe27983038ed1e5eabc1e128a68d272b66d3c7",
+ "short": "FE84-5B7D-B2A3-F5F6",
+ "inputs": 82,
+ "pulls": {
+  "channel": "2027-01-01",
+  "views": "2027-01-01",
+  "count": 329
+ },
+ "at": "2027-01-01T10:37:57.415Z"
+}
