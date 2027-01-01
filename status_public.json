@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "generated_at": "2027-01-01T10:18:52.596Z",
- "data_as_of": "2027-01-01T10:18:52.596Z",
- "read_at": "2027-01-01T10:18:52.596Z",
+ "generated_at": "2027-01-01T10:25:29.708Z",
+ "data_as_of": "2027-01-01T10:25:29.708Z",
+ "read_at": "2027-01-01T10:25:29.708Z",
  "source": "channel_read_public",
  "counts": {
   "published": {
@@ -1995,20 +1995,58 @@
  "privacy_counts": {
   "private": 9
  },
- "blockers": [],
+ "blockers": [
+  {
+   "id": "HZH6K0QK",
+   "state": "واقف",
+   "what": "مسار واحد من السكريبت للنشر بدل خمس ماكينات",
+   "why": "كل وكيل في بيئة لوحده والحزم مش بتتنقل: /tmp/s مش موجود و pkgv2.sh محتاج ملفات مش عنده. النتيجة: srcmatch اشتغلت على حزمة واحدة في ٣ أيام.",
+   "needs": "مسار نقل حزم واحد",
+   "since": "2026-12-11T09:19:26+02:00",
+   "last_checked": "2027-01-01T12:25:00+02:00"
+  },
+  {
+   "id": "8PNFKFD1",
+   "state": "مستني مصطفى",
+   "what": "Job search for Mustafa: Flutter, Data Engineer, Junior SWE/internship",
+   "since": "2026-12-01T00:00:00+02:00",
+   "last_checked": "2027-01-01T12:25:00+02:00"
+  },
+  {
+   "id": "9S52NMYR",
+   "state": "مستني مصطفى",
+   "what": "جهاز ماك لمصطفى لشغل الفلاتر — بحث وترشيح",
+   "since": "2026-12-28T00:00:00+02:00",
+   "last_checked": "2027-01-01T12:25:00+02:00"
+  },
+  {
+   "id": "9VR8W1BJ",
+   "state": "مستني مصطفى",
+   "what": "قرار الـSFX: النوع والكثافة على القناة",
+   "since": "2026-12-29T00:00:00+02:00",
+   "last_checked": "2027-01-01T12:25:00+02:00"
+  },
+  {
+   "id": "B17PZ35N",
+   "state": "مستني مصطفى",
+   "what": "الفيلم الأول بالخطة الجديدة: موضوع صاعد + عنوان بمنتج + هوكّين",
+   "since": "2026-12-31T00:00:00+02:00",
+   "last_checked": "2027-01-01T12:25:00+02:00"
+  }
+ ],
  "closed": [],
  "pipeline": [
   {
-   "stage": "سكريبت",
-   "count": null
+   "stage": "script",
+   "count": 1
   },
   {
-   "stage": "فيلم",
-   "count": null
+   "stage": "render",
+   "count": 0
   },
   {
-   "stage": "حزمة",
-   "count": null
+   "stage": "published",
+   "count": 0
   }
  ],
  "today": {
@@ -2017,21 +2055,19 @@
  },
  "limitations": {
   "sections": [
-   "pipeline",
-   "projects",
    "ledger"
   ],
-  "why": "مصدر الأقسام دي خاص (قراءة القناة بحساب أو ملفات داخلية مش في الريبو). الكاتب بيشتغل في GitHub Actions على أسطح عامة بس، ومفيش صلاحيات حساب في الريبو — فبياخد لقطة من الجهة اللي معاها القراءة (docs/status-snapshot.md) بدل أي سر، والقسم اللي مالوش لقطة طازة بيفضل حد معروف.",
+  "why": "مصدر الأقسام دي خاص (قراءة القناة بحساب أو ملفات داخلية مش في الريبو). الكاتب بيشتغل في GitHub Actions على أسطح عامة بس، ومفيش صلاحيات حساب في الريبو — فبياخد لقطة من الجهة اللي معاها القراءة بدل أي سر، والقسم اللي مالوش لقطة طازة بيفضل حد معروف.",
   "snapshot": {
    "path": "site/data/status_snapshot.json",
    "present": true,
-   "generated_at": "2026-12-31T18:07:00+02:00"
+   "generated_at": "2027-01-01T12:25:00+02:00"
   }
  },
  "sections": {
   "channel": {
    "source": "يوتيوب: قايمة الرفع + تبويب الشورتس (innertube) · صفحة القناة · RSS",
-   "read_at": "2027-01-01T10:18:52.596Z",
+   "read_at": "2027-01-01T10:25:29.708Z",
    "ok": true,
    "reason": null,
    "last_ok_read_at": null,
@@ -2059,26 +2095,83 @@
    }
   },
   "pipeline": {
-   "source": null,
-   "read_at": null,
-   "ok": false,
-   "reason": "مراحل السكريبت/الفيلم/الحزمة مش في ملفات الريبو ولا على سطح عام، ومفيش لقطة طازة.",
+   "source": "تودوهات الأفلام — المرحلة من آخر تحديث مكتوب في تودو الفيلم",
+   "read_at": "2027-01-01T12:25:00+02:00",
+   "ok": true,
+   "reason": null,
    "last_ok_read_at": null,
-   "data": null,
-   "public": false,
-   "last_snapshot_at": null,
-   "stale_minutes": null
+   "data": {
+    "stages": [
+     {
+      "stage": "script",
+      "count": 1
+     },
+     {
+      "stage": "render",
+      "count": 0
+     },
+     {
+      "stage": "published",
+      "count": 0
+     }
+    ]
+   }
   },
   "projects": {
-   "source": null,
-   "read_at": null,
-   "ok": false,
-   "reason": "العوائق والمشاريع مصدرها ملف المشاريع الداخلي، مش في الريبو، ومفيش لقطة طازة.",
+   "source": "tools todos list/get — تودوهات الريبو (٧٦ مفتوح: ٦٩ وكيل · ٤ مستنيين مصطفى · ٣ عالم)",
+   "read_at": "2027-01-01T12:25:00+02:00",
+   "ok": true,
+   "reason": null,
    "last_ok_read_at": null,
-   "data": null,
-   "public": false,
-   "last_snapshot_at": null,
-   "stale_minutes": null
+   "data": {
+    "open_total": 76,
+    "by_owner": {
+     "agent": 69,
+     "user": 4,
+     "world": 3
+    },
+    "blocked_total": 1,
+    "open": [
+     {
+      "id": "HZH6K0QK",
+      "state": "واقف",
+      "what": "مسار واحد من السكريبت للنشر بدل خمس ماكينات",
+      "why": "كل وكيل في بيئة لوحده والحزم مش بتتنقل: /tmp/s مش موجود و pkgv2.sh محتاج ملفات مش عنده. النتيجة: srcmatch اشتغلت على حزمة واحدة في ٣ أيام.",
+      "needs": "مسار نقل حزم واحد",
+      "since": "2026-12-11T09:19:26+02:00",
+      "last_checked": "2027-01-01T12:25:00+02:00"
+     },
+     {
+      "id": "8PNFKFD1",
+      "state": "مستني مصطفى",
+      "what": "Job search for Mustafa: Flutter, Data Engineer, Junior SWE/internship",
+      "since": "2026-12-01T00:00:00+02:00",
+      "last_checked": "2027-01-01T12:25:00+02:00"
+     },
+     {
+      "id": "9S52NMYR",
+      "state": "مستني مصطفى",
+      "what": "جهاز ماك لمصطفى لشغل الفلاتر — بحث وترشيح",
+      "since": "2026-12-28T00:00:00+02:00",
+      "last_checked": "2027-01-01T12:25:00+02:00"
+     },
+     {
+      "id": "9VR8W1BJ",
+      "state": "مستني مصطفى",
+      "what": "قرار الـSFX: النوع والكثافة على القناة",
+      "since": "2026-12-29T00:00:00+02:00",
+      "last_checked": "2027-01-01T12:25:00+02:00"
+     },
+     {
+      "id": "B17PZ35N",
+      "state": "مستني مصطفى",
+      "what": "الفيلم الأول بالخطة الجديدة: موضوع صاعد + عنوان بمنتج + هوكّين",
+      "since": "2026-12-31T00:00:00+02:00",
+      "last_checked": "2027-01-01T12:25:00+02:00"
+     }
+    ],
+    "closed": []
+   }
   },
   "ledger": {
    "source": null,
@@ -2092,8 +2185,8 @@
    "stale_minutes": null
   },
   "publish_log": {
-   "source": "tracker/publish-log.csv + tracker/upload-log.csv في الريبو · القناة العامة للمقارنة",
-   "read_at": "2027-01-01T10:18:52.596Z",
+   "source": "سجلات الريبو: سجل النشر + سجل الرفع · القناة العامة للمقارنة",
+   "read_at": "2027-01-01T10:25:29.708Z",
    "ok": true,
    "reason": null,
    "last_ok_read_at": null,
