@@ -1,14 +1,14 @@
 {
  "schema": 2,
- "generated_at": "2027-01-02T07:29:17.010Z",
- "data_as_of": "2027-01-02T00:32:57.404Z",
- "read_at": "2027-01-02T00:32:57.404Z",
+ "generated_at": "2027-01-02T07:35:14.004Z",
+ "data_as_of": "2027-01-02T07:35:14.004Z",
+ "read_at": "2027-01-02T07:35:14.004Z",
  "source": "channel_read_public",
  "counts": {
   "published": {
-   "count": null,
+   "count": 329,
    "basis": "privacyStatus=public",
-   "surface": null
+   "surface": "يوتيوب: قايمة الرفع + تبويب الشورتس (innertube) · صفحة القناة · قرأناها على سطحين متطابقين، وRSS كان واقع وقت القراءة"
   },
   "drafts": {
    "count": 22,
@@ -2055,12 +2055,19 @@
  },
  "sections": {
   "channel": {
-   "source": null,
-   "read_at": null,
-   "ok": false,
-   "reason": "القراءة العامة مش متطابقة بين سطحين: RSS مش مقروء",
-   "last_ok_read_at": "2027-01-02T00:32:57.404Z",
-   "data": null
+   "source": "يوتيوب: قايمة الرفع + تبويب الشورتس (innertube) · صفحة القناة · قرأناها على سطحين متطابقين، وRSS كان واقع وقت القراءة",
+   "read_at": "2027-01-02T07:35:14.004Z",
+   "ok": true,
+   "reason": null,
+   "last_ok_read_at": null,
+   "data": {
+    "published": 329,
+    "long": 29,
+    "shorts": 300,
+    "page_count": 329,
+    "last_published": null,
+    "rss_entries": 0
+   }
   },
   "drafts": {
    "source": "يوتيوب: فتحنا صفحة كل فيديو معروف عندنا على القناة من غير حساب، واللي بيرد «فيديو خاص» بيتحسب — أقل عدد مؤكد، ومش بالضرورة كل المسودات على القناة",
@@ -2150,12 +2157,18 @@
    }
   },
   "publish_log": {
-   "source": null,
-   "read_at": null,
-   "ok": false,
-   "reason": "سجلات الريبو مش مقروءة أو قراءة القناة واقعة",
-   "last_ok_read_at": "2027-01-02T00:32:57.404Z",
-   "data": null
+   "source": "سجلات الريبو: سجل النشر + سجل الرفع · القناة العامة للمقارنة · RSS كان واقع وقت القراءة",
+   "read_at": "2027-01-02T07:35:14.004Z",
+   "ok": true,
+   "reason": null,
+   "last_ok_read_at": null,
+   "data": {
+    "log_rows": 45,
+    "upload_log_rows": 26,
+    "catalog_rows": 45,
+    "channel_videos": 329,
+    "channel_not_in_log": 284
+   }
   }
  }
 }
