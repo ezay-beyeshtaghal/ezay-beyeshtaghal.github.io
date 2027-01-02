@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "generated_at": "2027-01-02T07:35:14.004Z",
- "data_as_of": "2027-01-02T07:35:14.004Z",
- "read_at": "2027-01-02T07:35:14.004Z",
+ "generated_at": "2027-01-02T07:40:09.229Z",
+ "data_as_of": "2027-01-02T07:40:09.229Z",
+ "read_at": "2027-01-02T07:40:09.229Z",
  "source": "channel_read_public",
  "counts": {
   "published": {
@@ -2056,7 +2056,7 @@
  "sections": {
   "channel": {
    "source": "يوتيوب: قايمة الرفع + تبويب الشورتس (innertube) · صفحة القناة · قرأناها على سطحين متطابقين، وRSS كان واقع وقت القراءة",
-   "read_at": "2027-01-02T07:35:14.004Z",
+   "read_at": "2027-01-02T07:40:09.229Z",
    "ok": true,
    "reason": null,
    "last_ok_read_at": null,
@@ -2158,7 +2158,7 @@
   },
   "publish_log": {
    "source": "سجلات الريبو: سجل النشر + سجل الرفع · القناة العامة للمقارنة · RSS كان واقع وقت القراءة",
-   "read_at": "2027-01-02T07:35:14.004Z",
+   "read_at": "2027-01-02T07:40:09.229Z",
    "ok": true,
    "reason": null,
    "last_ok_read_at": null,
