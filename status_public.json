@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "generated_at": "2027-01-02T11:48:06.998Z",
- "data_as_of": "2027-01-02T11:48:06.998Z",
- "read_at": "2027-01-02T11:48:06.998Z",
+ "generated_at": "2027-01-02T11:50:13.447Z",
+ "data_as_of": "2027-01-02T11:50:13.447Z",
+ "read_at": "2027-01-02T11:50:13.447Z",
  "source": "channel_read_public",
  "counts": {
   "published": {
@@ -11,9 +11,9 @@
    "surface": "يوتيوب: قايمة الرفع + تبويب الشورتس (innertube) · صفحة القناة · RSS"
   },
   "drafts": {
-   "count": null,
+   "count": 22,
    "basis": "privacyStatus=private",
-   "surface": "محتاجة قراءة بحساب — مش على السطح العام"
+   "surface": "يوتيوب: فتحنا صفحة كل فيديو معروف عندنا على القناة من غير حساب، واللي بيرد «فيديو خاص» بيتحسب — أقل عدد مؤكد، ومش بالضرورة كل المسودات على القناة"
   }
  },
  "films": [
@@ -1992,6 +1992,9 @@
    "published_at": null
   }
  ],
+ "privacy_counts": {
+  "private": 22
+ },
  "blockers": [
   {
    "state": "مستني قرار",
@@ -2042,20 +2045,18 @@
   "scheduled": []
  },
  "limitations": {
-  "sections": [
-   "drafts"
-  ],
+  "sections": [],
   "why": "مصدر الأقسام دي خاص (قراءة القناة بحساب أو ملفات داخلية مش في الريبو). الكاتب بيشتغل في GitHub Actions على أسطح عامة بس، ومفيش صلاحيات حساب في الريبو — فبياخد لقطة من الجهة اللي معاها القراءة بدل أي سر، والقسم اللي مالوش لقطة طازة بيفضل حد معروف.",
   "snapshot": {
    "path": "site/data/status_snapshot.json",
    "present": true,
-   "generated_at": "2027-01-02T09:24:25+02:00"
+   "generated_at": "2027-01-02T13:49:11+02:00"
   }
  },
  "sections": {
   "channel": {
    "source": "يوتيوب: قايمة الرفع + تبويب الشورتس (innertube) · صفحة القناة · RSS",
-   "read_at": "2027-01-02T11:48:06.998Z",
+   "read_at": "2027-01-02T11:50:13.447Z",
    "ok": true,
    "reason": null,
    "last_ok_read_at": null,
@@ -2073,15 +2074,14 @@
    }
   },
   "drafts": {
-   "source": null,
-   "read_at": null,
-   "ok": false,
-   "reason": "المسودات (private) مش على السطح العام — محتاجة قراءة القناة بحساب، ومفيش لقطة طازة في الريبو.",
+   "source": "يوتيوب: فتحنا صفحة كل فيديو معروف عندنا على القناة من غير حساب، واللي بيرد «فيديو خاص» بيتحسب — أقل عدد مؤكد، ومش بالضرورة كل المسودات على القناة",
+   "read_at": "2027-01-01T12:54:00+02:00",
+   "ok": true,
+   "reason": null,
    "last_ok_read_at": null,
-   "data": null,
-   "public": false,
-   "last_snapshot_at": "2027-01-01T12:54:00+02:00",
-   "stale_minutes": null
+   "data": {
+    "count": 22
+   }
   },
   "pipeline": {
    "source": "سجلات الإنتاج عندنا: آخر تحديث مكتوب على كل فيلم في قايمة الشغل",
@@ -2162,7 +2162,7 @@
   },
   "publish_log": {
    "source": "سجلات الريبو: سجل النشر + سجل الرفع · القناة العامة للمقارنة",
-   "read_at": "2027-01-02T11:48:06.998Z",
+   "read_at": "2027-01-02T11:50:13.447Z",
    "ok": true,
    "reason": null,
    "last_ok_read_at": null,
